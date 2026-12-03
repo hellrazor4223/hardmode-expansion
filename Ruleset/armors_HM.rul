@@ -2449,7 +2449,7 @@ armors:
 #BEGIN CELATID ARMOR
   - type: CELATID_ARMOR
     spriteInv: celatidInventoryImage
-    psiVision: 13
+    psiVision: 6
 #END CELATID ARMOR
 
 #BEGIN MUTON BERSERKER ARMOR
