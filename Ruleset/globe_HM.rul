@@ -1445,6 +1445,9 @@ globe:
         - name: JUNGLE_POLAR
           weight: 10
         # SOUTH HEMISPHERE
+        - name: JUNGLE_MOUNT
+          weight: 10
+          area: [0, 360, 0, 90]
         - name: TEMPLE_MU_JUNGLE
           weight: 10
           area: [0, 360, 0, 90]
@@ -1628,6 +1631,7 @@ globe:
           area: [0, 360, 0, 90]
     - id: 20
       terrain:
+        # NORTH HEMISPHERE
         - name: FOREST
           weight: 5
           area: [0, 360, -90, 0]
@@ -1646,6 +1650,7 @@ globe:
         - name: FOREST_POLAR_TAIGA
           weight: 10
           area: [0, 360, -90, 0]
+        # SOUTH HEMISPHERE
         - name: JUNGLE_MOUNT
           weight: 10
           area: [0, 360, 0, 90]
