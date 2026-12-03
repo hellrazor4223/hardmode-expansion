@@ -10,10 +10,11 @@ Version 1.0.1
  - Fix Old Variable names for soldierDiaries and ExtraNerdyUfopeadia stuff
  - Fix wrong researchtrigger for navigatorConsequenceAlienInfiltration
  - Fix wrong varRunName for HarvesterEngineerConsequence
- - Fix several mapScript Block freqs / maxUses
  - Fix remove not needed Alien Habitat research and item
+ - Fix Taser Pistol Projectile Sprite
  - Fix STUN ROD wrong Type
  - Fix not needed FloorOb for HWP_EBOMB
+ - Fix Drone Taser Projectile Sprite
  - Fix Drone manufacture upgrades
  - Fix Drone/Alloy Drone upgrade refunds
  - Fix Drone Taser upgrade return values
@@ -24,7 +25,8 @@ Version 1.0.1
  - Fix LiveAlien Sellprice for Ethereal Commander
  - Fix wrong listOrder for Tank Cannon Corpse
  - Fix Walkertank Stun vulnerability
- - Fix Female 7 wrong annoyed sound
+ - Fix wrong annoyed sound for Female 07
+ - Fix wrong Armed Civilian Sprites size definitions
  - Fix some README spelling errors
  - Fix some spell errors in metadata.yml
  - Fix Commendation and Ufopaedia spelling Errors
@@ -81,13 +83,14 @@ Version 1.0.1
  - Fix MCD LOFT issue on U_DISEC3.MCD
  - Fix MCD LOFT issue on U_EXT02.MCD
  - Fix MCD LOFT issue on U_WALL02.MCD
+ - Fix MCD LOFT issues on various globe Terrain Maps
+ - Fix MCD Die behaviour for TP Globe Maps and add custom adaptions
  - Fix not used/asigned Maps: DESERTMOUNT18-23
  - Fix not used/asigned Map SLUMURBAN32
  - Fix PORTUFO32 missing routes
  - Fix CARGOSHIP Map LZ crafttop Spawnnodes
  - Fix ScanG Data on Globa Terrain Maps
- - Fix MCD LOFT issues on various globe Terrain Maps
- - Fix MCD Die behaviour for TP Globe Maps and add custom adaptions
+ - Fix several mapScript Block freqs / maxUses
  - Upgrade Globe Terrain Maps to new Terrain Pack Version 1.07
  - Adjust Alien Deployments to make Plasma Rifles appear longer
  - Adjust Alien Itemlevels to let Aliens transition from green to yellow Plasma Ammo

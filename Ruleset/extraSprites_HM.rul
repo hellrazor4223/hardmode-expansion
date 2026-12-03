@@ -3640,7 +3640,7 @@ extraSprites:
 #BEGIN SOLDIER FEMALE GREEN1 SPRITE
   - type: SOLDIER_FEMALE_GREEN1.PCK
     width: 256
-    height: 1440
+    height: 1400
     subX: 32
     subY: 40
     files:
@@ -3704,7 +3704,7 @@ extraSprites:
 #BEGIN SOLDIER MALE GREEN3 SPRITE
   - type: SOLDIER_MALE_GREEN3.PCK
     width: 256
-    height: 1440
+    height: 1400
     subX: 32
     subY: 40
     files:
@@ -3842,14 +3842,14 @@ extraSprites:
       0: Resources/Geoscape/GeoscapeTextures.png
 ##END TEXTURES
 
-##BEGIN PROJECTILES
+##BEGIN PROJECTILES ## DIVISOR: 35 COUNT STARTS AT 1 NOT 0
   - type: Projectiles
     width: 105
     height: 3
     subX: 3
     subY: 3
     files:
-      350: Resources/Battlescape/Items/Alien/BlasterLauncher/BulletSprite_BlasterLauncher.png #VANILLA OVERWRITE
+      350: Resources/Battlescape/Items/Alien/BlasterLauncher/BulletSprite_BlasterLauncher.png #VANILLA OVERWRITE ##INDEX IS 10
   - type: Projectiles
     width: 57
     height: 3
@@ -3858,7 +3858,7 @@ extraSprites:
     files:
       385: Resources/Battlescape/Items/Xcom/SniperRifle/BulletSprite_SniperRifle.png
   - type: Projectiles
-    width: 65
+    width: 66
     height: 6
     subX: 3
     subY: 3
@@ -3892,7 +3892,7 @@ extraSprites:
     files:
       805: Resources/Battlescape/Items/Xcom/SniperRifle/BulletSprite_SniperRifle_AA.png
   - type: Projectiles
-    width: 65
+    width: 66
     height: 6
     subX: 3
     subY: 3
@@ -3908,12 +3908,12 @@ extraSprites:
       910: Resources/Battlescape/Items/Xcom/HeavyCannon/BulletSprite_HeavyCannon_EHE.png
       945: Resources/Battlescape/Items/Xcom/AutoCannon/BulletSprite_AutoCannon_EHE.png
   - type: Projectiles
-    width: 65
+    width: 66
     height: 6
     subX: 3
     subY: 3
     files:
-      980: Resources/Battlescape/Items/Xcom/TaserPistol/BulletSprite_TaserPistol_Clip.png
+      980: Resources/Battlescape/Items/Xcom/TaserPistol/BulletSprite_TaserPistol_Elerium_Clip.png
       1015: Resources/Battlescape/Units/Xcom/HoverDrones/BulletSprite_HoverDroneTaser.png
   - type: Projectiles
     width: 105
@@ -3922,7 +3922,7 @@ extraSprites:
     subY: 3
     files:
       1050: Resources/Battlescape/Units/Xcom/Drones/BulletSprite_DroneFlare.png
-##END PROJECTILES ##INDEX 30
+##END PROJECTILES ##NEXT INDEX IS 31
 
 ##BEGIN HIT & EXPLOSTION ANIMATIONS
 #BEGIN HIT
