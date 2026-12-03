@@ -43,6 +43,7 @@ maleFirst:
   - Andrey
   - Andriejus
   - Andrius
+  - Andrzej
   - Andzej
   - Andžej
   - Anicetas
@@ -95,6 +96,7 @@ maleFirst:
   - Dainius
   - Dalius
   - Danas
+  - Darek
   - Daniel
   - Danielius
   - Danius
@@ -107,6 +109,7 @@ maleFirst:
   - Deivis
   - Deivydas
   - Denis
+  - Dima
   - Dmitrij
   - Dmitrijus
   - Dmitry
@@ -127,8 +130,10 @@ maleFirst:
   - Eduardas
   - Edvard
   - Edvardas
+  - Edvin
   - Edvinas
   - Egidijus
+  - Egis
   - Eimantas
   - Eimutis
   - Eligijus
@@ -150,6 +155,7 @@ maleFirst:
   - Franc
   - Francas
   - Francišek
+  - František
   - Gabrielius
   - Gedas
   - Gedeminas
@@ -234,7 +240,6 @@ maleFirst:
   - Konstantinas
   - Kostas
   - Kristijonas
-  - L
   - Laimis
   - Laimonas
   - Laimutis
@@ -259,7 +264,6 @@ maleFirst:
   - Mantas
   - Mantvydas
   - Marek
-  - Maria
   - Marijan
   - Marijanas
   - Marijonas
@@ -269,13 +273,16 @@ maleFirst:
   - Marjanas
   - Mark
   - Markas
+  - Martin
   - Martynas
   - Matas
+  - Max
   - Mečislav
   - Mečislavas
   - Mečislovas
   - Michail
   - Michailas
+  - Michael
   - Mikas
   - Mindaugas
   - Miroslav
@@ -318,6 +325,7 @@ maleFirst:
   - Renatas
   - Ričard
   - Ričardas
+  - Ricardas
   - Richardas
   - Rimantas
   - Rimas
@@ -342,6 +350,7 @@ maleFirst:
   - Rymantas
   - Ryšard
   - Rytis
+  - Sarunas
   - Šarūnas
   - Saulius
   - Semion
@@ -371,6 +380,7 @@ maleFirst:
   - Tautvydas
   - Teodoras
   - Titas
+  - Tom
   - Tomas
   - Tomaš
   - Ugnius
@@ -422,11 +432,13 @@ maleFirst:
   - Visvaldas
   - Vitalij
   - Vitalijus
+  - Vitalik
   - Vitalis
   - Vitalius
   - Vitas
   - Vitold
   - Vitoldas
+  - Vlad
   - Vladas
   - Vladimir
   - Vladimiras
@@ -456,8 +468,10 @@ maleFirst:
   - Zigmund
   - Zilvinas
   - Žilvinas
+  - Zydrunas
   - Žydrūnas
   - Žygimantas
+  - Zygimantas
 femaleFirst:
   - Ada
   - Adelė
@@ -504,7 +518,6 @@ femaleFirst:
   - Ana
   - Anastasija
   - Anastazija
-  - Andrzej
   - Andžela
   - Andželika
   - Anė
@@ -578,13 +591,11 @@ femaleFirst:
   - Danuta
   - Danute
   - Danutė
-  - Darek
   - Darja
   - Deimante
   - Deimantė
   - Diana
   - Dijana
-  - Dima
   - Dina
   - Domicelė
   - Dominika
@@ -594,9 +605,7 @@ femaleFirst:
   - Dovilė
   - Džiuljeta
   - Edita
-  - Edvin
   - Egidija
-  - Egis
   - Egle
   - Eglė
   - Ekaterina
@@ -626,7 +635,6 @@ femaleFirst:
   - Feodosija
   - Filomena
   - Franciška
-  - František
   - Františka
   - Gabija
   - Gabriele
@@ -688,7 +696,6 @@ femaleFirst:
   - Ivona
   - Izabelė
   - Izolda
-  - J
   - Jadvyga
   - Jadzė
   - Jana
@@ -791,22 +798,20 @@ femaleFirst:
   - Marė
   - Marfa
   - Margarita
+  - Maria
   - Marija
   - Marijana
   - Marijona
   - Marina
   - Marjana
   - Marta
-  - Martin
   - Martyna
   - Marytė
   - Matilda
   - Matriona
-  - Max
   - Meilė
   - Meilutė
   - Melanija
-  - Michael
   - Michalina
   - Migle
   - Miglė
@@ -870,7 +875,6 @@ femaleFirst:
   - Remigija
   - Renata
   - Renė
-  - Ricardas
   - Rima
   - Rimanta
   - Rimantė
@@ -894,7 +898,6 @@ femaleFirst:
   - Salomėja
   - Sandra
   - Santa
-  - Sarunas
   - Sarune
   - Sasha
   - Saule
@@ -933,7 +936,6 @@ femaleFirst:
   - Teresa
   - Teresė
   - Tereza
-  - Tom
   - Toma
   - Ugne
   - Ugnė
@@ -977,8 +979,6 @@ femaleFirst:
   - Virginija
   - Vita
   - Vitalija
-  - Vitalik
-  - Vlad
   - Vlada
   - Vladė
   - Vladislava
@@ -1002,9 +1002,7 @@ femaleFirst:
   - Zuzana
   - Žydra
   - Žydrė
-  - Zydrunas
   - Žydrūnė
-  - Zygimantas
 maleLast:
   - Adomaitis
   - Adomavičius
