@@ -75,6 +75,7 @@ Version 1.0.1
  - Fix MCD LOFT issue on PORTROADS.MCD
  - Fix MCD LOFT issue on PORTURBITS.MCD
  - Fix MCD LOFT issue on SKYSTRIKER.MCD
+ - Fix MCD LOFT issue on SLIDEDOOR.MCD
  - Fix MCD LOFT issue on THUNDER.MCD
  - Fix MCD LOFT issue on UFOL83.MCD
  - Fix MCD LOFT issue on URBAN_SNOW.MCD
