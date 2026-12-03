@@ -27,7 +27,7 @@ de:
 
 #BEGIN BRIEFINGS
   STR_INITIAL_BRIEFING: "Anfangseinweisung"
-  STR_INITIAL_BRIEFING_UFOPEDIA: "Es ist 1999 und Unidentifizierte Flugobjekte (UFOs) durchstreifen mit beunruhigender Regelmäßigkeit den Nachthimmel.{NEWLINE}Berichte über gewaltsame Entführungen und entsetzliche Experimente an Menschen erfüllen Millionen mit Schrecken, als belegbare Fälle von Entführungen durch UFOs in dünner besiedelten Gebieten unseres Globus zum Alltag werden.{NEWLINE}Die Massenhysterie offenbart nur die Ohnmacht der Erde angeischts einer weit überlegenen Technologie. Die Regierungen antworten mit militärischer Mobilmachung, und es werden Nachrichtensperren in den meisten betroffenen Ländern verhängt. Wissenschaftler versuchen, die Außerirdischen zu kontaktieren, ohne nennenswerte Antwort."
+  STR_INITIAL_BRIEFING_UFOPEDIA: "Es ist 1999 und Unidentifizierte Flugobjekte (UFOs) durchstreifen mit beunruhigender Regelmäßigkeit den Nachthimmel.{NEWLINE}Berichte über gewaltsame Entführungen und entsetzliche Experimente an Menschen erfüllen Millionen mit Schrecken, als belegbare Fälle von Entführungen durch UFOs in dünner besiedelten Gebieten unseres Globus zum Alltag werden.{NEWLINE}Die Massenhysterie offenbart nur die Ohnmacht der Erde angesichts einer weit überlegenen Technologie. Die Regierungen antworten mit militärischer Mobilmachung, und es werden Nachrichtensperren in den meisten betroffenen Ländern verhängt. Wissenschaftler versuchen, die Außerirdischen zu kontaktieren, ohne nennenswerte Antwort."
 
   STR_KIRYU_KAI: "Die Kiryu-Kai"
   STR_KIRYU_KAI_UFOPEDIA: "Viele Länder beginnen einen direkten Militärschlag gegen die Invasoren zu planen und versuchen zunächst, allein gegen die Außerirdischen vorzugehen. Im August 1998 etabliert Japan eine Außerirdischenabwehrkampftruppe - die Kiryu-Kai. Mit japanischen Kampfflugzeugen ausgestattet, machte die Kiryu-Kai sicherlich einen mächtigen Eindruck. Nach 5 Monaten kostspieliger Operationen allerdings hatten sie noch kein einziges UFO abgefangen.{NEWLINE}Die Lehre war eindeutig - dies war ein weltweites Problem, mit dem einzelne Länder nicht umgehen konnten."
@@ -36,7 +36,7 @@ de:
   STR_EXTRATERRESTRIAL_COMBAT_UNIT_UFOPEDIA: "Am 11. Dezember 1998 trafen sich Vertreter der weltgrößten Wirtschaftsmächte heimlich in Genf. Nach langen Debatten wurde entschieden, eine geheime unabhängige Institution zu gründen, um die außerirdische Bedrohung zu bekämpfen, untersuchen und zu besiegen. Diese Organisation sollte mit den besten Piloten, Soldaten, Wissenschaftlern und Technikern besetzt werden, um als eine multi-nationale Streitmacht zusammenzuarbeiten.{NEWLINE}Der Name dieser Organisation war die Extraterrestrische Kampf-Einheit oder kurz: X-Com"
 
   STR_SOLDIER_ARMOR_REPAIR: "Soldatenrüstungs-Reparatur"
-  STR_SOLDIER_ARMOR_REPAIR_UFOPEDIA: "Da unser Budget knapp bemessen ist, ist es unabdinglich, alle Rüstungen für unsere Soldaten perfekt instandzuhalten. Anweisungen sind ergangen, wie Rüstungen reparieren zu sind, insofern die Leichen der armen Gefallenen geborgen wurden."
+  STR_SOLDIER_ARMOR_REPAIR_UFOPEDIA: "Da unser Budget knapp bemessen ist, ist es unabdinglich, alle Rüstungen für unsere Soldaten perfekt instandzuhalten. Anweisungen sind ergangen, wie Rüstungen zu reparieren sind, insofern die Leichen der armen Gefallenen geborgen wurden."
 
   STR_TANK_REPAIR: "Schwerwaffenträger-Reparatur"
   STR_TANK_REPAIR_UFOPEDIA: "Nach anfänglicher Diskussion zwischen unseren Wissenschaftlern und unserem leitenden Ingenieur haben wir beschlossen, Verfahren einzuführen, um beschädigte SWPs zu reparieren, sofern ihre Überreste vollständig nach einer erfolgreichen Bodenmission geborgen wurden. Die Reparaturkosten der Einheiten betragen etwa 50 % der ursprünglichen Produktionskosten."
@@ -44,17 +44,17 @@ de:
   STR_EXPLOSIVE_AMMO: "Explosivmunition"
   STR_EXPLOSIVE_AMMO_UFOPEDIA: "Unsere fortschrittlichen Infanteriewaffen, die Schweren Kanonen und die Automatikkanone, können nun auch explosive Geschosse abfeuern, die Hochexplosivschaden verursachen. Wir haben unseren Hauptwaffenhersteller mit den Plänen und Bauplänen für diese Munitionsart versorgt."
 
-  STR_ALLOY_AMMO: "Ausseridischen-Legierungensmunition"
-  STR_ALLOY_AMMO_UFOPEDIA: "Mit dem Wissen über die Verarbeitung der extrem starken, aber leichten Ausseridischen-Legierungen können wir nun Munition herstellen, die höheren Mündungsgeschwindigkeiten standhält, ohne zu zerfallen. Die Geschosse werden in Hülsen aus Ausseridischen-Legierungen gefertigt, die leichter und zugleich stabiler sind als zuvor möglich."
+  STR_ALLOY_AMMO: "Außerirdischen-Legierungsmunition"
+  STR_ALLOY_AMMO_UFOPEDIA: "Mit dem Wissen über die Verarbeitung der extrem starken, aber leichten Außerirdischen-Legierungen können wir nun Munition herstellen, die höheren Mündungsgeschwindigkeiten standhält, ohne zu zerfallen. Die Geschosse werden in Hülsen aus Außerirdischen-Legierungen gefertigt, die leichter und zugleich stabiler sind als zuvor möglich."
 
   STR_EHE_AMMO: "Verbesserte Explosivmunition"
-  STR_EHE_AMMO_UFOPEDIA: "Die Kombination aus Ausseridischen-Legierungen für Hülsen und dem neu entdeckten Element Elerium-115 ermöglicht tödlichere Flächenschaden-Explosivgeschosse für unsere konventionellen Waffen, die Schweren Kanonen und Automatikkanonen. Vorsicht ist geboten bei der Verwendung dieser Munition auf engem Raum; das Tragen von Rüstung wird dringend empfohlen."
+  STR_EHE_AMMO_UFOPEDIA: "Die Kombination aus Außerirdischen-Legierungen für Hülsen und dem neu entdeckten Element Elerium-115 ermöglicht tödlichere Flächenschaden-Explosivgeschosse für unsere konventionellen Waffen, die Schweren Kanonen und Automatikkanonen. Vorsicht ist geboten bei der Verwendung dieser Munition auf engem Raum; das Tragen von Rüstung wird dringend empfohlen."
 
   STR_LASER_WEAPONS: "Laserwaffen"
-  STR_LASER_WEAPONS_UFOPEDIA: "Laser sind seit Jahrzehnten bekannt. Die Entdeckung der Ausseridischen-Legierungen und die Informationen über Optik, die auf der Außerirdischendatenträger gefunden wurden, ermöglichen es der Menschheit nun erstmals, praktische Laserwaffen zu entwickeln. Sie sind in den meisten Aspekten konventionellen kinetischen Waffen überlegen und werden unseren Truppen im Kampf gegen die Außerirdischen helfen."
+  STR_LASER_WEAPONS_UFOPEDIA: "Laser sind seit Jahrzehnten bekannt. Die Entdeckung der Außerirdischen-Legierungen und die Informationen über Optik, die auf dem Außerirdischendatenträger gefunden wurden, ermöglichen es der Menschheit nun erstmals, praktische Laserwaffen zu entwickeln. Sie sind in den meisten Aspekten konventionellen kinetischen Waffen überlegen und werden unseren Truppen im Kampf gegen die Außerirdischen helfen."
 
   STR_ALLOY_AIRFRAME: "Flugzeugrumpf aus Außerirdischenlegierung"
-  STR_ALLOY_AIRFRAME_UFOPEDIA: "Mit unserem nun grundlegenden Verständnis darüber, wie die neu entdeckten Ausseridischen-Legierungen geformt werden können, sind wir möglicherweise in der Lage, verbesserte Flugzeugrümpe für unsere Flugzeuge herzustellen. Die Verbesserung unserer Truppentransporter sollte Priorität haben. Nach ersten Tests mit den verbesserten Flugzeugrümpfen kann die Entwicklung eines Abfangjägers aus Außerirdischenlegierung beginnen."
+  STR_ALLOY_AIRFRAME_UFOPEDIA: "Mit unserem nun grundlegenden Verständnis darüber, wie die neu entdeckten Außerirdischen-Legierungen geformt werden können, sind wir möglicherweise in der Lage, verbesserte Flugzeugrümpfe für unsere Flugzeuge herzustellen. Die Verbesserung unserer Truppentransporter sollte Priorität haben. Nach ersten Tests mit den verbesserten Flugzeugrümpfen kann die Entwicklung eines Abfangjägers aus Außerirdischenlegierung beginnen."
 
   STR_SUPPORT_DRONES: "Supportdrohnen"
   STR_SUPPORT_DRONES_UFOPEDIA: "Im Vergleich zu unseren ersten Entwürfen automatisierter Schwerwaffenplattformen (SWP) verfolgen diese kleinen Roboter ein anderes Ziel auf dem Schlachtfeld: Aufklärung und indirekte Truppenunterstützung. Sie verfügen über ein schlankes Design und eine umfassende Panzerung für ihre Größe. Informationsgewinnung auf dem Schlachtfeld wird die Kampffähigkeit unserer Truppen erheblich steigern und unsere Verluste verringern. Unsere Ingenieure vermuten, dass wir diese Drohnen sogar mit Scannern, medizinischer Ausrüstung und Elektroschockgeräten ausrüsten können."
@@ -83,10 +83,10 @@ de:
   STR_NEWS_2_UFOPEDIA: "* Lokale Medien empört über zunehmende Zensur staatlicher Aktivitäten in Russland.{NEWLINE}* Rivalisierende politische und ideologische Gruppen geben sich gegenseitig die Schuld für die Feindseligkeit der Außerirdischen.{NEWLINE}* Nicht mehr allein – Dokumentation behauptet „exklusive“ Informationen über die Absichten der Außerirdischen gegenüber der Erde.{NEWLINE}* Die Royal Astronomical Society erklärt, dass jüngste Sichtungen ungewöhnlicher Lichter auf einen großen Sonnenflare zurückzuführen seien.{NEWLINE}* Russische Popsängerin bietet an, sich von Außerirdischen „entführen zu lassen“… keine Reaktion der angeblichen Invasoren.{NEWLINE}* Einwohner Dublins berichten von großen, zweibeinigen Raubtieren, die Vieh angreifen."
 
   STR_NEWS_3: "Weltweite Nachrichtenaktualisierung"
-  STR_NEWS_3_UFOPEDIA: "* Aktivisten in einigen Ländern vermuten staatliche Vertuschung beim plötzlichen Auftauchen aggressiver Außerirdischer; Gerüchte über frühere Kontakte verbreiten sich.{NEWLINE}* New York – Börsen steigen weiter, Gold-, Silber- und Platinpreise steigen heute um 12 %. Bankaktien fallen.{NEWLINE}* Polizei in Bangalore nimmt Mann fest, der Tickets für die Besichtigung eines angeblich gezähmten „Außerirdischen“ verkauft.{NEWLINE}* Eine kleine, aber lautstarke Minderheit warnt weiterhin die europäische Bevölkerung vor Außerirdische-Aktivitäten; Umfragen zeigen geringe Besorgnis in der Bevölkerung.{NEWLINE}* Gerüchte über Außerirdische-Aktivität nahe New York City stoßen in der Öffentlichkeit auf Skepsis.{NEWLINE}* Ranger im Yellowstone-Nationalpark berichten von kleinen grauen Humanoiden, die junge Frauen entführen."
+  STR_NEWS_3_UFOPEDIA: "* Aktivisten in einigen Ländern vermuten staatliche Vertuschung beim plötzlichen Auftauchen aggressiver Außerirdischer; Gerüchte über frühere Kontakte verbreiten sich.{NEWLINE}* New York – Börsen steigen weiter, Gold-, Silber- und Platinpreise steigen heute um 12 %. Bankaktien fallen.{NEWLINE}* Polizei in Bangalore nimmt Mann fest, der Tickets für die Besichtigung eines angeblich gezähmten „Außerirdischen“ verkauft.{NEWLINE}* Eine kleine, aber lautstarke Minderheit warnt weiterhin die europäische Bevölkerung vor Außerirdischen-Aktivitäten; Umfragen zeigen geringe Besorgnis in der Bevölkerung.{NEWLINE}* Gerüchte über Außerirdische-Aktivität nahe New York City stoßen in der Öffentlichkeit auf Skepsis.{NEWLINE}* Ranger im Yellowstone-Nationalpark berichten von kleinen grauen Humanoiden, die junge Frauen entführen."
 
   STR_NEWS_4: "Weltweite Nachrichtenaktualisierung"
-  STR_NEWS_4_UFOPEDIA: "* Chinesische Beamte unter Verdacht, fortschrittliche Waffen an unbekannte Käufer verkauft zu haben; Hauptermittler Xzung Tzu stirbt nach dem zweiten Tag der Ermittlungen.{NEWLINE}* Zeugenaussagen über seltsame Lichter über dem Schwarzwald gelten laut deutschen Behörden als „unzuverlässig“.{NEWLINE}* Boulevardzeitungen melden Rekordverkäufe, da Außerirdische-Sichtungen im Vereinigten Königreich das Interesse an Außerirdische-Mythen steigern.{NEWLINE}* Unabhängige Forscher behaupten, ungewöhnliche Signale abgefangen zu haben, die auf erdgebundene Radararrays gerichtet sind.{NEWLINE}* Zahlreiche Augenzeugenberichte über eine gescheiterte Militäroperation in Brasilien mit schweren Verlusten.{NEWLINE}* Überlebende eines Außerirdischenangriffs berichten von kleinen fliegenden Untertassen, die grüne Feuerbälle auf alles in der Umgebung abfeuern."
+  STR_NEWS_4_UFOPEDIA: "* Chinesische Beamte unter Verdacht, fortschrittliche Waffen an unbekannte Käufer verkauft zu haben; Hauptermittler Xzung Tzu stirbt nach dem zweiten Tag der Ermittlungen.{NEWLINE}* Zeugenaussagen über seltsame Lichter über dem Schwarzwald gelten laut deutschen Behörden als „unzuverlässig“.{NEWLINE}* Boulevardzeitungen melden Rekordverkäufe, da Außerirdischen-Sichtungen im Vereinigten Königreich das Interesse an Außerirdische-Mythen steigern.{NEWLINE}* Unabhängige Forscher behaupten, ungewöhnliche Signale abgefangen zu haben, die auf erdgebundene Radararrays gerichtet sind.{NEWLINE}* Zahlreiche Augenzeugenberichte über eine gescheiterte Militäroperation in Brasilien mit schweren Verlusten.{NEWLINE}* Überlebende eines Außerirdischenangriffs berichten von kleinen fliegenden Untertassen, die grüne Feuerbälle auf alles in der Umgebung abfeuern."
 
   STR_NEWS_5: "Weltweite Nachrichtenaktualisierung"
   STR_NEWS_5_UFOPEDIA: "* Regierung von Nigeria zerschlägt angeblich Schmuggeloperation mit gefälschten Außerirdischenkörperteilen, steigende Skepsis in der Bevölkerung.{NEWLINE}* Berichte über ein unbekanntes Objekt, das nach einer langen Luftschlacht mit unbekannten Fluggeräten abgeschossen wurde.{NEWLINE}* Lokale Geschäfte in Peking beginnen mit dem Verkauf von UFO-Merchandise nach jüngsten Sichtungen.{NEWLINE}* Wissenschaftler in Russland tot aufgefunden; Behörden bestreiten Zusammenhang mit möglicher Laserwaffenforschung.{NEWLINE}* Nachrichtenhubschrauber stürzt außerhalb von Boston ab – Augenzeugen berichten von „Außerirdischen“-Waffenfeuer.{NEWLINE}* Chinesische Militärpatrouille wird von schlangenartigen Kreaturen angegriffen und verliert 50 % ihrer Stärke, bevor sie diese zurückschlägt; PLA verweigert Stellungnahme."
@@ -104,7 +104,7 @@ de:
   STR_NEWS_9_UFOPEDIA: "* Forscher berichten von keinem klaren Zusammenhang zwischen weltweit gemeldeten Sichtungen „ungewöhnlicher Lichter“.{NEWLINE}* Fluglotsen am internationalen Flughafen Narita melden widersprüchliche Berichte über unbekannte Flugobjekte auf Bodenradar.{NEWLINE}* Ausschreitungen und religiöse Massenhysterie folgen den Invasoren.{NEWLINE}* Verteidigungsbehörden weltweit holen Pläne hervor, die sie nie für notwendig hielten.{NEWLINE}* Australisches Parlament beruft Notfallsitzung hinter verschlossenen Türen ein; Außerirdischenangriffe vermutlich zentrales Thema.{NEWLINE}* Spanische Feuerwehrleute sind von unerklärlichen Bränden im Waldgebiet verwirrt; einige berichten von seltsamen violetten Steinen, die sich bewegen und Material verschlingen."
 
   STR_NEWS_10: "Weltweite Nachrichtenaktualisierung"
-  STR_NEWS_10_UFOPEDIA: "* Mysteriöse Objekte, die auf die Erde fallen, konnten bislang nicht identifiziert werden.{NEWLINE}* Experten diskutieren, da erste Hinweise auf außerirdischen Ursprung der Objekte hindeuten.{NEWLINE}* Außerirdischen werden zum neuen Trend in japanischen Medien, da Sichtungen im ganzen Land exponentiell steigen.{NEWLINE}* Seltsame Objekte treffen mehrere Großstädte, während Regierungen nach der Ursache suchen.{NEWLINE}* Kontroverse in Mumbai nach Berichten über eine Kollision eines Regierungsbeamten mit „Außerirdischeninvasoren“.{NEWLINE}* Blaues, scheibenförmiges Fluggerät greift tagsüber ein russisches Militärdepot an, absorbiert massives Feuer und wird schließlich von einer MiG-Patrouille ausgeschaltet."
+  STR_NEWS_10_UFOPEDIA: "* Mysteriöse Objekte, die auf die Erde fallen, konnten bislang nicht identifiziert werden.{NEWLINE}* Experten diskutieren, da erste Hinweise auf außerirdischen Ursprung der Objekte hindeuten.{NEWLINE}* Außerirdischen werden zum neuen Trend in japanischen Medien, da Sichtungen im ganzen Land exponentiell steigen.{NEWLINE}* Seltsame Objekte treffen mehrere Großstädte, während Regierungen nach der Ursache suchen.{NEWLINE}* Kontroverse in Mumbai nach Berichten über eine Kollusion eines Regierungsbeamten mit „Außerirdischeninvasoren“.{NEWLINE}* Blaues, scheibenförmiges Fluggerät greift tagsüber ein russisches Militärdepot an, absorbiert massives Feuer und wird schließlich von einer MiG-Patrouille ausgeschaltet."
 
   STR_NEWS_11: "Weltweite Nachrichtenaktualisierung"
   STR_NEWS_11_UFOPEDIA: "* Schlagzeilen konzentrieren sich auf weltweite Berichte über Außerirdischenangriffe auf Städte rund um den Globus.{NEWLINE}* Ungewöhnliches Fluggerät nahe Kairo gefilmt; Experten rätseln über Herkunft.{NEWLINE}* Politische Opposition in den USA beschuldigt Regierungsmehrheit, Ressourcen für Außerirdischenangriffe bereitzustellen.{NEWLINE}* Außerirdischensichtungen erschüttern die Weltbevölkerung.{NEWLINE}* Drastischer Anstieg gemeldeter UFO-Sichtungen verwirrt Experten.{NEWLINE}* Die indigene Bevölkerung Argentiniens zittert vor riesigen insektoiden Kreaturen, die den Himmel patrouillieren und grüne Vernichtungsstrahlen abfeuern."
@@ -146,13 +146,13 @@ de:
 #BEGIN FACILITIES
   STR_GENERAL_STORES_UFOPEDIA: "Alle Ausrüstung, Waffensysteme, Munition, geborgene Materialien und Schwerwaffenplattformen werden im Lager gelagert, einschließlich der Ausrüstung, die Flugzeugen in den Hangars zugewiesen ist.{NEWLINE}{NEWLINE}Bietet:{NEWLINE} * LAGERKAPAZITÄT: 50"
   STR_HANGAR_UFOPEDIA: "Jeder Hangar kann ein Fluggerät aufnehmen. Es gibt Einrichtungen für Wartung, Betankung und Reparatur von X-Com-Flugzeugen. Jedem auf einer Basis stationierten Fluggerät muss ein freier Hangar zugewiesen werden, der nicht von anderen Fluggeräten genutzt werden kann, selbst wenn das zugewiesene Fluggerät auf einer Mission ist.{NEWLINE}{NEWLINE}Bietet:{NEWLINE} * HANGARKAPAZITÄT: 1{NEWLINE} * LAGERKAPAZITÄT: 10"
-  STR_ALIEN_CONTAINMENT_UFOPEDIA: "Lebende Außerirdischen benötigen vermutlich eine spezielle Umgebung, um ihre Lebenserhaltungssysteme aufrechtzuerhalten. Die Einrichtung zur Verwahrung kann bis zu 10 außerirdische Lebensformen in isolierten Einheiten halten. Für den Bau dieser Einrichtung werden Außerirdische Materialien benötigt.{NEWLINE}{NEWLINE}Benötigte außerirdische Baumaterialien:{NEWLINE} * AUßERIRDISCHE-LEGIERUNGEN: 30{NEWLINE} * AUßERIDISCHEN-NAHRUNG: 10{NEWLINE} * GEDANKENSONDE: 1"
-  STR_PLASMA_DEFENSES_UFOPEDIA: "Plasma-Strahlverteidigungen bieten einen starken und effizienten Schutz gegen das Eindringen feindlicher Fluggeräte. Für den Bau dieser Einrichtung werden Außerirdische Materialien benötigt.{NEWLINE}{NEWLINE}Benötigte außerirdische Baumaterialien:{NEWLINE} * AUßERIRDISCHE-LEGIERUNGEN: 40{NEWLINE} * ELERIUM-115: 20{NEWLINE} * UFO-ENERGIEQUELLE: 1"
-  STR_FUSION_BALL_DEFENSES_UFOPEDIA: "Fusionsraketen bieten die effektivste Verteidigung gegen Außerirdischenangriffe. Diese Raketen erzeugen eine Antimaterie-Implosion, die alles in einem bestimmten Radius zerstört. Für den Bau dieser Einrichtung werden Außerirdische Materialien benötigt.{NEWLINE}{NEWLINE}Benötigte außerirdische Baumaterialien:{NEWLINE} * AUßERIRDISCHE-LEGIERUNGEN: 60{NEWLINE} * ELERIUM-115: 30{NEWLINE} * UFO-ENERGIEQUELLE: 1"
-  STR_GRAV_SHIELD_UFOPEDIA: "Der Gravitationsschild stößt Außerirdische Fluggeräte ab, die versuchen, in der Nähe der Basis zu landen, lange genug, damit alle Verteidigungssysteme erneut feuern können. In der Praxis verdoppelt dies die Effektivität aller Verteidigungssysteme Ihrer Basis. Für den Bau dieser Einrichtung werden Außerirdische Materialien benötigt.{NEWLINE}{NEWLINE}Benötigte außerirdische Baumaterialien:{NEWLINE} * AUßERIRDISCHE-LEGIERUNGEN: 100{NEWLINE} * ELERIUM-115: 50{NEWLINE} * UFO-ENERGIEQUELLE: 4"
-  STR_MIND_SHIELD_UFOPEDIA: "Da Außerirdische Fluggeräte Gehirnwellen zur Erkennung menschlicher Präsenz nutzen, besteht die effektivste Gegenmaßnahme darin, die Gehirnwellen der Basis abzuschirmen. Diese Einrichtung reduziert die Wahrscheinlichkeit einer Entdeckung durch Außerirdische Fluggeräte drastisch. Für den Bau dieser Einrichtung werden Außerirdische Materialien benötigt.{NEWLINE}{NEWLINE}Benötigte außerirdische Baumaterialien:{NEWLINE} * AUßERIRDISCHE-LEGIERUNGEN: 100{NEWLINE} * ELERIUM-115: 50{NEWLINE} * UFO-ENERGIEQUELLE: 4"
-  STR_PSIONIC_LABORATORY_UFOPEDIA: "Das Psioniklabor kann das psionische Potenzial aller Soldaten auf der Basis bewerten und ihnen die notwendige Ausbildung geben, um ihre psionischen Fähigkeiten zu nutzen. Jedes Labor kann bis zu zehn Soldaten trainieren. Das Training wird am Ende jedes Monats zugewiesen. Psionische Fähigkeiten können in Verbindung mit einem Psi-Verstärker für psionische Angriffe im Kampf eingesetzt werden. Für den Bau dieser Einrichtung werden Außerirdische Materialien benötigt.{NEWLINE}{NEWLINE}Benötigte außerirdische Baumaterialien:{NEWLINE} * AUßERIRDISCHE-LEGIERUNGEN: 100{NEWLINE} * GEDANKENSONDE: 2{NEWLINE} * UFO-NAVIGATION: 2"
-  STR_HYPER_WAVE_DECODER_UFOPEDIA: "Außerirdische Kommunikation basiert auf einer supradimensionalen Welle, die sich nahezu augenblicklich ausbreitet. Die Dekodereinrichtung fängt UFO-Übertragungen ab und entschlüsselt die Informationen. Dadurch werden Typ des UFOs, die Außerirdischenrasse und die Art der Aktivität sichtbar. Für den Bau dieser Einrichtung werden Außerirdische Materialien benötigt.{NEWLINE}{NEWLINE}Benötigte außerirdische Baumaterialien:{NEWLINE} * AUßERIRDISCHE-LEGIERUNGEN: 60{NEWLINE} * ELERIUM-115: 30{NEWLINE} * UFO-NAVIGATION: 4"
+  STR_ALIEN_CONTAINMENT_UFOPEDIA: "Lebende Außerirdischen benötigen vermutlich eine spezielle Umgebung, um ihre Lebenserhaltungssysteme aufrechtzuerhalten. Die Einrichtung zur Verwahrung kann bis zu 10 außerirdische Lebensformen in isolierten Einheiten halten. Für den Bau dieser Einrichtung werden Außerirdische Materialien benötigt.{NEWLINE}{NEWLINE}Benötigte außerirdische Baumaterialien:{NEWLINE} * AUSSERIRDISCHE-LEGIERUNGEN: 30{NEWLINE} * AUSSERIRDISCHEN-NAHRUNG: 10{NEWLINE} * GEDANKENSONDE: 1"
+  STR_PLASMA_DEFENSES_UFOPEDIA: "Plasma-Strahlverteidigungen bieten einen starken und effizienten Schutz gegen das Eindringen feindlicher Fluggeräte. Für den Bau dieser Einrichtung werden Außerirdische Materialien benötigt.{NEWLINE}{NEWLINE}Benötigte außerirdische Baumaterialien:{NEWLINE} * AUSSERIRDISCHE-LEGIERUNGEN: 40{NEWLINE} * ELERIUM-115: 20{NEWLINE} * UFO-ENERGIEQUELLE: 1"
+  STR_FUSION_BALL_DEFENSES_UFOPEDIA: "Fusionsraketen bieten die effektivste Verteidigung gegen Außerirdischenangriffe. Diese Raketen erzeugen eine Antimaterie-Implosion, die alles in einem bestimmten Radius zerstört. Für den Bau dieser Einrichtung werden Außerirdische Materialien benötigt.{NEWLINE}{NEWLINE}Benötigte außerirdische Baumaterialien:{NEWLINE} * AUSSERIRDISCHE-LEGIERUNGEN: 60{NEWLINE} * ELERIUM-115: 30{NEWLINE} * UFO-ENERGIEQUELLE: 1"
+  STR_GRAV_SHIELD_UFOPEDIA: "Der Gravitationsschild stößt Außerirdische Fluggeräte ab, die versuchen, in der Nähe der Basis zu landen, lange genug, damit alle Verteidigungssysteme erneut feuern können. In der Praxis verdoppelt dies die Effektivität aller Verteidigungssysteme Ihrer Basis. Für den Bau dieser Einrichtung werden Außerirdische Materialien benötigt.{NEWLINE}{NEWLINE}Benötigte außerirdische Baumaterialien:{NEWLINE} * AUSSERIRDISCHE-LEGIERUNGEN: 100{NEWLINE} * ELERIUM-115: 50{NEWLINE} * UFO-ENERGIEQUELLE: 4"
+  STR_MIND_SHIELD_UFOPEDIA: "Da Außerirdische Fluggeräte Gehirnwellen zur Erkennung menschlicher Präsenz nutzen, besteht die effektivste Gegenmaßnahme darin, die Gehirnwellen der Basis abzuschirmen. Diese Einrichtung reduziert die Wahrscheinlichkeit einer Entdeckung durch Außerirdische Fluggeräte drastisch. Für den Bau dieser Einrichtung werden Außerirdische Materialien benötigt.{NEWLINE}{NEWLINE}Benötigte außerirdische Baumaterialien:{NEWLINE} * AUSSERIRDISCHE-LEGIERUNGEN: 100{NEWLINE} * ELERIUM-115: 50{NEWLINE} * UFO-ENERGIEQUELLE: 4"
+  STR_PSIONIC_LABORATORY_UFOPEDIA: "Das Psioniklabor kann das psionische Potenzial aller Soldaten auf der Basis bewerten und ihnen die notwendige Ausbildung geben, um ihre psionischen Fähigkeiten zu nutzen. Jedes Labor kann bis zu zehn Soldaten trainieren. Das Training wird am Ende jedes Monats zugewiesen. Psionische Fähigkeiten können in Verbindung mit einem Psi-Verstärker für psionische Angriffe im Kampf eingesetzt werden. Für den Bau dieser Einrichtung werden Außerirdische Materialien benötigt.{NEWLINE}{NEWLINE}Benötigte außerirdische Baumaterialien:{NEWLINE} * AUSSERIRDISCHE-LEGIERUNGEN: 100{NEWLINE} * GEDANKENSONDE: 2{NEWLINE} * UFO-NAVIGATION: 2"
+  STR_HYPER_WAVE_DECODER_UFOPEDIA: "Außerirdische Kommunikation basiert auf einer supradimensionalen Welle, die sich nahezu augenblicklich ausbreitet. Die Dekodereinrichtung fängt UFO-Übertragungen ab und entschlüsselt die Informationen. Dadurch werden Typ des UFOs, die Außerirdischenrasse und die Art der Aktivität sichtbar. Für den Bau dieser Einrichtung werden Außerirdische Materialien benötigt.{NEWLINE}{NEWLINE}Benötigte außerirdische Baumaterialien:{NEWLINE} * AUSSERIRDISCHE-LEGIERUNGEN: 60{NEWLINE} * ELERIUM-115: 30{NEWLINE} * UFO-NAVIGATION: 4"
 #END FACILITIES
 
 #BEGIN CRAFTS
@@ -331,7 +331,7 @@ de:
   HOVERDRONE_SCOUT_ARMOR: "Kampfanalyse: Schwebedrohne/Späher"
   STR_HOVERDRONE_SCOUT_CORPSE: "Beschädigte SchwDrohne/Späher"
   STR_HOVERDRONE_SCOUT_REPAIR: "Reparatur SchwDrohne/Scout"
-  STR_HOVERDRONE_SCOUT_UFOPEDIA: "Die Scout-Version unserer 3D-manuvrierten Drohnen verfügt über die gleiche Schadensresistenz wie unsere schwebenden Schweren Waffenplattformen bei geringerer Größe. Optimal zum Aufspüren von Gegnern in unübersichtlichem oder gefährlichem Gelände. Die Rauchwerferfunktion bietet bei Bedarf Deckung und macht sie zu einem leistungsfähigen Aufklärungsgerät. Zusätzlich kann sie eine begrenzte Anzahl von Elektro-Leuchtfackeln für die Beleuchtung bei Nachteinsätzen abfeuern."
+  STR_HOVERDRONE_SCOUT_UFOPEDIA: "Die Scout-Version unserer 3D-manövrierten Drohnen verfügt über die gleiche Schadensresistenz wie unsere schwebenden Schweren Waffenplattformen bei geringerer Größe. Optimal zum Aufspüren von Gegnern in unübersichtlichem oder gefährlichem Gelände. Die Rauchwerferfunktion bietet bei Bedarf Deckung und macht sie zu einem leistungsfähigen Aufklärungsgerät. Zusätzlich kann sie eine begrenzte Anzahl von Elektro-Leuchtfackeln für die Beleuchtung bei Nachteinsätzen abfeuern."
   STR_UPGRADE_HOVERDRONE_SCOUT_TO_HOVER_SCANNER: "SchwDrohne/Scout -> SchwScanner"
   STR_UPGRADE_HOVERDRONE_SCOUT_TO_HOVER_ADVANCED_MEDIKIT: "SchwDrohne/Scout -> SchwFtgMedikit"
   STR_UPGRADE_HOVERDRONE_SCOUT_TO_HOVER_TASER: "SchwDrohne/Scout -> SchwTaser"
@@ -351,7 +351,7 @@ de:
   STR_HOVERDRONE_ADVANCED_MEDIKIT_WEAPON: "Schwebedrohne FtgMedikit"
   STR_HOVERDRONE_ADVANCED_MEDIKIT_CORPSE: "Beschädigte SchwDrohne/FtgMedikit"
   STR_HOVERDRONE_ADVANCED_MEDIKIT_REPAIR: "Reparatur SchwDrohne/FtgMedikit"
-  STR_HOVERDRONE_ADVANCED_MEDIKIT_UFOPEDIA: "Der automatisierte, 3D-manuvrierfähige Sanitäter ist für Stabilisierung, Heilung und Wiederbelebung selbst in den gefährlichsten Situationen ausgelegt. Allerdings musste seine Panzerung reduziert werden. Er verfügt über mehr medizinische Ausrüstung zur Behandlung von Freund und Feind im Einsatz. Eine Überarbeitung des Diagnose- und Anwendungsmoduls ermöglicht zudem schnellere Behandlung. Enthält doppelt so viele Ladungen wie ein FtgMedikit und ist doppelt so effektiv."
+  STR_HOVERDRONE_ADVANCED_MEDIKIT_UFOPEDIA: "Der automatisierte, 3D-manövrierfähige Sanitäter ist für Stabilisierung, Heilung und Wiederbelebung selbst in den gefährlichsten Situationen ausgelegt. Allerdings musste seine Panzerung reduziert werden. Er verfügt über mehr medizinische Ausrüstung zur Behandlung von Freund und Feind im Einsatz. Eine Überarbeitung des Diagnose- und Anwendungsmoduls ermöglicht zudem schnellere Behandlung. Enthält doppelt so viele Ladungen wie ein FtgMedikit und ist doppelt so effektiv."
   STR_UPGRADE_HOVERDRONE_ADVANCED_MEDIKIT_TO_HOVER_SCOUT: "SchwDrohne/FtgMedikit -> SchwSpäher"
   STR_UPGRADE_HOVERDRONE_ADVANCED_MEDIKIT_TO_HOVER_SCANNER: "SchwDrohne/FtgMedikit -> SchwScanner"
   STR_UPGRADE_HOVERDRONE_ADVANCED_MEDIKIT_TO_HOVER_TASER: "SchwDrohne/FtgMedikit -> SchwTaser"
@@ -361,7 +361,7 @@ de:
   STR_HOVERDRONE_TASER_WEAPON: "Schwebedrohnen Taser"
   STR_HOVERDRONE_TASER_CORPSE: "Beschädigte SchwDrohne/Taser"
   STR_HOVERDRONE_TASER_REPAIR: "Reparatur SchwDrohne/Taser"
-  STR_HOVERDRONE_TASER_UFOPEDIA: "Die 3D-manuvrierfähige, mit Taser bewaffnete Drohne ist optimal geeignet, um Außerirdischen lebend zu fangen oder Zivilisten in gefährlichen Situationen zu neutralisieren. Durch die Umrüstung auf ein Schwebechassis wurde ein Elerium-115-Generator als Energiequelle für das Taser-Modul integriert, wodurch unbegrenzte Ladungen möglich werden. Um die Dauerfeuerfähigkeit zu erhalten, musste ein Überkondensator installiert werden, was die Panzerung reduziert. Verlängerte Taserleitungen ermöglichen eine deutlich größere Reichweite und erleichtern das Ausschalten vieler Gegner."
+  STR_HOVERDRONE_TASER_UFOPEDIA: "Die 3D-manövrierfähige, mit Taser bewaffnete Drohne ist optimal geeignet, um Außerirdischen lebend zu fangen oder Zivilisten in gefährlichen Situationen zu neutralisieren. Durch die Umrüstung auf ein Schwebechassis wurde ein Elerium-115-Generator als Energiequelle für das Taser-Modul integriert, wodurch unbegrenzte Ladungen möglich werden. Um die Dauerfeuerfähigkeit zu erhalten, musste ein Überkondensator installiert werden, was die Panzerung reduziert. Verlängerte Taserleitungen ermöglichen eine deutlich größere Reichweite und erleichtern das Ausschalten vieler Gegner."
   STR_UPGRADE_HOVERDRONE_TASER_TO_HOVER_SCOUT: "SchwDrohne/Taser -> SchwSpäher"
   STR_UPGRADE_HOVERDRONE_TASER_TO_HOVER_SCANNER: "SchwDrohne/Taser -> SchwScanner"
   STR_UPGRADE_HOVERDRONE_TASER_TO_HOVER_ADVANCED_MEDIKIT: "SchwDrohne/Taser -> SchwFtgMedikit"
@@ -411,7 +411,7 @@ de:
   STR_ALLOY_TANK_ROCKET_LAUNCHER: "Legierungspanzer/Raketenwerfer"
   ALLOY_TANK_ROCKET_LAUNCHER_ARMOR: "Kampfanalyse: Legierungspanzer/Raketenwerfer"
   STR_ALLOY_TANK_ROCKET_LAUNCHER_CORPSE: "Beschädigter LegPanzer/Raketenwerfer"
-  STR_ALLOY_TANK_ROCKET_LAUNCHER_REPAIR: "Reparatur LegPanzer/Raketewerfer"
+  STR_ALLOY_TANK_ROCKET_LAUNCHER_REPAIR: "Reparatur LegPanzer/Raketenwerfer"
   STR_ALLOY_TANK_ROCKET_LAUNCHER_UFOPEDIA: "Dieser standardmäßige Raketenwerferpanzer wurde mit leichter, widerstandsfähiger Außerirdischenlegierungsrüstung ausgestattet. Seine Überlebensfähigkeit unter Beschuss wurde deutlich erhöht und er ist etwas schneller. Seine Hauptwaffe kann nun zusätzlich im Autoshot-Modus betrieben werden und zwei Raketen in einer Salve abfeuern."
   STR_UPGRADE_ALLOY_TANK_ROCKET_LAUNCHER_TO_ALLOY_CANNON: "LegPanzer/RaketenWer -> LegKanone"
   STR_UPGRADE_ALLOY_TANK_ROCKET_LAUNCHER_TO_ALLOY_LASER: "LegPanzer/RaketenWer -> LegLaser"
@@ -450,7 +450,7 @@ de:
   HOVERTANK_PLASMA_ARMOR: "Kampf-Analyse: Schwebepanzer/Plasma"
   STR_HOVERTANK_PLASMA_CORPSE: "Beschädigter SchwPanzer/Plasma"
   STR_HOVERTANK_PLASMA_REPAIR: "Reparatur SchwPanzer/Plasma"
-  STR_HOVERTANK_PLASMA_UFOPEDIA: "Außerirdischen Technologie hat dem SWP neues Leben eingehaucht. Die zusätzliche 3D-Manövrierfähigkeit und die Feuerkraft von Plasmakanonen sind eine tödliche Kombination. Dieser Panzer kann anhaltendes Automatikfeuer auf mittlere Distanz abgeben und Ziele auch knapp außerhalb der Sichtlinie präzise treffen."
+  STR_HOVERTANK_PLASMA_UFOPEDIA: "Außerirdische Technologie hat dem SWP neues Leben eingehaucht. Die zusätzliche 3D-Manövrierfähigkeit und die Feuerkraft von Plasmakanonen sind eine tödliche Kombination. Dieser Panzer kann anhaltendes Automatikfeuer auf mittlere Distanz abgeben und Ziele auch knapp außerhalb der Sichtlinie präzise treffen."
   STR_UPGRADE_HOVERTANK_PLASMA_TO_LAUNCHER: "SchwPanzer/Plasma -> SchwWerfer"
 
   HOVERTANK_LAUNCHER_ARMOR: "Kampf-Analyse: Schwebepanzer/Werfer"
@@ -631,7 +631,7 @@ de:
 
   STR_HEAVY_PLASMA_ELERIUM_CLIP: "Schweres Plasmagewehr-Eleriummagazin"
   STR_HEAVY_PLASMA_ELERIUM_CLIP_UFOPEDIA: "Diese verbesserte Munition für das schwere Plasma basiert direkt auf Elerium-115 in einer speziellen räumlichen Konfiguration. Sie besitzt enorme Zerstörungskraft und enthält eine sehr große Menge Elerium-115."
-  STR_HEAVY_PLASMA_MANU_UNLOCK: "Jedes Schweres Plasmagewehr-Magazin"
+  STR_HEAVY_PLASMA_MANU_UNLOCK: "Jedes Schwere Plasmagewehr-Magazin"
 
   STR_PLASMA_SHOTGUN: "Plasmaschrotflinte"
   STR_PLASMA_SHOTGUN_CLIP: "Plasmaschrotflinte-Magazin"
@@ -731,7 +731,7 @@ de:
   STR_WASPITE_NAVIGATOR: "Waspite-Navigator"
   STR_WASPITE_LEADER: "Waspite-Anführer"
   STR_WASPITE_COMMANDER: "Waspite-Kommandant"
-  STR_WASPITE_UFOPEDIA: "Waspite sind Elite-Terroragenten und Kampfeinheiten. Sie sind sehr aggressiv, genetisch konstruiert und kybernetisch verbessert, was sie zu furchterregenden Gegnern macht. Ihre allgemeine Zerbrechlichkeit deutet jedoch eher auf eine Artillerierolle als auf Infanterie hin. Die Spiralvorrichtung, die ihren ursprünglichen Körper ersetzt, erzeugt ein Anti-Schwerkraft-Feld und ermöglicht ihnen das schweben."
+  STR_WASPITE_UFOPEDIA: "Waspite sind Elite-Terroragenten und Kampfeinheiten. Sie sind sehr aggressiv, genetisch konstruiert und kybernetisch verbessert, was sie zu furchterregenden Gegnern macht. Ihre allgemeine Zerbrechlichkeit deutet jedoch eher auf eine Artillerierolle als auf Infanterie hin. Die Spiralvorrichtung, die ihren ursprünglichen Körper ersetzt, erzeugt ein Anti-Schwerkraft-Feld und ermöglicht ihnen das Schweben."
   STR_WASPITE_CORPSE: "Toter Waspite"
   STR_WASPITE_AUTOPSY: "Waspite-Autopsie"
   STR_WASPITE_AUTOPSY_UFOPEDIA: "Die Anatomie dieser Kreatur grenzt an Wahnsinn. Der Körper besteht aus einem spiralförmigen Lebenserhaltungssystem, kombiniert mit einer symbiotischen, bioengineerten Pflanze. Daran angeheftet sind ein Paar mechanische Arme und der insektenartige Kopf der Kreatur, vermutlich der einzige erhaltene Teil der ursprünglichen Spezies. Der Pflanzenteil des Körpers ist besonders feuerempfindlich."
@@ -770,7 +770,7 @@ de:
   STR_SECTOID_ELITE_NAVIGATOR: "Sektoid Elite-Navigator"
   STR_SECTOID_ELITE_LEADER: "Sektoid Elite-Anführer"
   STR_SECTOID_ELITE_COMMANDER: "Sektoid Elite-Kommandant"
-  STR_SECTOID_ELITE_UFOPEDIA: "Im Grunde ein Sektoid, teilt diese Spezies viele Gemeinsamkeiten mit ihnen, besitzt jedoch deutlich stärkere psionische Fähigkeiten. Sie sind außerdem etwas größer, mit kleineren, kompakteren Köpfen. Erstaunlicherweise sind ihre Vitalwerte deutlich höher als bei normalen Sektoiden. Auf der Erde tragen sie offenbar einen Art Umweltschutzanzug, der gleichzeitig als persönliche Panzerung dient."
+  STR_SECTOID_ELITE_UFOPEDIA: "Im Grunde ein Sektoid, teilt diese Spezies viele Gemeinsamkeiten mit ihnen, besitzt jedoch deutlich stärkere psionische Fähigkeiten. Sie sind außerdem etwas größer, mit kleineren, kompakteren Köpfen. Erstaunlicherweise sind ihre Vitalwerte deutlich höher als bei normalen Sektoiden. Auf der Erde tragen sie offenbar eine Art Umweltschutzanzug, der gleichzeitig als persönliche Panzerung dient."
   STR_SECTOID_ELITE_CORPSE: "Toter Sektoid Elite"
   STR_SECTOID_ELITE_AUTOPSY: "Sektoid Elite-Autopsie"
   STR_SECTOID_ELITE_AUTOPSY_UFOPEDIA: "Diese Spezies ist tatsächlich ein Sektoid, jedoch unterscheidet sich ihre DNA in einigen kleinen, aber entscheidenden Punkten, was die leicht andere Physiologie, die erhöhte Vitalität und die stärkeren psionischen Kräfte erklärt."
@@ -851,7 +851,7 @@ de:
   STR_ARMORED_CYBERDISC: "Gepanzerte Cyberdisc"
   ARMORED_CYBERDISC_ARMOR: "Kampfanalyse: Gepanzerte Cyberdisc"
   STR_ARMORED_CYBERDISC_TERRORIST: "Gepanzerte Cyberdisc-Terrorist"
-  STR_ARMORED_CYBERDISC_UFOPEDIA: "Dies scheint eine verbesserte Version der zuvor angetroffenen Cyberdiscs zu sein, denen wir bereits in einigen ernsthaften Gefechten begegnet sind. Ihre Waffen wurde aufgerüstet und ist nun in der Lage, automatische Feuerstöße abzugeben."
+  STR_ARMORED_CYBERDISC_UFOPEDIA: "Dies scheint eine verbesserte Version der zuvor angetroffenen Cyberdiscs zu sein, denen wir bereits in einigen ernsthaften Gefechten begegnet sind. Ihre Waffe wurde aufgerüstet und ist nun in der Lage, automatische Feuerstöße abzugeben."
   STR_ARMORED_CYBERDISC_CORPSE: "Gepanzerte Cyberdisc Wrack"
   STR_ARMORED_CYBERDISC_AUTOPSY: "Gepanzerte Cyberdisc-Autopsie"
   STR_ARMORED_CYBERDISC_AUTOPSY_UFOPEDIA: "Die Panzerung dieses Cyberdiscs wurde erheblich verbessert, wodurch er äußerst widerstandsfähig gegen hochexplosive Munition und sehr widerstandsfähig gegen konventionelle Waffen ist. Laserwaffen werden empfohlen, um ihn zu zerstören."
@@ -881,7 +881,7 @@ de:
 
 #BEGIN ALIEN RESEARCH
   STR_THE_ALIEN_THREAT: "Die Außerirdischenbedrohung"
-  STR_THE_ALIEN_THREAT_UFOPEDIA: "Wie im ersten X-Com-Briefing erläutert, ist es von höchster Bedeutung, alle laufenden außerirdischen Aktivitäten zu untersuchen und deren Absichten herauszufinden. Wir wissen nicht, was sie von uns wollen, aber Berichte aus dem zivilen, wissenschaftlichen und militärischen Bereich deuten nicht auf friedliche Absichten hin.{NEWLINE}Beobachtete Viehverstümmelungen in Agrarregionen sowie Kornkreise deuten auf eine wachsende außerirdische Aktivität hin. Wir hoffen, dass dies nicht zu Panikattacken führt, sollte die Außerirdischen Aktivität weiter zunehmen.{NEWLINE}Es gibt außerdem Berichte von überall auf der Erde über die Entführung von Menschen und mögliche Experimente an ihnen. Dies ist höchst besorgniserregend und könnte Massenhysterie und Panik auslösen, wenn es nicht verhindert wird."
+  STR_THE_ALIEN_THREAT_UFOPEDIA: "Wie im ersten X-Com-Briefing erläutert, ist es von höchster Bedeutung, alle laufenden außerirdischen Aktivitäten zu untersuchen und deren Absichten herauszufinden. Wir wissen nicht, was sie von uns wollen, aber Berichte aus dem zivilen, wissenschaftlichen und militärischen Bereich deuten nicht auf friedliche Absichten hin.{NEWLINE}Beobachtete Viehverstümmelungen in Agrarregionen sowie Kornkreise deuten auf eine wachsende außerirdische Aktivität hin. Wir hoffen, dass dies nicht zu Panikattacken führt, sollte die außerirdische Aktivität weiter zunehmen.{NEWLINE}Es gibt außerdem Berichte von überall auf der Erde über die Entführung von Menschen und mögliche Experimente an ihnen. Dies ist höchst besorgniserregend und könnte Massenhysterie und Panik auslösen, wenn es nicht verhindert wird."
 
   STR_ALIEN_INVASION: "Außerirdische Invasion"
   STR_ALIEN_INVASION_UFOPEDIA: "Nach Auswertung aller Daten aus dem außerirdischen Datenkern und der Vernehmung unserer Gefangenen können wir nun sicher sagen, dass das Ziel der Ankunft der Außerirdischen auf der Erde eine großangelegte Invasion ist.{NEWLINE}Um mehr über ihre Taktiken, Strategien und Technologien zu erfahren, müssen wir mehr Außerirdischen lebend gefangen nehmen und verhören. Bevorzugt sollten Exemplare sein, die mit ihrer Technologie, Bewaffnung und Operationen vertraut sind. Wir gehen davon aus, dass die größeren UFOs wahrscheinlich mindestens einen Außerirdischen Anführer enthalten."
@@ -891,10 +891,10 @@ de:
   STR_THE_MARTIAN_SOLUTION_UFOPEDIA: "Unsere Forschung weist nun auf den Mars als Basis der außerirdischen Operationen hin. Die Basis ist gut versteckt und enthält alle Produktions- und Klonanlagen, die für die Infiltration der Erde notwendig sind. Außerdem scheint sie über einen Kontrollcomputer zu verfügen, der die gesamte Operation steuert. Die bienenstockähnliche außerirdische Gesellschaft hat offenbar eine Art 'Königin'. Dies ist ihre grundlegende Schwäche – wenn wir das 'Gehirn' eliminieren, stirbt der Körper. Wir müssen unsere Forschung verstärken, bevor es zu spät ist. Um Fortschritte zu erzielen, müssen wir die höchstrangigen Außerirdischen – die Ethereal-Kommandanten – fangen, die nur in Basen der Ethereal-Rasse zu finden sind."
 
   STR_PLASMA_WEAPONS: "Außerirdische Plasmawaffen"
-  STR_PLASMA_WEAPONS_UFOPEDIA: "Die anfänglichen Thesen zur Funktionsweise dieser Waffen wurden bestätigt. Die Informationen aus dem Außerirdischen Datenkerntenkern ermöglichen es uns, diese Waffen zu untersuchen und ihre Grundfunktionen zu verstehen. Weitere Forschung ist notwendig, ebenso wie jemand, der die Anpassung der Waffensysteme an das Erd-Gravitationsfeld erklären kann. Die Plasmawaffen der Außerirdischen sind im Kampf extrem tödlich."
+  STR_PLASMA_WEAPONS_UFOPEDIA: "Die anfänglichen Thesen zur Funktionsweise dieser Waffen wurden bestätigt. Die Informationen aus dem Außerirdischen Datenkern ermöglichen es uns, diese Waffen zu untersuchen und ihre Grundfunktionen zu verstehen. Weitere Forschung ist notwendig, ebenso wie jemand, der die Anpassung der Waffensysteme an das Erd-Gravitationsfeld erklären kann. Die Plasmawaffen der Außerirdischen sind im Kampf extrem tödlich."
 
   STR_LAUNCHER_WEAPONS: "Außerirdische Werferwaffen"
-  STR_LAUNCHER_WEAPONS_UFOPEDIA: "Die Außerirdischen scheinen eine Art Werferwaffen einzusetzen, die unseren Raketenwerfern sehr ähnlich sind. Wir müssen mehr Informationen über diese effektiven Waffensysteme aus Verhören und dem Außerirdischen Datenkerntenkern gewinnen."
+  STR_LAUNCHER_WEAPONS_UFOPEDIA: "Die Außerirdischen scheinen eine Art Werferwaffen einzusetzen, die unseren Raketenwerfern sehr ähnlich sind. Wir müssen mehr Informationen über diese effektiven Waffensysteme aus Verhören und dem Außerirdischen Datenkern gewinnen."
 
   STR_ALIEN_BIOLOGY: "Außerirdische Biologie"
   STR_ALIEN_BIOLOGY_UFOPEDIA: "Die DNA der Außerirdischen zeigt bemerkenswerte Ähnlichkeiten mit unserer eigenen. Dennoch deutet die genetische Struktur auf ein sehr hohes Alter hin, deutlich älter als unsere eigene. Bestimmte Fragmente scheinen künstlich hinzugefügt, vermutlich aus irdischen Organismen entnommen worden zu sein. Vermutlich handelt es sich um eine genetische Anpassung an die Umwelt. Das Immunsystem wirkt schwach, daher ist es entscheidend, genau zu klären, wie sie sich ernähren und wie ihr Fortpflanzungszyklus funktioniert, um sie für Verhöre richtig unterbringen zu können. Größere Außerirdischen Anlagen könnten Antworten liefern."
@@ -912,7 +912,7 @@ de:
 #BEGIN UFO COMPONENTS
   STR_ALIEN_ALLOYS_UFOPEDIA: "Außerirdische Schiffe werden aus speziellen Legierungen mit einzigartigen Eigenschaften gebaut. Sie sind extrem leicht und haltbar und können durch elektromagnetische Verfahren geformt werden. Dieses Material kann nicht reproduziert werden, findet aber in vielen Herstellungsprozessen Verwendung."
 
-  STR_UFO_CONSTRUCTION_UFOPEDIA: "Außerirdische Schiffe bestehen aus drei Hauptkomponenten – einer Energiequelle, einem Navigationssystem und einem Rumpf aus außerirdischen Legierungen. Der Rumpf ist speziell konstruiert, um Gravitationswellen zu lenken und zu kontrollieren. Zusätzlich wird eine kleine Menge Elerium benötigt, um die Energiequelle zu betreiben. Sobald die Konstruktionsprinzipien verstanden und die Funktionen jeder Komponente bekannt sind, ist es möglich, diese Schiffstypen nachzubauen. Dafür müssen wir Gefangene mit technischen und navigationsspezifischen Fähigkeiten verhören; für lange Raumflüge benötigen wir möglicherweise die Unterstützung außerirdischer Ärtze."
+  STR_UFO_CONSTRUCTION_UFOPEDIA: "Außerirdische Schiffe bestehen aus drei Hauptkomponenten – einer Energiequelle, einem Navigationssystem und einem Rumpf aus außerirdischen Legierungen. Der Rumpf ist speziell konstruiert, um Gravitationswellen zu lenken und zu kontrollieren. Zusätzlich wird eine kleine Menge Elerium benötigt, um die Energiequelle zu betreiben. Sobald die Konstruktionsprinzipien verstanden und die Funktionen jeder Komponente bekannt sind, ist es möglich, diese Schiffstypen nachzubauen. Dafür müssen wir Gefangene mit technischen und navigationsspezifischen Fähigkeiten verhören; für lange Raumflüge benötigen wir möglicherweise die Unterstützung außerirdischer Ärzte."
 #END UFO COMPONENTS
 
 #BEGIN NEW UFOS
@@ -968,7 +968,7 @@ de:
 
   STR_MEDAL_ALLUFOS: "TECHINT Abzeichen"
   STR_MEDAL_ALLUFOS_DESCRIPTION: "Für einen Soldaten, der an Missionen für jeden UFO-Typ teilgenommen hat."
-  STR_MEDAL_ALLUFOS_UFOPEDIA: "TECHINT oder Technical Intelligence bezieht sich auf Wissensaneignung\nüber feindliche Fähigkeiten durch die Ausnutzung eroberter Ausrüstung.{NEWLINE}{NEWLINE}X-COM gewinnt mit jedem geborgenen UFO an Wissen und Material.{NEWLINE}{NEWLINE}Soldaten erhalten die Auszeichnung für die Teilnahme in Missionen mit jedem UFO-Typ. Einmalige Auszeichnung."
+  STR_MEDAL_ALLUFOS_UFOPEDIA: "TECHINT oder Technical Intelligence bezieht sich auf Wissensaneignung{NEWLINE}über feindliche Fähigkeiten durch die Ausnutzung eroberter Ausrüstung.{NEWLINE}{NEWLINE}X-COM gewinnt mit jedem geborgenen UFO an Wissen und Material.{NEWLINE}{NEWLINE}Soldaten erhalten die Auszeichnung für die Teilnahme in Missionen mit jedem UFO-Typ. Einmalige Auszeichnung."
 
   STR_MEDAL_ANTITERROR: "Herakles-Medaille"
   STR_MEDAL_ANTITERROR_DESCRIPTION: "Für einen Soldaten, der alle Arten von Terrorgegnern ausgeschaltet hat."
@@ -1056,7 +1056,7 @@ de:
 
   STR_MEDAL_MIA: "Orden der Vergessenen"
   STR_MEDAL_MIA_DESCRIPTION: "Für einen Soldaten, der verlorenging, und seine Hingabe an die Verteidigung der Erde"
-  STR_MEDAL_MIA_UFOPEDIA: " '...wir zollen den Männern und Frauen, die nicht vom Schlachtfeld zurückgekehrt sind, unseren Respekt... wir werden ihre Opfer niemals vergessen... wir werden ihr Andenken für immer ehren.' {NEWLINE}- Barack Dronenmord Obama{NEWLINE}{NEWLINE}Die entsetzliche Unabdinglichkeit, einen gefallenen Genossen zurückzulassen, kann nicht bestritten werden.  X-Com ehrt jene, die in solcher Weise mehr als ihren Teil geleistet haben.{NEWLINE}{NEWLINE}DIeser Orden ist für Soldaten, die vermisst werden. Wir ehren die, die nicht widerkehrten."
+  STR_MEDAL_MIA_UFOPEDIA: " '...wir zollen den Männern und Frauen, die nicht vom Schlachtfeld zurückgekehrt sind, unseren Respekt... wir werden ihre Opfer niemals vergessen... wir werden ihr Andenken für immer ehren.' {NEWLINE}- Barack Dronenmord Obama{NEWLINE}{NEWLINE}Die entsetzliche Unabdinglichkeit, einen gefallenen Genossen zurückzulassen, kann nicht bestritten werden.  X-Com ehrt jene, die in solcher Weise mehr als ihren Teil geleistet haben.{NEWLINE}{NEWLINE}Dieser Orden ist für Soldaten, die vermisst werden. Wir ehren die, die nicht wiederkehrten."
 
   STR_MEDAL_MINDCONTROL: "Imperio"
   STR_MEDAL_MINDCONTROL_DESCRIPTION: "Für einen Soldaten, der den Geist des Feindes vollständig beherrscht hat."
@@ -1136,7 +1136,7 @@ de:
 
   STR_MEDAL_TOTAL_KNOCKED_OUT: "Heldentum-Medaille"
   STR_MEDAL_TOTAL_KNOCKED_OUT_DESCRIPTION: "Für einen Soldaten, der bis zum Letzten kämpfte."
-  STR_MEDAL_TOTAL_KNOCKED_OUT_UFOPEDIA: "'Nur ein Mann, der weiß, wie es ist, besiegt zu werden, kann den Grund seiner Seele erreichen und das Extra Bisschen Stärke packen, die es braucht, um ein ausgeglichenes Match zu gewinnen.'{NEWLINE} -- Muhammad Ali{NEWLINE}{NEWLINE} Diese Medaille wird dem Soldaten verliehen, der bis zur letzten Neige seiner Stärke gekämpft hat! Diese Medaille wird an Soldaten verliehen, die auf dem Schlachtfeld ohnmächtig wurden, aber überlebten.{NEWLINE}{NEWLINE} Die Medaille wird für je zwei Ohnmachten verliehen, bis zu einem Maximum von 8 Stufen (für 4 Stufen der Zitierung)."
+  STR_MEDAL_TOTAL_KNOCKED_OUT_UFOPEDIA: "'Nur ein Mann, der weiß, wie es ist, besiegt zu werden, kann den Grund seiner Seele erreichen und das extra bisschen Stärke packen, die es braucht, um ein ausgeglichenes Match zu gewinnen.'{NEWLINE} -- Muhammad Ali{NEWLINE}{NEWLINE} Diese Medaille wird dem Soldaten verliehen, der bis zur letzten Neige seiner Stärke gekämpft hat! Diese Medaille wird an Soldaten verliehen, die auf dem Schlachtfeld ohnmächtig wurden, aber überlebten.{NEWLINE}{NEWLINE} Die Medaille wird für je zwei Ohnmachten verliehen, bis zu einem Maximum von 8 Stufen (für 4 Stufen der Zitierung)."
 
   STR_MEDAL_TOTAL_LONE_SURVIVOR: "Stern der Tapferkeit"
   STR_MEDAL_TOTAL_LONE_SURVIVOR_DESCRIPTION: "Für einen Soldaten, der als Einziger eine Mission überlebte."
@@ -1164,11 +1164,11 @@ de:
 
   STR_MEDAL_VALIANT_CRUX: "Ritterlichkeits-Crux"
   STR_MEDAL_VALIANT_CRUX_DESCRIPTION: "Für einen Soldaten, der alle Zivilisten während einer Terrormission beschützt hat."
-  STR_MEDAL_VALIANT_CRUX_UFOPEDIA: "'Der wahre Soldat kämpft, weil er liebt, was er in seinem Rücken hat und nicht, weil er hasst, was vor ihm steht.'{NEWLINE}    --G. K. CHESTERTON {NEWLINE}{NEWLINE}Wenn Terror losbricht, ist es nur eine winzige Schar, die so überwältigend zurückschlagen kann, dass alle unschuldigen Zivilisten von der unmenschlichen Bedrohung verschont bleiben.{NEWLINE}{NEWLINE}Alle Soldaten erhalten diese Auszeichnung für die Teilnahme an einer Terror Mission bei der alle Zivilisten gerettet wurden. Diese Auszeichnung hat 4 Stufen."
+  STR_MEDAL_VALIANT_CRUX_UFOPEDIA: "'Der wahre Soldat kämpft, weil er liebt, was er in seinem Rücken hat und nicht, weil er hasst, was vor ihm steht.'{NEWLINE}    --G. K. CHESTERTON {NEWLINE}{NEWLINE}Wenn Terror losbricht, ist es nur eine winzige Schar, die so überwältigend zurückschlagen kann, dass alle unschuldigen Zivilisten von der unmenschlichen Bedrohung verschont bleiben.{NEWLINE}{NEWLINE}Alle Soldaten erhalten diese Auszeichnung für die Teilnahme an einer Terrormission, bei der alle Zivilisten gerettet wurden. Diese Auszeichnung hat 4 Stufen."
 
   STR_MEDAL_WEAPON_PROFICIENCY: "Waffenkönnen-Medaille"
-  STR_MEDAL_WEAPON_PROFICIENCY_DESCRIPTION: "Für einen Soldaten der sich an {0}.auszeichnete."
-  STR_MEDAL_WEAPON_PROFICIENCY_UFOPEDIA: "'Alles, was wert ist, beschossen zu werten, ist wert, zweimal beschossen zu werden. Munition ist billig. Leben ist teuer.'{NEWLINE}   -- US Ranger Rules for Gunfighting{NEWLINE}{NEWLINE}Diese Medaille ehrt außerordentliche Fertigkeiten mit einer bestimmten Waffe. Dieser Soldat ist ein echter Experte in seinem Feld und ein Meister seines Faches.{NEWLINE}{NEWLINE}Diese Medaille wird für 10. 20. und 30 Abschüsse mit einer bestimmten Waffe verliehen."
+  STR_MEDAL_WEAPON_PROFICIENCY_DESCRIPTION: "Für einen Soldaten der sich mit {0} auszeichnete."
+  STR_MEDAL_WEAPON_PROFICIENCY_UFOPEDIA: "'Alles, was wert ist, beschossen zu werden, ist wert, zweimal beschossen zu werden. Munition ist billig. Leben ist teuer.'{NEWLINE}   -- US Ranger Rules for Gunfighting{NEWLINE}{NEWLINE}Diese Medaille ehrt außerordentliche Fertigkeiten mit einer bestimmten Waffe. Dieser Soldat ist ein echter Experte in seinem Feld und ein Meister seines Faches.{NEWLINE}{NEWLINE}Diese Medaille wird für 10, 20 und 30 Abschüsse mit einer bestimmten Waffe verliehen."
 
   STR_MEDAL_WOUNDED: "Verwundetenabzeichen"
   STR_MEDAL_WOUNDED_DESCRIPTION: "Für einen Soldaten, der auf dem Schlachtfeld verwundet wurde"
@@ -1221,7 +1221,7 @@ de:
   STR_TERROR_MISSION_ISLAND_BRIEFING: "Außerirdische haben einen Angriff auf Inselanlagen gestartet. Die Insel und ihre Zivilbevölkerung sind in Gefahr. Ihr Trupp muss alle Außerirdischen ausschalten und unschuldige Zivilisten vor diesem außerirdischen Überfall schützen. Um die Mission abzubrechen, bringen Sie X-Com-Einsatzkräfte zum Transportfahrzeug und klicken Sie auf das Symbol 'Mission abbrechen'."
 
   STR_TERROR_MISSION_MILITARY_BASE: "TERRORMISSION MILITÄRBASIS"
-  STR_TERROR_MISSION_MILITARY_BASE_ALERT: "ALIENS GREIFEN{NEWLINE} MILITÄRBASIS AN, IN"
+  STR_TERROR_MISSION_MILITARY_BASE_ALERT: "ALIENS GREIFEN{NEWLINE} MILITÄRBASIS AN IN"
   STR_TERROR_MISSION_MILITARY_BASE_BRIEFING: "Außerirdische haben einen Angriff auf eine Militärbasis gestartet. Die Militärbasis und ihr Personal sind in Gefahr. Ihr Trupp muss alle Außerirdischen ausschalten, die bereits kämpfenden Streitkräfte unterstützen und unschuldige Zivilisten vor diesem außerirdischen Überfall schützen. Um die Mission abzubrechen, bringen Sie X-Com-Einsatzkräfte zum Transportfahrzeug und klicken Sie auf das Symbol 'Mission abbrechen'."
 
   STR_TERROR_MISSION_SHIP: "TERRORMISSION SCHIFF"
@@ -1561,7 +1561,7 @@ de:
   STR_ADDISABABA: "Addis Ababa"
   STR_ANTANANARIVO: "Antananarivo"
   STR_BAMAKO: "Bamako"
-  STR_BENGUI: "Bengui"
+  STR_BANGUI: "Bangui"
   STR_BISSAU: "Bissau"
   STR_DARESSALAAM: "Dar es Salaam"
   STR_DURBAN: "Durban"
@@ -1572,7 +1572,7 @@ de:
   STR_KANO: "Kano"
   STR_KIGALI: "Kigali"
   STR_LIBREVILLE: "Libreville"
-  STR_LILONGUE: "Lilongue"
+  STR_LILONGWE: "Lilongwe"
   STR_LUANDA: "Luanda"
   STR_LUSAKA: "Lusaka"
   STR_MAPUTO: "Maputo"
@@ -1596,7 +1596,7 @@ de:
   STR_CHENNAI: "Chennai"
   STR_DOHA: "Doha"
   STR_DUBAI: "Dubai"
-  STR_DUSHAMBE: "Dushambe"
+  STR_DUSHANBE: "Duschanbe"
   STR_GOA: "Goa"
   STR_ISFAHAN: "Isfahan"
   STR_ISLAMABAD: "Islamabad"
@@ -1630,25 +1630,25 @@ de:
   STR_HARBIN: "Harbin"
   STR_HIROSHIMA: "Hiroshima"
   STR_KUALA: "Kuala Lumpur"
-  STR_LASSA: "Lassa"
+  STR_LHASA: "Lhasa"
   STR_MEDAN: "Medan"
   STR_NAGASAKI: "Nagasaki"
   STR_OSAKA: "Osaka"
   STR_RANGOON: "Rangun"
-  STR_SAIGON: "Ho Chi Min Stadt"
+  STR_HO_CHI_MINH_CITY: "Ho-Chi-Minh-Stadt"
   STR_SAPPORO: "Sapporo"
   STR_SENDAI: "Sendai"
   STR_SHENYANG: "Shenyang"
   STR_TAIPEI: "Taipeh"
   STR_TIANJIN: "Tianjin"
   STR_ULANBATOR: "Ulan Bator"
-  STR_VLADIVOSTOK: "Wladiwostock"
+  STR_VLADIVOSTOK: "Wladiwostok"
   STR_WUHAN: "Wuhan"
   STR_XIAN: "Xi'an"
 
 # SIBERIAN CITIES
   STR_ANADYR: "Anadyr"
-  STR_CHEYLABINSK: "Tschelljabinsk"
+  STR_CHELYABINSK: "Tscheljabinsk"
   STR_IRKUTSK: "Irkutsk"
   STR_KHABAROVSK: "Chabarowsk"
   STR_KRASNOYARSK: "Krasnojarsk"
@@ -1695,7 +1695,7 @@ de:
   STR_SAMOA: "Samoa"
 
 # NORTH ATLANTIC CITIES
-  STR_AZORES: "Azuren"
+  STR_AZORES: "Azoren"
   STR_BERMUDA: "Bermuda"
   STR_CANARY_ISLANDS: "Kanarische Inseln"
   STR_FAROE_ISLAND: "Färöer"
@@ -1708,15 +1708,15 @@ de:
   STR_FALKLAND_ISLAND: "Malwinen"
   STR_SAINT_HELENA: "St. Helena-Inseln"
   STR_TRINDADE_ISLAND: "Trindade"
-  STR_TRISTAN: "Trindade-Insel"
+  STR_TRISTAN: "Tristan da Cunha"
 
 # INDIAN OCEAN CITIES
   STR_DIEGO_GARCIA: "Diego Garcia"
   STR_COCOS_ISLANDS: "Kokosinsel"
-  STR_MALDIVE_ISLAND: "Malediwen"
+  STR_MALDIVE_ISLAND: "Malediven"
   STR_MAURITIUS: "Mauritius"
   STR_SEYCHELLES_ISLAND: "Seychellen"
-  STR_REUNION: "Wiedervereinigungsinsel"
+  STR_REUNION: "Réunion"
 
 # ANTARTIC BASES/OUTPOSTS
   STR_VOSTOK: "Wostok"

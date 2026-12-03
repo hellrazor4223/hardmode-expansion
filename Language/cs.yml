@@ -27,13 +27,13 @@ cs:
 
 #BEGIN BRIEFINGS
   STR_INITIAL_BRIEFING: "Úvodní briefing"
-  STR_INITIAL_BRIEFING_UFOPEDIA: "Píše se rok 1999 až znepokojivě často se na noční obloze začaly objevovat neidentifikované létající objekty (UFO).{NEWLINE}Strach v lidských srdcích rozpoutalo množství hlášení o násilných únosech a příšerných pokusech na lidech z odlehlých oblastech. Hlášení začala být čím dál tím více častější a přichází ze všech koutů Země.{NEWLINE}Nastalá masová hysterie ještě prohloubila neschopnost Země vzdorovat pokročilejším technologiím. Odpovědí světových vlád bylo uvedení armád do válečného stavu a masová cenzura novin v nehůře postižených zemích. Vědci se pokoušejí s cizáky navázat kontakt, ale zatím bez odpovědi."
+  STR_INITIAL_BRIEFING_UFOPEDIA: "Píše se rok 1999 až znepokojivě často se na noční obloze začaly objevovat neidentifikované létající objekty (UFO).{NEWLINE}Strach v lidských srdcích rozpoutalo množství hlášení o násilných únosech a příšerných pokusech na lidech z odlehlých oblastí. Hlášení začala být čím dál tím více častější a přichází ze všech koutů Země.{NEWLINE}Nastalá masová hysterie ještě prohloubila neschopnost Země vzdorovat pokročilejším technologiím. Odpovědí světových vlád bylo uvedení armád do válečného stavu a masová cenzura novin v nejhůře postižených zemích. Vědci se pokoušejí s cizáky navázat kontakt, ale zatím bez odpovědi."
 
   STR_KIRYU_KAI: "Kiryu-Kai"
   STR_KIRYU_KAI_UFOPEDIA: "Mnoho zemí zvažuje přímý vojenský úder proti okupantům a snaží se nezávisle na ostatních cizáky kontaktovat. V srpnu 1998 vytvořilo Japonsko proticizáckou jednotku Kiryu-Kai. Díky nejnovějšímu japonskému stíhači se zdálo, že se jedná o silnou jednotku. Ale teprve až po 5 měsících náročných operací se jim podařilo utkat se s prvním UFO.{NEWLINE}Závěr je křišťálově jasný - jedná se o celosvětový problém, se kterým si vlády jednotlivě neporadí."
 
   STR_EXTRATERRESTRIAL_COMBAT_UNIT: "X-Com"
-  STR_EXTRATERRESTRIAL_COMBAT_UNIT_UFOPEDIA: "V prosinci 1998 se sešly vlády ekonomicky nejsilnějších zemí v Ženevě. Po sálodlouhých jednáních se jim podařilo založit utajenou nezávislou organizaci, jejíž posláním je vyšetřování, boj a porážka cizácké hrozby. Organizace dostane k dispozici ty nejlepší piloty, vojáky, vědce a inženýry celého světa.{NEWLINE}Organizace dostala název Extraterrestrial Combat Unit (jednotka pro boj s mimozemšťany), zkráceně X-Com."
+  STR_EXTRATERRESTRIAL_COMBAT_UNIT_UFOPEDIA: "V prosinci 1998 se sešly vlády ekonomicky nejsilnějších zemí v Ženevě. Po sáhodlouhých jednáních se jim podařilo založit utajenou nezávislou organizaci, jejíž posláním je vyšetřování, boj a porážka cizácké hrozby. Organizace dostane k dispozici ty nejlepší piloty, vojáky, vědce a inženýry celého světa.{NEWLINE}Organizace dostala název Extraterrestrial Combat Unit (jednotka pro boj s mimozemšťany), zkráceně X-Com."
 
   STR_SOLDIER_ARMOR_REPAIR: "Opravy zbrojí vojáků"
   STR_SOLDIER_ARMOR_REPAIR_UFOPEDIA: "Protože náš rozpočet není nafukovací, je důležité udržovat zbroje všech našich vojáků v bezvadném stavu. Pokud se nám podaří z bojiště do základny přepravit tělo zabitého vojáka, můžeme dát jeho zbroj do pořádku."
@@ -160,7 +160,7 @@ cs:
   STR_SKYSTRIKER: "SKYSTRIKER"
   STR_SKYSTRIKER_UFOPEDIA: "Varianta Skyrangeru s kódovým označením SKYSTRIKER má přepracovaný trup z nově objevených cizáckých slitin a nové motory. X-Com tak může k taktickým operacím přepravovat více vojáků a vybavení za kratší dobu."
 
-  STR_IMPROVED_INTERCEPTOR: "Nejnovější zprávy ze světa"
+  STR_IMPROVED_INTERCEPTOR: "Vylepšený Interceptor"
   STR_RETALIATOR: "RETALIATOR"
   STR_RETALIATOR_UFOPEDIA: "Standardní Interceptor přestavěný s trupem z cizácké slitiny, který mu poskytuje vyšší odolnost a rychlost potřebnou k účinnému stíhání."
 
@@ -653,7 +653,7 @@ cs:
   STR_ELERIUM_BOMB: "Eleriová bomba"
   STR_ELERIUM_BOMB_UFOPEDIA: "Eleriová bomba, kterou cizáci používají ve všech bojových situacích, je silná a smrtící munice pro Malý odpalovač. Způsobuje vysoké plošné explozivní poškození."
   STR_FIRE_BOMB: "Ohnivá bomba"
-  STR_FIRE_BOMB_UFOPEDIA: "Ohnivá bomba je cizácká úprava Eleriové bomby. Místo explozivního poškození vytváří v určitém okruhu nesmírný žár, které spálí vše živé. Malý odpalovač se tak v podstatě mění ve zbraň pro pyromany."
+  STR_FIRE_BOMB_UFOPEDIA: "Ohnivá bomba je cizácká úprava Eleriové bomby. Místo explozivního poškození vytváří v určitém okruhu nesmírný žár, který spálí vše živé. Malý odpalovač se tak v podstatě mění ve zbraň pro pyromany."
   STR_SMOKE_BOMB: "Kouřová bomba"
   STR_SMOKE_BOMB_UFOPEDIA: "Kouřová bomba vytváří na bojišti kouřovou clonu pro naše jednotky. Pamatujte, že kouř může být výhodou i nevýhodou!"
 #END WEAPONS
@@ -1182,25 +1182,25 @@ cs:
   STR_ALIEN_BASE_TERROR_MISSION: "Cizácký terorismus"
   STR_ALIEN_BASE_ABDUCTION_MISSION: "Cizácké únosy"
   STR_ALIEN_BASE_HARVEST_MISSION: "Cizácké žně"
-  STR_ALIEN_BASE_BASE_MISSION: "Cizacká základna"
-  STR_ALIEN_BASE_BASE_MISSION_03: "Cizacká základna"
-  STR_ALIEN_BASE_BASE_MISSION_06: "Cizacká základna"
+  STR_ALIEN_BASE_BASE_MISSION: "Cizácká základna"
+  STR_ALIEN_BASE_BASE_MISSION_03: "Cizácká základna"
+  STR_ALIEN_BASE_BASE_MISSION_06: "Cizácká základna"
   STR_ALIEN_BASE_INFILTRATION_MISSION: "Cizácká infiltrace"
   STR_ALIEN_BASE_RETALIATION_MISSION: "Cizácká odplata"
 
-  STR_ALIEN_BASE_GAMESTART: "Cizacká základna"
+  STR_ALIEN_BASE_GAMESTART: "Cizácká základna"
   STR_ALIEN_BASE_GAMESTART_ASSAULT: "ÚTOK NA CIZÁCKOU ZÁKLADNU"
 
-  STR_ALIEN_BASE_GAMESTART_03: "Cizacká základna"
+  STR_ALIEN_BASE_GAMESTART_03: "Cizácká základna"
   STR_ALIEN_BASE_GAMESTART_ASSAULT_03: "ÚTOK NA CIZÁCKOU ZÁKLADNU"
 
-  STR_ALIEN_BASE_GAMESTART_06: "Cizacká základna"
+  STR_ALIEN_BASE_GAMESTART_06: "Cizácká základna"
   STR_ALIEN_BASE_GAMESTART_ASSAULT_06: "ÚTOK NA CIZÁCKOU ZÁKLADNU"
 
-  STR_ALIEN_BASE_03: "Cizacká základna"
+  STR_ALIEN_BASE_03: "Cizácká základna"
   STR_ALIEN_BASE_ASSAULT_03: "ÚTOK NA CIZÁCKOU ZÁKLADNU"
 
-  STR_ALIEN_BASE_06: "Cizacká základna"
+  STR_ALIEN_BASE_06: "Cizácká základna"
   STR_ALIEN_BASE_ASSAULT_06: "ÚTOK NA CIZÁCKOU ZÁKLADNU"
 
   STR_TERROR_MISSION_SNOW: "TERORISTICKÁ MISE: SNÍH"
@@ -1310,7 +1310,7 @@ cs:
   MAP_FOREST_TUNDRA: "Les v tundře"
 
   MAP_FOREST_MOUNT: "Lesní hora"
-  MAP_FOREST_MOUNT_GRASSLAND: "Travnatý lest hory"
+  MAP_FOREST_MOUNT_GRASSLAND: "Travnatý les hory"
   MAP_FOREST_MOUNT_SAVANNA: "Savanový les s horou"
   MAP_FOREST_MOUNT_STEPPE: "Stepní les s horou"
   MAP_FOREST_MOUNT_TAIGA: "Les v tajze s horou"
@@ -1384,8 +1384,8 @@ cs:
   STR_DOCTOR_FEMALE0: "Šílená lékařka"
   STR_DOCTOR_MALE0: "Šílený lékař"
   STR_HUNTER_FEMALE0: "Lovkyně"
-  STR_HUNTER_MALE0: "Lovkyně"
-  STR_HUNTER_MALE1: "Lovkyně"
+  STR_HUNTER_MALE0: "Lovec"
+  STR_HUNTER_MALE1: "Lovec"
   STR_TECHNICIAN_FEMALE0: "Šílená inženýrka"
   STR_TECHNICIAN_MALE0: "Šílený inženýr"
 #END ARMED CIVILIAN NAMES
@@ -1486,7 +1486,7 @@ cs:
   STR_BREST: "Brest"
   STR_BRUSSELS: "Brusel"
   STR_BRYANSK: "Brjansk"
-  STR_BUCHAREST: "Bukurerešť"
+  STR_BUCHAREST: "Bukurešť"
   STR_CARDIFF: "Cardiff"
   STR_COLOGNE: "Kolín nad Rýnem"
   STR_COPENHAGEN: "Kodaň"
@@ -1506,7 +1506,7 @@ cs:
   STR_KRAKOW: "Krakov"
   STR_LENINGRAD: "Petrohrad"
   STR_LISBON: "Lisabon"
-  STR_LUBECK: "Lubek"
+  STR_LUBECK: "Lübeck"
   STR_LULEA: "Lulea"
   STR_LVIV: "Lvov"
   STR_LYON: "Lyon"
@@ -1540,7 +1540,7 @@ cs:
   STR_ZAGREB: "Záhřeb"
 
 # NORTH AFRICAN CITIES
-  STR_ALGIERS: "Algiers"
+  STR_ALGIERS: "Alžír"
   STR_ASWAN: "Asuán"
   STR_BEIRUT: "Bejrút"
   STR_BENGHAZI: "Benghází"
@@ -1561,7 +1561,7 @@ cs:
   STR_ADDISABABA: "Addis Abeba"
   STR_ANTANANARIVO: "Antananarivo"
   STR_BAMAKO: "Bamako"
-  STR_BENGUI: "Bangui"
+  STR_BANGUI: "Bangui"
   STR_BISSAU: "Bissau"
   STR_DARESSALAAM: "Dar es Salaam"
   STR_DURBAN: "Durban"
@@ -1572,7 +1572,7 @@ cs:
   STR_KANO: "Kano"
   STR_KIGALI: "Kigali"
   STR_LIBREVILLE: "Libreville"
-  STR_LILONGUE: "Lilongwe"
+  STR_LILONGWE: "Lilongwe"
   STR_LUANDA: "Luanda"
   STR_LUSAKA: "Lusaka"
   STR_MAPUTO: "Maputo"
@@ -1596,7 +1596,7 @@ cs:
   STR_CHENNAI: "Čennaí"
   STR_DOHA: "Dauhá"
   STR_DUBAI: "Dubaj"
-  STR_DUSHAMBE: "Dušanbe"
+  STR_DUSHANBE: "Dušanbe"
   STR_GOA: "Goa"
   STR_ISFAHAN: "Isfahán"
   STR_ISLAMABAD: "Islámábád"
@@ -1630,12 +1630,12 @@ cs:
   STR_HARBIN: "Charbin"
   STR_HIROSHIMA: "Hirošima"
   STR_KUALA: "Kuala Lumpur"
-  STR_LASSA: "Lhasa"
+  STR_LHASA: "Lhasa"
   STR_MEDAN: "Medan"
   STR_NAGASAKI: "Nagasaki"
   STR_OSAKA: "Ósaka"
   STR_RANGOON: "Rangún"
-  STR_SAIGON: "Ho Či Minovo Město"
+  STR_HO_CHI_MINH_CITY: "Ho Či Minovo Město"
   STR_SAPPORO: "Sapporo"
   STR_SENDAI: "Sendai"
   STR_SHENYANG: "Šen-jang"
@@ -1648,7 +1648,7 @@ cs:
 
 # SIBERIAN CITIES
   STR_ANADYR: "Anadyr"
-  STR_CHEYLABINSK: "Čeljabinsk"
+  STR_CHELYABINSK: "Čeljabinsk"
   STR_IRKUTSK: "Irkutsk"
   STR_KHABAROVSK: "Chabarovsk"
   STR_KRASNOYARSK: "Krasnojarsk"
