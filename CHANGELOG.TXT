@@ -13,6 +13,7 @@ Version 1.0.1
  - Fix remove not needed Alien Habitat research and item
  - Fix Taser Pistol Projectile Sprite
  - Fix STUN ROD wrong Type
+ - Fix Plasma Pistol Clips Holster Allowance
  - Fix not needed FloorOb for HWP_EBOMB
  - Fix Drone Taser Projectile Sprite
  - Fix Drone manufacture upgrades
