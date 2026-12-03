@@ -89,6 +89,7 @@ Version 1.0.1
  - Fix MCD LOFT issues on various globe Terrain Maps
  - Fix MCD Die behaviour for TP Globe Maps and add custom adaptions
  - Fix not used/asigned Maps: DESERTMOUNT18-23
+ - Fix not used/asigned Maps: NATIVEURBAN35-45
  - Fix not used/asigned Map: SLUMURBAN32
  - Fix not used/asigned Map: INDUSTRIALURBAN00
  - Fix PORTUFO32 missing routes
