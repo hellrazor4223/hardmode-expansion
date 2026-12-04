@@ -108,7 +108,9 @@ Version 1.0.1
  - Add ramp door to Skyranger, Skystriker, Thunder and Avenger
  - Add slighty redesigned Thunder map
  - Add new Reaper Hitanimation by pWWWa
- - Add Grace Period Script and Civvie Kill limiter Script for Terrorsites
+ - Add Grace Period and Civvie Kill Limiter Script for Terrorsites
+ - Add Burning Flash Script
+ - Add Multicolor Hit Flash Script
  - Add Italien (it) translation (transifex+grok)
  - Update PlasmaBlade, PlasmaSword graphics to newest Version
 

@@ -1,0 +1,33 @@
+extended:
+  tags:
+    BattleUnit:
+      LAST_HIT_FRAME: int
+      LAST_HIT_COLOR: int
+      UNIT_ON_FIRE: int
+
+  scripts:
+    newTurnUnit:
+      - offset: 3
+        code: |
+          var int unitOriginalFaction;
+          unit.getOriginalFaction unitOriginalFaction;
+          if eq side unitOriginalFaction;
+            var int turnsOnFire;
+            unit.getTag turnsOnFire Tag.UNIT_ON_FIRE;
+            if gt turnsOnFire 0;
+              var int temp;
+              battle_game.getAnimFrame temp;
+              unit.setTag Tag.LAST_HIT_FRAME temp;
+              unit.setTag Tag.LAST_HIT_COLOR COLOR_X1_YELLOW;
+
+              # instead of reducing the turns directly, we sync up with the turns OXCE is tracking.
+              unit.getFire turnsOnFire;
+              unit.setTag Tag.UNIT_ON_FIRE turnsOnFire;
+            end;
+          end;
+          return;
+    damageSpecialUnit:
+      - offset: 3
+        code: |
+          unit.setTag Tag.UNIT_ON_FIRE fire;
+          return;

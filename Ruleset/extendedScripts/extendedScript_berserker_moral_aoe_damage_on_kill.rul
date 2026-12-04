@@ -1,0 +1,68 @@
+items:
+  - type: MUTON_BERSERKER_WEAPON
+    tags:
+      IS_MUTON_SCARE_FIST: 1
+
+extended:
+  tags:
+    RuleItem:
+      IS_MUTON_SCARE_FIST: int
+      
+  scripts:      
+    damageUnit:
+      - offset: 99
+        code: |
+          var int isScareFist;
+
+          weapon_item.getTag isScareFist Tag.IS_MUTON_SCARE_FIST;
+
+          if neq isScareFist 0;                                                 # check is it berserker scare fist
+            var int targetHealth;
+
+            unit.getHealth targetHealth;
+
+            if ge to_health targetHealth;
+              var int unitFaction;              
+              var int unitX;
+              var int unitY;
+              var int unitZ;
+              var ptr Tile unitTile;
+
+              unit.getFaction unitFaction;
+              unit.getPosition.getX unitX;
+              unit.getPosition.getY unitY;
+              unit.getPosition.getZ unitZ;
+              battle_game.getTile unitTile unitX unitY unitZ;
+
+              loop var victim battle_game.getUnits.byFaction.list unitFaction;  # let apply morale penalty for current allies of hitted unit only
+                var int distance;
+                var int victimX;
+                var int victimY;
+                var int victimZ;
+                var ptr Tile victimTile;
+                              
+                victim.getPosition.getX victimX;
+                victim.getPosition.getY victimY;
+                victim.getPosition.getZ victimZ;
+
+                battle_game.getTile victimTile victimX victimY victimZ;
+                unitTile.getDistanceTile distance victimTile;
+
+                if le distance 4;                                               # area affect distance (4 means 3 actual tiles distance)
+                  var int victimBravery;
+
+                  victim.Stats.getBravery victimBravery;
+                    
+                  if le victimBravery 20;                                       # morale penalty section;    
+                    victim.addMorale -40;
+                  else and gt victimBravery 20 le victimBravery 40;
+                    victim.addMorale -30;                    
+                  else and gt victimBravery 40 le victimBravery 60;
+                    victim.addMorale -20;
+                  end;
+                end;           
+              end;  
+            end;
+          end;
+          return;
+          
