@@ -2125,19 +2125,30 @@ research:
     unlocks:
       - STR_ALIEN_LANGUAGE_UNLOCK
       - STR_ALIEN_INVASION_UNLOCK
+  - name: STR_CELATID_CYDONIA_TERRORIST
+    cost: 255
+    points: 50
+    needItem: true
+    destroyItem: true
+    listOrder: 2913
+    lookup: STR_CELATID
+    unlocks:
+      - STR_ALIEN_LANGUAGE_UNLOCK
+      - STR_ALIEN_INVASION_UNLOCK
+      - STR_CELATID_TERRORIST
 #END CELATID
 
 #BEGIN MUTON BERSERKER
   - name: STR_MUTON_BERSERKER
     points: 50
     needItem: true
-    listOrder: 2913
+    listOrder: 2914
   - name: STR_MUTON_BERSERKER_TERRORIST
     cost: 255
     points: 50
     needItem: true
     destroyItem: true
-    listOrder: 2914
+    listOrder: 2915
     lookup: STR_MUTON_BERSERKER
     unlocks:
       - STR_ALIEN_LANGUAGE_UNLOCK
@@ -2148,13 +2159,13 @@ research:
   - name: STR_CYBERMITE
     points: 50
     needItem: true
-    listOrder: 2915
+    listOrder: 2916
   - name: STR_CYBERMITE_TERRORIST
     cost: 255
     points: 50
     needItem: true
     destroyItem: true
-    listOrder: 2916
+    listOrder: 2917
     lookup: STR_CYBERMITE
     unlocks:
       - STR_ALIEN_LANGUAGE_UNLOCK
@@ -2165,13 +2176,13 @@ research:
   - name: STR_HOLODRONE
     points: 50
     needItem: true
-    listOrder: 2917
+    listOrder: 2918
   - name: STR_HOLODRONE_TERRORIST
     cost: 255
     points: 50
     needItem: true
     destroyItem: true
-    listOrder: 2918
+    listOrder: 2919
     lookup: STR_HOLODRONE
     unlocks:
       - STR_ALIEN_LANGUAGE_UNLOCK
@@ -2182,13 +2193,13 @@ research:
   - name: STR_ARMORED_CYBERDISC
     points: 50
     needItem: true
-    listOrder: 2919
+    listOrder: 2920
   - name: STR_ARMORED_CYBERDISC_TERRORIST
     cost: 255
     points: 50
     needItem: true
     destroyItem: true
-    listOrder: 2920
+    listOrder: 2921
     lookup: STR_ARMORED_CYBERDISC
     unlocks:
       - STR_ALIEN_LANGUAGE_UNLOCK
@@ -2199,13 +2210,13 @@ research:
   - name: STR_ARMORED_SECTOPOD
     points: 50
     needItem: true
-    listOrder: 2921
+    listOrder: 2922
   - name: STR_ARMORED_SECTOPOD_TERRORIST
     cost: 255
     points: 50
     needItem: true
     destroyItem: true
-    listOrder: 2922
+    listOrder: 2923
     lookup: STR_ARMORED_SECTOPOD
     unlocks:
       - STR_ALIEN_LANGUAGE_UNLOCK
@@ -2216,13 +2227,13 @@ research:
   - name: STR_CHRYSSALID_SPITTER
     points: 50
     needItem: true
-    listOrder: 2923
+    listOrder: 2924
   - name: STR_CHRYSSALID_SPITTER_TERRORIST
     cost: 255
     points: 50
     needItem: true
     destroyItem: true
-    listOrder: 2924
+    listOrder: 2925
     lookup: STR_CHRYSSALID_SPITTER
     unlocks:
       - STR_ALIEN_LANGUAGE_UNLOCK

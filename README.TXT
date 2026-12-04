@@ -292,14 +292,16 @@ Groundcombat changes:
 	Sectopod does Laser Damage (as stated in UFOpedia)
 	Blaster Waypoints honor DOS Limitation (9 Waypoints)
 	Pistol does have Autoshot
-	Rifle can do 2 Aimed Shot per turn and gets a tiny damage buff over Pistol
+	Rifle rebalance: 2 Aimed Shot per turn and damage buff (30->33, Alloy Ammo: 45->50)
 	Laser Pistol get Accuracy buff (according to lore) and has 2 Aimed Shots per turn.
+	Plasma Rifle rebalance: 4 Snaps Shots, 1 cheaper Aimed Shot per turn.
+	Plasma Pistol rebalance: 2 Aimed Shots per turn
 	Shotgun Class Weaponry for Xcom and Aliens
 	Dedicaded Melee Weaponry for Xcom and Aliens
 	Medikits and Drone/Medikit can target enemy units, DOS behaviour (OXCE only)
 	Psi-Amps use 25 TU and 25 Stamina (Energy) for Psi Panic or Psi Mind Control attack. Get your Stims ready! (OXCE only)
 	Direct fire smoke acts as fire extinguisher (Smoke Grenades don't)
-	Celatids can feel X-Com Soldiers through solid objects within 13 tile range
+	Celatids can feel X-Com Soldiers through solid objects within 6 tile range
 	Celatids can self clone themselves as stated in the UfoPaedia (on Earth linear growth pattern, each Celatid one Clone, Clones make new Clones)
 	Celatids in the Final Mission follow expotential growth pattern
 	Chryssalid and Chryssalid Spitters have to penetrate Armor to make a successful Zombification, this makes Armor really important!
