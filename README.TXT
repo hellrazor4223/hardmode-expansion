@@ -294,8 +294,8 @@ Groundcombat changes:
 	Pistol does have Autoshot
 	Rifle rebalance: 2 Aimed Shot per turn and damage buff (30->33, Alloy Ammo: 45->50)
 	Laser Pistol get Accuracy buff (according to lore) and has 2 Aimed Shots per turn.
-	Plasma Rifle rebalance: 4 Snaps Shots, 1 cheaper Aimed Shot per turn.
 	Plasma Pistol rebalance: 2 Aimed Shots per turn
+	Plasma Rifle rebalance: 4 Snaps Shots, 1 cheaper Aimed Shot per turn.
 	Shotgun Class Weaponry for Xcom and Aliens
 	Dedicaded Melee Weaponry for Xcom and Aliens
 	Medikits and Drone/Medikit can target enemy units, DOS behaviour (OXCE only)
@@ -306,6 +306,7 @@ Groundcombat changes:
 	Celatids in the Final Mission follow expotential growth pattern
 	Chryssalid and Chryssalid Spitters have to penetrate Armor to make a successful Zombification, this makes Armor really important!
 	Zombies will now turn into Chryssalids/Chryssalid Spitters after 3-11 turn (random) on their own (No more safe Zombies!)
+	Muton Berserker will apply AOE Moral damage within 3 tiles, if they score a kill.
 	Enemy Terror Units will charge enemies over several turns; units with charge behaviour are: Silacoids, Reapers, Chryssalids, Muton Berserkers, Cybermites and all Zombies
 	Quickdraw Holster in Soldier Inventories for Pistols, Stun Rods, Knifes, Swords, Medikits, Motionscanners, Electroflares
 	Armed Civilians can be recruited, when they survive as Soldiers, Engineers and Scientists
