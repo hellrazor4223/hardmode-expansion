@@ -39,10 +39,10 @@ en-US:
   STR_SOLDIER_ARMOR_REPAIR_UFOPEDIA: "Since we are running on a tight budget, it is imperative that we keep all armors our soldiers can wear in top shape. Procedures for repairing soldier armor has been put into action, as long as the corpses of those unfortunate to die from alien hands can be recovered."
 
   STR_TANK_REPAIR: "HWP Repair"
-  STR_TANK_REPAIR_UFOPEDIA: "After initial debate between our scientific staff and our lead engineer we decided to enact procedures to repair any destroyed HWP's as long as their remains were recovered completly from a successful groundbattle mission. The repair cost of the units are roughly 50% of there initial production cost."
+  STR_TANK_REPAIR_UFOPEDIA: "After initial debate between our scientific staff and our lead engineer we decided to enact procedures to repair any destroyed HWP's as long as their remains were recovered completely from a successful groundbattle mission. The repair cost of the units are roughly 50% of their initial production cost."
 
   STR_EXPLOSIVE_AMMO: "Explosive Ammunition"
-  STR_EXPLOSIVE_AMMO_UFOPEDIA: "Our advanced infantry weapons, the Heavy Cannon and the Auto Cannon can now also fire explosive rounds, which do HE damage. We have supplied our main weapon contractor with the plans and scematics to make this kind of ammunition."
+  STR_EXPLOSIVE_AMMO_UFOPEDIA: "Our advanced infantry weapons, the Heavy Cannon and the Auto Cannon can now also fire explosive rounds, which do HE damage. We have supplied our main weapon contractor with the plans and schematics to make this kind of ammunition."
 
   STR_ALLOY_AMMO: "Alien Alloy Ammunition"
   STR_ALLOY_AMMO_UFOPEDIA: "With the knowledge of how to process the ultra-strong yet lightweight Alien Alloys, we can now manufacture Alien Alloy bullets capable of withstanding higher muzzle velocities without disintegrating, fired from Alien Alloy casings that are lighter yet stronger than previously possible."
@@ -57,45 +57,45 @@ en-US:
   STR_ALLOY_AIRFRAME_UFOPEDIA: "With our now basic understanding on how to shape and form the newly discovered Alien Alloys, we might be able to produce new improved airframes for our aircrafts. Improving our troops transporters should be our first priority. After initial testing with the enhanced Airframes has been conducted, development for a Alien Alloy interceptor airframe can begin."
 
   STR_SUPPORT_DRONES: "Support Drones"
-  STR_SUPPORT_DRONES_UFOPEDIA: "Compared with our first designs regarding automated heavy weapon platforms (HWP), these small robots aim for another goal on the battlefield. Reconnassaince and indirect troop support. They features a slick design and comprehensive armor, for their size. Intelligence gathering on the battlefield, will increase the battle capability of our troops greatly and will help us decrease our losses. Our engineers speculate that we can even equip these Drones with scanners, medical equipment and tasers."
+  STR_SUPPORT_DRONES_UFOPEDIA: "Compared with our first designs regarding automated heavy weapon platforms (HWP), these small robots aim for another goal on the battlefield. Reconnaissance and indirect troop support. They feature a slick design and comprehensive armor, for their size. Intelligence gathering on the battlefield, will increase the battle capability of our troops greatly and will help us decrease our losses. Our engineers speculate that we can even equip these Drones with scanners, medical equipment and tasers."
 
   STR_ALLOY_DRONE_ARMOR: "Alien Alloy Drone Armor"
-  STR_ALLOY_DRONE_ARMOR_UFOPEDIA: "Our engineers finally found a way to enhance our working procedures with Alien Alloys, to such a degree, that we are now able to equip our Drones with an Alloy Armor. This will greatly increase their armor, speed and durability on the battlefield. We also were able to increase the intensity and capacity of each of the supplemental equipment. The Drone/Scanner, Drone/Medikit and Drone/Taser now take less time to be operated in the field and also hold more charges. We hope that this advancement will allow to reduce our big casuality numbers further."
+  STR_ALLOY_DRONE_ARMOR_UFOPEDIA: "Our engineers finally found a way to enhance our working procedures with Alien Alloys, to such a degree, that we are now able to equip our Drones with an Alloy Armor. This will greatly increase their armor, speed and durability on the battlefield. We also were able to increase the intensity and capacity of each of the supplemental equipment. The Drone/Scanner, Drone/Medikit and Drone/Taser now take less time to be operated in the field and also hold more charges. We hope that this advancement will allow to reduce our big casualty numbers further."
 
   STR_HOVERDRONE_ARMOR: "Hoverdrone Armor"
-  STR_HOVERDRONE_ARMOR_UFOPEDIA: "Kung-Fu, the art of achieving perfection in one thing has led us to this. Refinement of our construction technics, in detail knowledge of applying and designing crafts and Heavy Weapon Platforms based on alien construction technics was needed to give our Support Drones a new edge on field - 3D mobility. As a bonus the armor has nearly the same level as those of our hovering HWPs. Smoke screens can also be applied from within mid air within a certain range."
+  STR_HOVERDRONE_ARMOR_UFOPEDIA: "Kung-Fu—the art of achieving perfection in one thing—has led us to this. Refining our construction techniques, combined with detailed knowledge of designing and fielding craft and Heavy Weapon Platforms based on alien technology, was required to give our Support Drones a decisive new edge in the field: 3D mobility. As an added bonus, its armor plating nearly matches that of our hovering HWPs, and smoke screens can even be deployed from mid-air at range."
 
   STR_ALLOY_TANK_ARMOR: "Alien Alloy Heavy Weapon Platform Armor"
-  STR_ALLOY_TANK_ARMOR_UFOPEDIA: "The great success, we achieved with improving our air interception and air transport capabilities with Alien Alloys, was giving one of our engineering teams some great ideas on how to apply this new knowledge to our Heavy Weapon Platforms. After some initial research, we were able to enhance the armor and speed of them, using Alien Alloys. As a side effect our targetting modules could be increased, resulting in better aim and reactions for the Heavy Weapon Platforms."
+  STR_ALLOY_TANK_ARMOR_UFOPEDIA: "The great success, we achieved with improving our air interception and air transport capabilities with Alien Alloys, was giving one of our engineering teams some great ideas on how to apply this new knowledge to our Heavy Weapon Platforms. After some initial research, we were able to enhance the armor and speed of them, using Alien Alloys. As a side effect our targeting modules could be increased, resulting in better aim and reactions for the Heavy Weapon Platforms."
 
   STR_HOVERTANK: "Hovering Heavy Weapon Platforms (HHWP)"
-  STR_HOVERTANK_UFOPEDIA: "After we now successfully replicated the core design of how the alien crafts work, our research and engineering team started at the adaptation of these new technologies to our Heavy Weapon Platforms. The result allow us now to build flying Heavy Weapon Platforms, granting those higher mobility, enhanced scouting and target acquisition capabilities."
+  STR_HOVERTANK_UFOPEDIA: "Having successfully replicated the core propulsion and flight systems of alien craft, our research and engineering teams have adapted these technologies to our Heavy Weapon Platforms. The results now allow us to build flying Heavy Weapon Platforms, granting them superior mobility as well as enhanced scouting and target acquisition capabilities."
 
-  STR_WALKERTANK: "Walking Heavy Weapon Plattforms (WHWP)"
-  STR_WALKERTANK_UFOPEDIA: "The most unbelievable thesis of how the aliens control these giant walking death machines has now been confirmed. A psionic link is established between biological alien units and these robots of death and despair over a small operational territory, in and around UFO's, alien bases or during a ongoing field mission.  We do now understand enough that we can attempt to remove this ability, by hacking a restarted and on the battelfield disabled unit, this will enable us to gain control of it and use it against its former masters! To attempt a hack we need a alive Sectopod or a alive Armored Sectpod and knowledge of its main weaponry."
+  STR_WALKERTANK: "Walking Heavy Weapon Platforms (WHWP)"
+  STR_WALKERTANK_UFOPEDIA: "The most unbelievable thesis of how the aliens control these giant walking death machines has now been confirmed. A psionic link is established between biological alien units and these robots of death and despair over a small operational territory, in and around UFO's, alien bases or during a ongoing field mission.  We do now understand enough that we can attempt to remove this ability, by hacking a restarted and on the battlefield disabled unit, this will enable us to gain control of it and use it against its former masters! To attempt a hack we need an alive Sectopod or an alive Armored Sectopod and knowledge of its main weaponry."
 #END BRIEFINGS
 
 #BEGIN NEWS
   STR_NEWS_1: "World News Update"
-  STR_NEWS_1_UFOPEDIA: "* Three confirmed dead in small African village after 'energy weapon' strikes house.{NEWLINE}* Alarming number of mysterious disappearances in Cape Town puts residents on edge.{NEWLINE}* A young man in germany, Berlin, reports that he had contact with superiour extraterrestrial beings, which told him to be ready for the great things to come, the big sanitization.{NEWLINE}* Media networks across the globe scramble to acquire coveted footage of live aliens.{NEWLINE}* Crowds gather near Tijuana to view unusual lights seen flying erratically over the city.{NEWLINE}* Self-proclaimed abductees claim to be taken captive by pink, floating and caped humanoid creatures."
+  STR_NEWS_1_UFOPEDIA: "* Three confirmed dead in small African village after 'energy weapon' strikes house.{NEWLINE}* Alarming number of mysterious disappearances in Cape Town puts residents on edge.{NEWLINE}* A young man in Germany, Berlin, reports that he had contact with superior extraterrestrial beings, which told him to be ready for the great things to come, the big sanitization.{NEWLINE}* Media networks across the globe scramble to acquire coveted footage of live aliens.{NEWLINE}* Crowds gather near Tijuana to view unusual lights seen flying erratically over the city.{NEWLINE}* Self-proclaimed abductees claim to be taken captive by pink, floating and caped humanoid creatures."
 
   STR_NEWS_2: "World News Update"
   STR_NEWS_2_UFOPEDIA: "* Local media outlets outraged over increasing censorship of government activities in Russia.{NEWLINE}* Rival political and ideological groups are now placing the blame for alien hostility on each other.{NEWLINE}* No longer alone - Documentary claims to have 'exclusive' information on aliens intentions for Earth.{NEWLINE}* Royal Astronomical Society says recent sightings of unusual lights can be attributed to large solar flare.{NEWLINE}* Russian pop singer offers to allow aliens 'to abduct her'... no response from the alleged alien invaders.{NEWLINE}* Dublin residents report sighting large, bipedal predators attacking livestock."
 
   STR_NEWS_3: "World News Update"
-  STR_NEWS_3_UFOPEDIA: "* Activists in some nations believe government cover-up regarding sudden arrival of aggressive aliens; rumors fly of previous contact.{NEWLINE}* New York, stock market rise continues, prices for gold, silver and platin climbed by 12% today. Mayor bank stocks in decline.{NEWLINE}* Bangalore police apprehend man selling tickets to view purportedly tamed 'alien' housed within the city.{NEWLINE}* Small but vocal minority continues to warn the European populace of alien activity; polls indicate little concern from the general public.{NEWLINE}* Rumors of alien activity near New York City have been met with skepticism from the general public.{NEWLINE}* Yellowstone Park Rangers report witnessing small grey humanoids absconding with young women."
+  STR_NEWS_3_UFOPEDIA: "* Activists in some nations believe government cover-up regarding sudden arrival of aggressive aliens; rumors fly of previous contact.{NEWLINE}* New York, stock market rise continues, prices for gold, silver and platinum climbed by 12% today. Major bank stocks in decline.{NEWLINE}* Bangalore police apprehend man selling tickets to view purportedly tamed 'alien' housed within the city.{NEWLINE}* Small but vocal minority continues to warn the European populace of alien activity; polls indicate little concern from the general public.{NEWLINE}* Rumors of alien activity near New York City have been met with skepticism from the general public.{NEWLINE}* Yellowstone Park Rangers report witnessing small grey humanoids absconding with young women."
 
   STR_NEWS_4: "World News Update"
-  STR_NEWS_4_UFOPEDIA: "* Chinese officials infringed for selling advanced weapons to unknown buyer, chief investigator Xzung Tzu reported death after second day of investigations.{NEWLINE}* Witnesses accounts of strange lights hovering near the Black Forest are reportedly viewed as 'unreliable' by German authorities.{NEWLINE}* Tabloid publishers are reporting record sales as alien sightings across the UK spur renewed interest in alien lore.{NEWLINE}* Independent researchers claim to have intercepted unusual signals being directed at Earth-based radar arrays.{NEWLINE}* Numerous eyewitness accounts claim attempted military operation in Brazil results in heavy casualties.{NEWLINE}* Survivors of alien assault tell stories of miniature flying saucers firing green fireballs at everyone in the area."
+  STR_NEWS_4_UFOPEDIA: "* Chinese officials infringed for selling advanced weapons to unknown buyer, chief investigator Xzung Tzu reported death after second day of investigations.{NEWLINE}* Witness accounts of strange lights hovering near the Black Forest are reportedly viewed as 'unreliable' by German authorities.{NEWLINE}* Tabloid publishers are reporting record sales as alien sightings across the UK spur renewed interest in alien lore.{NEWLINE}* Independent researchers claim to have intercepted unusual signals being directed at Earth-based radar arrays.{NEWLINE}* Numerous eyewitness accounts claim attempted military operation in Brazil results in heavy casualties.{NEWLINE}* Survivors of alien assault tell stories of miniature flying saucers firing green fireballs at everyone in the area."
 
   STR_NEWS_5: "World News Update"
   STR_NEWS_5_UFOPEDIA: "* Government of Nigeria reportedly disrupts smuggling operation dealing in fake 'alien' body parts, increasing public skepticism of sightings.{NEWLINE}* Reports indicate unidentified object shot down after prolonged aerial battle with unknown fighter craft.{NEWLINE}* Local businesses in Beijing begin selling UFO merchandise in light of recent reports of alien sightings.{NEWLINE}* Scientist reported dead in Russia, officials deny connection to possible Laser Weapon research.{NEWLINE}* News helicopter crashes outside of Boston - eyewitness accounts claim 'alien' weapons fire.{NEWLINE}* Chinese military patrol fired upon by snakelike creatures, losing 50% of its strength before driving them off, according to anonymous sources. PLA officials refuse to comment."
 
   STR_NEWS_6: "World News Update"
-  STR_NEWS_6_UFOPEDIA: "* Beach goers in Rio de Janeiro claim to have seen unusual lights on the horizon - local police blame excessive alcohol consumption.{NEWLINE}* Demonstrators on one of the biggest rallies ever seen in Washington D.C. demand peaceful negotiations with our 'Starbrothers', officials deny existance of aliens as response.{NEWLINE}* Sightings of advanced military airship approaching 'crashed UFO' in rural India spurs talk of government response.{NEWLINE}* UFO skeptics now forced to face reality of alien presence on Earth.{NEWLINE}* Scientists question whether world governments have concealed efforts at diplomatic relations with aliens.{NEWLINE}* Citizens of Rome are forced to evacuate from a brazen alien attack. Survivors report witnessing large, hostile crab-like creatures implanting victims with what appeared to be eggs."
+  STR_NEWS_6_UFOPEDIA: "* Beach goers in Rio de Janeiro claim to have seen unusual lights on the horizon - local police blame excessive alcohol consumption.{NEWLINE}* Demonstrators on one of the biggest rallies ever seen in Washington D.C. demand peaceful negotiations with our 'Starbrothers', officials deny existence of aliens as response.{NEWLINE}* Sightings of advanced military airship approaching 'crashed UFO' in rural India spurs talk of government response.{NEWLINE}* UFO skeptics now forced to face reality of alien presence on Earth.{NEWLINE}* Scientists question whether world governments have concealed efforts at diplomatic relations with aliens.{NEWLINE}* Citizens of Rome are forced to evacuate from a brazen alien attack. Survivors report witnessing large, hostile crab-like creatures implanting victims with what appeared to be eggs."
 
   STR_NEWS_7: "World News Update"
-  STR_NEWS_7_UFOPEDIA: "* Residents claim to have seen oddly shaped aircraft hovering near the central square of Lyons.{NEWLINE}* Rioting in France overwhelms local authorities.{NEWLINE}* Witness claims to have seen unidentified military operatives capturing hostile alien alive, raising specter of government involvement.{NEWLINE}* Firearms manufacturers predict record earnings as alien attack boosts sales.{NEWLINE}* Residents in England refuse to accept police statement claiming no evidence of alien activity caught on CCTV surveillance network.{NEWLINE}* Farmers in South Dakota claim to have found the body of mortally wounded green humanoid. Goverment officials deny any involvement and accuse farmers of being drug addicts."
+  STR_NEWS_7_UFOPEDIA: "* Residents claim to have seen oddly shaped aircraft hovering near the central square of Lyons.{NEWLINE}* Rioting in France overwhelms local authorities.{NEWLINE}* Witness claims to have seen unidentified military operatives capturing hostile alien alive, raising specter of government involvement.{NEWLINE}* Firearms manufacturers predict record earnings as alien attack boosts sales.{NEWLINE}* Residents in England refuse to accept police statement claiming no evidence of alien activity caught on CCTV surveillance network.{NEWLINE}* Farmers in South Dakota claim to have found the body of mortally wounded green humanoid. Government officials deny any involvement and accuse farmers of being drug addicts."
 
   STR_NEWS_8: "World News Update"
   STR_NEWS_8_UFOPEDIA: "* Photographer claims to have evidence of South African officials meeting with aliens.{NEWLINE}* Bank run in Spain spurred by network attacks on central banking system.{NEWLINE}* Price of gold hits all-time high.{NEWLINE}* Some Indian villagers now believe the aliens were sent to Earth as a warning against current government policies.{NEWLINE}* Unknown military operatives reportedly engage hostile aliens at site of crashed UFO in Siberia.{NEWLINE}* Colorado State Police take numerous panicked reports from civilians who reportedly saw 'floating kidneys' undergoing binary fission."
@@ -104,7 +104,7 @@ en-US:
   STR_NEWS_9_UFOPEDIA: "* Researchers report no clear connection between ongoing reports of 'unusual lights' sighted throughout the world.{NEWLINE}* Air traffic controllers at the Narita International Airport offer conflicting reports of unidentified aircraft detected on regional ground radar.{NEWLINE}* Rioting and religious frenzy follow in invaders' wake.{NEWLINE}* Defense agencies worldwide dust off the plans they never thought they'd need.{NEWLINE}* Australian Parliament recalls members for closed door meeting; alien attacks presumably leading topic of debate.{NEWLINE}* Spanish firefighters baffled by inexplicable blazes setting large chunks of woodland ablaze. Some report sighting strange purple rocks sliding about the scene, swallowing up more stone but none have investigated."
 
   STR_NEWS_10: "World News Update"
-  STR_NEWS_10_UFOPEDIA: "* Mysterious objects seen falling to Earth have so far not been identified.{NEWLINE}* Experts debate as early indications show objects from space are 'alien' in origin.{NEWLINE}* Aliens become the new hot trend in Japanese entertainment media as sightings grow exponentially across the island nation.{NEWLINE}* Strange objects strike several major cities as government officials look for the source.{NEWLINE}* Controversy erupts in Mumbai after local media reports imply government official in collision with 'alien invaders'.{NEWLINE}* Blue, saucer-like flying vehicle brazenly attacks Russian military depot in broad daylight, absorbing massive amounts of small arms fire before being disabled by a MiG patrol."
+  STR_NEWS_10_UFOPEDIA: "* Mysterious objects seen falling to Earth have so far not been identified.{NEWLINE}* Experts debate as early indications show objects from space are 'alien' in origin.{NEWLINE}* Aliens become the new hot trend in Japanese entertainment media as sightings grow exponentially across the island nation.{NEWLINE}* Strange objects strike several major cities as government officials look for the source.{NEWLINE}* Controversy erupts in Mumbai after local media reports imply government official in collusion with 'alien invaders'.{NEWLINE}* Blue, saucer-like flying vehicle brazenly attacks Russian military depot in broad daylight, absorbing massive amounts of small arms fire before being disabled by a MiG patrol."
 
   STR_NEWS_11: "World News Update"
   STR_NEWS_11_UFOPEDIA: "* Top headlines fixate on widespread reports of 'alien' attacks striking cities around the globe.{NEWLINE}* Unusual aircraft spotted hovering near Cairo caught on film; experts baffled as to unknown origin.{NEWLINE}* Political opposition in the US accuses majority party of contributing resources to alien attacks throughout the world.{NEWLINE}* Alien sightings shock world population as reports continue to climb.{NEWLINE}* Drastic increase in reported UFO sightings leaves experts baffled.{NEWLINE}* Native population of Argentina tremble in fear of hulking, insectoid creatures stalking the skies and firing green beams of pure destruction upon the fleeing locals."
@@ -116,10 +116,10 @@ en-US:
   STR_NEWS_13_UFOPEDIA: "* Cities across the globe struggle to deal with casualties and property damage caused by ongoing alien attacks.{NEWLINE}* Reports continue to indicate rogue military organization of unknown origin attacking aliens at sites throughout the world.{NEWLINE}* Leaked evidence suggests several provincial governments in Canada creating emergency plans due to alien activity.{NEWLINE}* African Union chairperson requests special session to address public outcry over alien attacks taking place across the continent.{NEWLINE}* Hostile aliens terrorize world's population as governments scramble to respond.{NEWLINE}* Russian military base in Siberia gets attacked by unknown bipedal robotic machines, firing light beams, the only survivor reports."
 
   STR_NEWS_14: "World News Update"
-  STR_NEWS_14_UFOPEDIA: "* UN security councel meeting in Bern disrupted after Indian councel men and his security escort open fire in meeting room against Russian representatives. Investigation indicates some sort of brainwashing may have been enacted on them.{NEWLINE}* Reports of aliens killed in Egypt provide little hope that invasion will end anytime soon.{NEWLINE}* Alien attacks continue to escalate in nearly all parts of the world, leaving citizens of Earth to wonder what lies ahead.{NEWLINE}* Clandestine raid on mysterious complex purportedly tied to alien invasion of Earth.{NEWLINE}* Some now believe alien conquest of Earth is at hand; advocate for peaceful acceptance.{NEWLINE}* German military base destroyed by unknown forces. Survivors report that armoured, gun-wielding 'turtlemen' were responsible for the attack."
+  STR_NEWS_14_UFOPEDIA: "* UN security council meeting in Bern disrupted after Indian councilman and his security escort open fire in meeting room against Russian representatives. Investigation indicates some sort of brainwashing may have been enacted on them.{NEWLINE}* Reports of aliens killed in Egypt provide little hope that invasion will end anytime soon.{NEWLINE}* Alien attacks continue to escalate in nearly all parts of the world, leaving citizens of Earth to wonder what lies ahead.{NEWLINE}* Clandestine raid on mysterious complex purportedly tied to alien invasion of Earth.{NEWLINE}* Some now believe alien conquest of Earth is at hand; advocate for peaceful acceptance.{NEWLINE}* German military base destroyed by unknown forces. Survivors report that armoured, gun-wielding 'turtlemen' were responsible for the attack."
 
   STR_NEWS_15: "World News Update"
-  STR_NEWS_15_UFOPEDIA: "* UN councel meeting in New York disrupted as demonstrators storm UN councel building and demand action being taken against the alien invaders.{NEWLINE}* Aborigines in Australia started a new form of religious movement, praying to the new found alien gods.{NEWLINE}* Major shipping routes disrupted near the horn of Africa, after mysterious sinking of 3 container ships headed for Europe. Surviving crew reports some sort of light beam hitting their ships.{NEWLINE}* NASA reports that several of there civilian weather monitoring satellites have been shot down or by other means destroyed.{NEWLINE}* Accusations fly as international leaders imply possible coercion between government officials and aliens.{NEWLINE}* Monks in a tibetian monestary have reported that a small disc of light attacked them in the deep mountains while traveling towards a holy shrine, several monks were struck by the light of the gods and found their death. Dalai Lama orders mourning time of 2 weeks for the dead."
+  STR_NEWS_15_UFOPEDIA: "* UN council meeting in New York disrupted as demonstrators storm UN council building and demand action being taken against the alien invaders.{NEWLINE}* Aborigines in Australia started a new form of religious movement, praying to the new found alien gods.{NEWLINE}* Major shipping routes disrupted near the horn of Africa, after mysterious sinking of 3 container ships headed for Europe. Surviving crew reports some sort of light beam hitting their ships.{NEWLINE}* NASA reports that several of their civilian weather monitoring satellites have been shot down or by other means destroyed.{NEWLINE}* Accusations fly as international leaders imply possible coercion between government officials and aliens.{NEWLINE}* Monks in a Tibetan monastery have reported that a small disc of light attacked them in the deep mountains while traveling towards a holy shrine, several monks were struck by the light of the gods and found their death. Dalai Lama orders mourning time of 2 weeks for the dead."
 
   STR_NEWS_16: "World News Update"
   STR_NEWS_16_UFOPEDIA: "* Air raid sirens ring out across France as government warns citizens to avoid all unnecessary travel as alien 'war' continues.{NEWLINE}* Little progress seen in slowing progression of alien attacks despite eyewitness accounts of military engagements.{NEWLINE}* Death toll in alien attacks across the world still unknown; estimated to be in the 'thousands' by some experts.{NEWLINE}* Rise of 'anti-alien' militias across the globe brings fear of government collapse in several nations.{NEWLINE}* World leaders offer no unified statement as alien hostilities escalate into outright war in many areas.{NEWLINE}* Australian news anchor starts praying to 'Starspawn' Brothers on live news feed and gets joined by complete studio crew. All of them were placed under psychiatric observation. Eyewitnesses report small grey humanoids fleeing the scene."
@@ -137,19 +137,19 @@ en-US:
   STR_NEWS_20_UFOPEDIA: "* As fear spreads, many Brazilians turn to religion for answers.{NEWLINE}* National Center for Health reports alarming increase in suicides as alien attacks continue unabated.{NEWLINE}* World financial markets in disarray following unidentified attacks on major infrastructure.{NEWLINE}* Canadians hunker down as alien crisis reaches breaking point across North America.{NEWLINE}* Panic spreads in Italy as unknown troops are attacked by aliens near heavily populated area.{NEWLINE}* All major TV networks and internet Streaming portals were disrupted this morning, as a videofeed with the following message was slipped in: 'We are the Starspawn. The time for the completion of this planet harvest and incorporation in our Empire has come. Submit your Brains to our will or you will be killed on sight'. Government officials all over the world  are submitting call to arms."
 
   STR_NEWS_21: "World News Update"
-  STR_NEWS_21_UFOPEDIA: "* Severed diplomatic ties with Spain leads to growing concern that aliens have infiltrated governmental organizations.{NEWLINE}* Fishing village in Newfoundland declared quarantine zone.{NEWLINE}* Concern among the general populace grows as strange disruptions in infrastructure and services become widespread.{NEWLINE}* Increased sightings of large UFO's in large numbers over South America cause mass panic in major cities. Brasilian government declares martial law.{NEWLINE}* Mexican farmers report they found remains of dissected humans near their village, native population in wide spread panic.{NEWLINE}* Chile - shocked and psychological shacken lonely survivor of a native indian tribe reports his village was attacked by clawed demons, spitting around its breath of death turning everyone into undead."
+  STR_NEWS_21_UFOPEDIA: "* Severed diplomatic ties with Spain leads to growing concern that aliens have infiltrated governmental organizations.{NEWLINE}* Fishing village in Newfoundland declared quarantine zone.{NEWLINE}* Concern among the general populace grows as strange disruptions in infrastructure and services become widespread.{NEWLINE}* Increased sightings of large UFO's in large numbers over South America cause mass panic in major cities. Brazilian government declares martial law.{NEWLINE}* Mexican farmers report they found remains of dissected humans near their village, native population in widespread panic.{NEWLINE}* Chile - shocked and psychologically shaken lonely survivor of a native indian tribe reports his village was attacked by clawed demons, spitting around its breath of death turning everyone into undead."
 
   STR_NEWS_22: "World News Update"
-  STR_NEWS_22_UFOPEDIA: "* Chinese prime minister main suspect in corruption scandal over coverup of supposedly black operations. Public demonstrations demand end of political purges in china and imprisonment of current prime minister.{NEWLINE}* London - Comex gold stock revealed overdrawing gold certificates by a margin of 1 once to 100 lenders, gold price surges within hours by 300%.{NEWLINE}* India - local farmers discover yet unknown agressive plants within their fields which destroyed large portion of their harvest. Scientist suspect alien origin.{NEWLINE}* NASA and ESA mars explorer reaches mars orbit successfully, after intial start of surface survey Houston reports technical difficulties.{NEWLINE} * Gigantic, hulking red creatures suspected of crushing public train depot near Amsterdam. Survivors report the giants seem to be totally out of control in a maze of rage."
+  STR_NEWS_22_UFOPEDIA: "* Chinese prime minister main suspect in corruption scandal over coverup of supposedly black operations. Public demonstrations demand end of political purges in china and imprisonment of current prime minister.{NEWLINE}* London - Comex gold stock revealed overdrawing gold certificates by a margin of 1 ounce to 100 lenders, gold price surges within hours by 300%.{NEWLINE}* India - local farmers discover yet unknown aggressive plants within their fields which destroyed large portion of their harvest. Scientist suspect alien origin.{NEWLINE}* NASA and ESA mars explorer reaches mars orbit successfully, after initial start of surface survey Houston reports technical difficulties.{NEWLINE} * Gigantic, hulking red creatures suspected of crushing public train depot near Amsterdam. Survivors report the giants seem to be totally out of control in a maze of rage."
 #END NEWS
 
 #BEGIN FACILITIES
   STR_GENERAL_STORES_UFOPEDIA: "All equipment, weapons systems, munitions, recovered material and Heavy Weapons Platforms are placed in stores, including equipment assigned to craft in hangars.{NEWLINE}{NEWLINE}Provides:{NEWLINE} * STORAGESPACE: 50"
   STR_HANGAR_UFOPEDIA: "Each hangar can accommodate one craft. There are facilities for maintenance, refueling and repair of X-Com craft. Each craft stationed at a base must have a free hangar assigned to it which cannot be used by other craft, even if the assigned craft is out on a mission.{NEWLINE}{NEWLINE}Provides:{NEWLINE} * HANGERSPACE: 1{NEWLINE} * STORAGESPACE: 10"
   STR_ALIEN_CONTAINMENT_UFOPEDIA: "Living aliens are likely to require a special habitat to maintain their life systems. The containment facility can keep up to 10 alien life forms in self-contained units. We need alien materials to construct this facility.{NEWLINE}{NEWLINE}Needed Alien Construction Materials:{NEWLINE} * ALIEN ALLOYS: 30{NEWLINE} * ALIEN FOOD: 10{NEWLINE} * MINDPROBE: 1"
-  STR_PLASMA_DEFENSES_UFOPEDIA: "Plasma beam defenses provide powerful and efficient protection against incursion by hostile craft. We need alien materials to construct this facility.{NEWLINE}{NEWLINE}Needed Alien Construction Materials:{NEWLINE} * ALIEN ALLOYS: 40{NEWLINE} * ElERIUM-115: 20{NEWLINE} * UFO POWER SOURCE: 1"
-  STR_FUSION_BALL_DEFENSES_UFOPEDIA: "Fusion missiles provide the most effective defense against alien attacks. These missiles create an anti-matter implosion which destroys everything within a specific radius. We need alien materials to construct this facility.{NEWLINE}{NEWLINE}Needed Alien Construction Materials:{NEWLINE} * ALIEN ALLOYS: 60{NEWLINE} * ElERIUM-115: 30{NEWLINE} * UFO POWER SOURCE: 1"
-  STR_GRAV_SHIELD_UFOPEDIA: "The Gravity shield repels alien craft attempting to land near the base long enough for all defense systems to fire again. In practice this will double the effectiveness of any defense systems at your base. We need alien materials to construct this facility.{NEWLINE}{NEWLINE}Needed Alien Construction Materials:{NEWLINE} * ALIEN ALLOYS: 100{NEWLINE} * ElERIUM-115: 50{NEWLINE} * UFO POWER SOURCE: 4"
+  STR_PLASMA_DEFENSES_UFOPEDIA: "Plasma beam defenses provide powerful and efficient protection against incursion by hostile craft. We need alien materials to construct this facility.{NEWLINE}{NEWLINE}Needed Alien Construction Materials:{NEWLINE} * ALIEN ALLOYS: 40{NEWLINE} * ELERIUM-115: 20{NEWLINE} * UFO POWER SOURCE: 1"
+  STR_FUSION_BALL_DEFENSES_UFOPEDIA: "Fusion missiles provide the most effective defense against alien attacks. These missiles create an anti-matter implosion which destroys everything within a specific radius. We need alien materials to construct this facility.{NEWLINE}{NEWLINE}Needed Alien Construction Materials:{NEWLINE} * ALIEN ALLOYS: 60{NEWLINE} * ELERIUM-115: 30{NEWLINE} * UFO POWER SOURCE: 1"
+  STR_GRAV_SHIELD_UFOPEDIA: "The Gravity shield repels alien craft attempting to land near the base long enough for all defense systems to fire again. In practice this will double the effectiveness of any defense systems at your base. We need alien materials to construct this facility.{NEWLINE}{NEWLINE}Needed Alien Construction Materials:{NEWLINE} * ALIEN ALLOYS: 100{NEWLINE} * ELERIUM-115: 50{NEWLINE} * UFO POWER SOURCE: 4"
   STR_MIND_SHIELD_UFOPEDIA: "Since alien craft rely on brain waves to detect human presence then the most effective counter measure is to shield brain waves from the base. This facility will drastically reduce the chances of detection by alien craft. We need alien materials to construct this facility.{NEWLINE}{NEWLINE}Needed Alien Construction Materials:{NEWLINE} * ALIEN ALLOYS: 100{NEWLINE} * ELERIUM-115: 50{NEWLINE} * UFO POWER SOURCE: 4"
   STR_PSIONIC_LABORATORY_UFOPEDIA: "The psionics lab can assess the psionic potential of all soldiers at the base and give them the necessary training to utilize their psionic skills. Each lab can train up to ten soldiers. Training is allocated at the end of each month. Psionic skills used in conjunction with a Psi-amp can be used for psionic attacks during combat. We need alien materials to construct this facility.{NEWLINE}{NEWLINE}Needed Alien Construction Materials:{NEWLINE} * ALIEN ALLOYS: 100{NEWLINE} * MIND PROBE: 2{NEWLINE} * UFO NAVIGATION: 2"
   STR_HYPER_WAVE_DECODER_UFOPEDIA: "Alien communications rely on a supra-dimensional wave which travels almost instantaneously. The decoder facility intercepts UFO transmissions and decodes the information. This will show the type of UFO, the alien race and the type of activity. We need alien materials to construct this facility.{NEWLINE}{NEWLINE}Needed Alien Construction Materials:{NEWLINE} * ALIEN ALLOYS: 60{NEWLINE} * ELERIUM-115:: 30{NEWLINE} * UFO NAVIGATION: 4"
@@ -165,7 +165,7 @@ en-US:
   STR_RETALIATOR_UFOPEDIA: "A standard Interceptor which was refitted with a Alien Alloy Airframe, which grants more survivability and more speed for optimal interdictions."
 
   STR_THUNDER: "THUNDER"
-  STR_THUNDER_UFOPEDIA: "Transport and Combat Craft. A crude but somewhat effectice replication of alien propulsion, navigation and construction. Allows for a extensive sized Combat Team to be deployed everywere on Earth within a couple of hours flight time. Our first step towards a real space worthy troop transport and interception craft."
+  STR_THUNDER_UFOPEDIA: "Transport and Combat Craft. A crude but somewhat effective replication of alien propulsion, navigation and construction. Allows for a extensive sized Combat Team to be deployed everywhere on Earth within a couple of hours flight time. Our first step towards a real space worthy troop transport and interception craft."
 #END CRAFTS
 
 #BEGIN CRAFTWEAPONS
@@ -215,7 +215,7 @@ en-US:
   STR_DRONE_MEDIKIT_WEAPON: "Drone Medikit"
   STR_DRONE_MEDIKIT_CORPSE: "Damaged Drone/Medikit"
   STR_DRONE_MEDIKIT_REPAIR: "Repair Drone/Medikit"
-  STR_DRONE_MEDIKIT_UFOPEDIA: "This Drone/Scout was equipped with a slightly modified version of our handheld Medikit, allowing it to treat friend or foe in even extremly dangerous situations. The Drone itself can still be used for scouting purposes, but be aware of the fact that the armor had to be reduced due to the installment of the medical equipment. The Drone can be used the same way as a soldier equipped with a Medikit, it holds double the charges then the Medikit and is twice effective."
+  STR_DRONE_MEDIKIT_UFOPEDIA: "This Drone/Scout was equipped with a slightly modified version of our handheld Medikit, allowing it to treat friend or foe in even extremely dangerous situations. The Drone itself can still be used for scouting purposes, but be aware of the fact that the armor had to be reduced due to the installment of the medical equipment. The Drone can be used the same way as a soldier equipped with a Medikit, it holds double the charges than the Medikit and is twice effective."
   STR_UPGRADE_DRONE_MEDIKIT_TO_SCANNER: "Drone/Medikit -> Scanner"
   STR_UPGRADE_DRONE_MEDIKIT_TO_TASER: "Drone/Medikit -> Taser"
   STR_UPGRADE_DRONE_MEDIKIT_TO_ALLOY_SCOUT: "Drone/Medikit -> Alloy Scout"
@@ -231,7 +231,7 @@ en-US:
   STR_DRONE_TASER_WEAPON_AMMO_X10: "Drone Taser Charges [x10]"
   STR_DRONE_TASER_CORPSE: "Damaged Drone/Taser"
   STR_DRONE_TASER_REPAIR: "Repair Drone/Taser"
-  STR_DRONE_TASER_UFOPEDIA: "The purpose of this refitted Drone/Scout is to capture alive aliens or neutralize civilians on the battlefield. The standard taser batteries available to us would unfortunately not supply it with a strong enough charge, the usage of some small quantities of the newly discovered element Elerium-115 allows for a sufficient power supply. The armor of the Drone had to be reduced, since the taser installment and its power packs take up quite some place."
+  STR_DRONE_TASER_UFOPEDIA: "The purpose of this refitted Drone/Scout is to capture alive aliens or neutralize civilians on the battlefield. The standard taser batteries available to us would unfortunately not supply it with a strong enough charge, the usage of some small quantities of the newly discovered element Elerium-115 allows for a sufficient power supply. The armor of the Drone had to be reduced, since the taser installation and its power packs take up quite some place."
   STR_UPGRADE_DRONE_TASER_TO_SCANNER: "Drone/Taser -> Scanner"
   STR_UPGRADE_DRONE_TASER_TO_MEDIKIT: "Drone/Taser -> Medikit"
   STR_UPGRADE_DRONE_TASER_TO_ALLOY_SCOUT: "Drone/Taser -> Alloy Scout"
@@ -244,7 +244,7 @@ en-US:
   STR_ALLOY_DRONE_FLARE_WEAPON_UFOPEDIA: "Thanks to Alien Alloys the deployment range and clipsize was a little bit increased. Ammo restocking takes place at base after returning from a mission. We got a special contract with our supplier, so there is plenty of ammo around. Alloy Drone/Scout can now help our soldiers to see in the dark."
 
   STR_ALLOY_DRONE_SMOKE_WEAPON: "Alloy Drone Smoke Launcher"
-  STR_ALLOY_DRONE_SMOKE_WEAPON_UFOPEDIA: "The technological advancements with Alien Alloys allowed for a stronger chase for the Smoke Launcher, giving it slightly higher range then our base design version. Ammo restocking takes place at base after returning from a mission. We got a special contract with our supplier, so there is plenty of ammo around. Beadvised smoke can work to your advantage or disadvantage. Alloy Drones in smoke cover might attract enemy grenades."
+  STR_ALLOY_DRONE_SMOKE_WEAPON_UFOPEDIA: "The technological advancements with Alien Alloys allowed for a stronger chassis for the Smoke Launcher, giving it slightly higher range than our base design version. Ammo restocking takes place at base after returning from a mission. We got a special contract with our supplier, so there is plenty of ammo around. Be advised smoke can work to your advantage or disadvantage. Alloy Drones in smoke cover might attract enemy grenades."
 
   STR_ALLOY_DRONE_SCOUT: "Alloy Drone/Scout"
   ALLOY_DRONE_SCOUT_ARMOR: "Combat Analysis: Alloy Drone/Scout"
@@ -280,7 +280,7 @@ en-US:
   STR_ALLOY_DRONE_MEDIKIT_WEAPON: "Alloy Drone Medikit"
   STR_ALLOY_DRONE_MEDIKIT_CORPSE: "Damaged Alloy Drone/Medikit"
   STR_ALLOY_DRONE_MEDIKIT_REPAIR: "Repair Alloy Drone/Medikit"
-  STR_ALLOY_DRONE_MEDIKIT_UFOPEDIA: "Equipping the former Drone/Medikit with Alloy Armor allowed us also the upgrade the Medikit support design, it now holds more medical equipment to treat friend our foe and can operated quicker. Holds double the charges of a Medikit and is twice effective."
+  STR_ALLOY_DRONE_MEDIKIT_UFOPEDIA: "Equipping the former Drone/Medikit with Alloy Armor also allowed us to upgrade its medical support module; it now carries more supplies to treat friend or foe and operates more rapidly. It holds double the charges of a standard Medikit and is twice as effective."
   STR_UPGRADE_ALLOY_DRONE_MEDIKIT_TO_ALLOY_SCOUT: "Alloy Drone/Medikit -> Alloy Scout"
   STR_UPGRADE_ALLOY_DRONE_MEDIKIT_TO_ALLOY_SCANNER: "Alloy Drone/Medikit -> Alloy Scanner"
   STR_UPGRADE_ALLOY_DRONE_MEDIKIT_TO_ALLOY_ADVANCED_MEDIKIT: "Alloy Drone/Medikit -> Alloy Adv. Medikit"
@@ -295,7 +295,7 @@ en-US:
   STR_ALLOY_DRONE_ADVANCED_MEDIKIT_WEAPON: "Alloy Drone Advanced Medikit"
   STR_ALLOY_DRONE_ADVANCED_MEDIKIT_CORPSE: "Damaged Alloy Drone/Adv. Medikit"
   STR_ALLOY_DRONE_ADVANCED_MEDIKIT_REPAIR: "Repair Alloy Drone/Adv. Medikit"
-  STR_ALLOY_DRONE_ADVANCED_MEDIKIT_UFOPEDIA: "Equipping the former Drones with Alloy Armor and upgrading to the new Advanced Medikit, result in a upgraded support design, it now holds more medical equipment to treat friend and foe in the field. A redesign of the diagnose and applicatioin module also allows for a more rapid treatment. Holds double the charges of a Advanced Medikit and is twice effective."
+  STR_ALLOY_DRONE_ADVANCED_MEDIKIT_UFOPEDIA: "Equipping our Drones with Alloy Armor and upgrading them to the new Advanced Medikit yields a vastly improved support unit capable of carrying more medical supplies to treat friend and foe in the field. A redesigned diagnostic and application module also allows for much faster treatment. It holds double the charges of an Advanced Medikit and is twice as effective."
   STR_UPGRADE_ALLOY_DRONE_ADVANCED_MEDIKIT_TO_ALLOY_SCOUT: "Alloy Drone/Adv. Medikit -> Alloy Scout"
   STR_UPGRADE_ALLOY_DRONE_ADVANCED_MEDIKIT_TO_ALLOY_SCANNER: "Alloy Drone/Adv. Medikit -> Alloy Scanner"
   STR_UPGRADE_ALLOY_DRONE_ADVANCED_MEDIKIT_TO_ALLOY_TASER: "Alloy Drone/Adv. Medikit -> Alloy Taser"
@@ -311,7 +311,7 @@ en-US:
   STR_ALLOY_DRONE_TASER_WEAPON_AMMO_X10: "Enhanced Drone Taser Charges [x10]"
   STR_ALLOY_DRONE_TASER_CORPSE: "Damaged Alloy Drone/Taser"
   STR_ALLOY_DRONE_TASER_REPAIR: "Repair Alloy Drone/Taser"
-  STR_ALLOY_DRONE_TASER_UFOPEDIA: "The upgraded taser drone is more then optimal in capturing aliens alive or incapacitate civilians in dangerous environments. Refitted with alloy armor allowed to install a bigger power source and taser module. This allows a even bigger range and more charges, allowing us to even take out most of the aliens with ease."
+  STR_ALLOY_DRONE_TASER_UFOPEDIA: "The upgraded taser drone is more than optimal in capturing aliens alive or incapacitate civilians in dangerous environments. Refitted with alloy armor allowed to install a bigger power source and taser module. This allows a even bigger range and more charges, allowing us to even take out most of the aliens with ease."
   STR_UPGRADE_ALLOY_DRONE_TASER_TO_ALLOY_SCOUT: "Alloy Drone/Taser -> Alloy Scout"
   STR_UPGRADE_ALLOY_DRONE_TASER_TO_ALLOY_SCANNER: "Alloy Drone/Taser -> Alloy Scanner"
   STR_UPGRADE_ALLOY_DRONE_TASER_TO_ALLOY_MEDIKIT: "Alloy Drone/Taser -> Alloy Medikit"
@@ -322,16 +322,16 @@ en-US:
   STR_UPGRADE_ALLOY_DRONE_TASER_TO_HOVER_TASER: "Alloy Drone/Taser -> Hover Taser"
 
   STR_HOVERDRONE_FLARE_WEAPON: "Hoverdrone Electroflare Launcher"
-  STR_HOVERDRONE_FLARE_WEAPON_UFOPEDIA: "Furthers advances in our technological development has lead to clip and deployment range increase to launch more Electoflares over a wider distance. Ammo restocking takes place at base after returning from a mission. We got a special contract with our supplier, so there is plenty of ammo around. Hoverdrone/Scout can now better help our soldiers to see in the dark."
+  STR_HOVERDRONE_FLARE_WEAPON_UFOPEDIA: "Further advances in our technological development has lead to clip and deployment range increase to launch more Electroflares over a wider distance. Ammo restocking takes place at base after returning from a mission. We got a special contract with our supplier, so there is plenty of ammo around. Hoverdrone/Scout can now better help our soldiers to see in the dark."
 
   STR_HOVERDRONE_SMOKE_WEAPON: "Hoverdrone Smoke Launcher"
-  STR_HOVERDRONE_SMOKE_WEAPON_UFOPEDIA: "Further advancing our engineering capabilities has also given us a boost in regard of the smoke pellets deploy range and capacity, which will allow for a effective way to hide before our enemies line of sight. Ammo restocking takes place at base after returning from a mission. We got a special contract with our supplier, so there is plenty of ammo around. Beadvised smoke can work to your advantage or disadvantage. Hoverdrones in smoke cover might attract enemy grenades."
+  STR_HOVERDRONE_SMOKE_WEAPON_UFOPEDIA: "Further advancing our engineering capabilities has also given us a boost in regard of the smoke pellets deploy range and capacity, which will allow for a effective way to hide before our enemies line of sight. Ammo restocking takes place at base after returning from a mission. We got a special contract with our supplier, so there is plenty of ammo around. Be advised smoke can work to your advantage or disadvantage. Hoverdrones in smoke cover might attract enemy grenades."
 
   STR_HOVERDRONE_SCOUT: "Hoverdrone/Scout"
   HOVERDRONE_SCOUT_ARMOR: "Combat Analysis: Hoverdrone/Scout"
   STR_HOVERDRONE_SCOUT_CORPSE: "Damaged Hoverdrone/Scout"
   STR_HOVERDRONE_SCOUT_REPAIR: "Repair Hoverdrone/Scout"
-  STR_HOVERDRONE_SCOUT_UFOPEDIA: "The scout version of our 3D maneuverable Drones, features the same damage absorbtion as our floating Heavy Weapon Plattforms combined with a smaller size. Optimal for seaking out enemies in obscure or dangerous places. Use it wisely to discover or distract your enemies. The Smoke Launcher grants it cover if needed making it a powerful scout. Furthermore it can launch a limited number of Electroflares, for initial illumination at night missions."
+  STR_HOVERDRONE_SCOUT_UFOPEDIA: "The scout version of our 3D maneuverable Drones, features the same damage absorption as our floating Heavy Weapon Platforms combined with a smaller size. Optimal for seeking out enemies in obscure or dangerous places. Use it wisely to discover or distract your enemies. The Smoke Launcher grants it cover if needed making it a powerful scout. Furthermore it can launch a limited number of Electroflares, for initial illumination at night missions."
   STR_UPGRADE_HOVERDRONE_SCOUT_TO_HOVER_SCANNER: "Hoverdrone/Scout -> Hover Scanner"
   STR_UPGRADE_HOVERDRONE_SCOUT_TO_HOVER_ADVANCED_MEDIKIT: "Hoverdrone/Scout -> Hover Adv. Medikit"
   STR_UPGRADE_HOVERDRONE_SCOUT_TO_HOVER_TASER: "Hoverdrone/Scout -> Hover Taser"
@@ -351,7 +351,7 @@ en-US:
   STR_HOVERDRONE_ADVANCED_MEDIKIT_WEAPON: "Hoverdrone Advanced Medikit"
   STR_HOVERDRONE_ADVANCED_MEDIKIT_CORPSE: "Damaged Hoverdrone/Adv. Medikit"
   STR_HOVERDRONE_ADVANCED_MEDIKIT_REPAIR: "Repair Hoverdrone/Adv. Medikit"
-  STR_HOVERDRONE_ADVANCED_MEDIKIT_UFOPEDIA: "The automated 3D maneuverable medic, ready for stimming, healing and reviving even in the most dangerous places, unfortunatly we had to reduce its armor. It now holds more medical equipment to treat friend our foe in the need of medical aid. A redesign of the diagnose and applicatioin module also allows for a more rapid treatment. Holds double the charges of a Advanced Medikit and is twice effective."
+  STR_HOVERDRONE_ADVANCED_MEDIKIT_UFOPEDIA: "The automated 3D maneuverable medic, ready for stimming, healing and reviving even in the most dangerous places, unfortunately we had to reduce its armor. It now holds more medical equipment to treat friend or foe in the need of medical aid. A redesign of the diagnose and application module also allows for a more rapid treatment. Holds double the charges of a Advanced Medikit and is twice effective."
   STR_UPGRADE_HOVERDRONE_ADVANCED_MEDIKIT_TO_HOVER_SCOUT: "Hoverdrone/Adv. Medikit -> Hover Scout"
   STR_UPGRADE_HOVERDRONE_ADVANCED_MEDIKIT_TO_HOVER_SCANNER: "Hoverdrone/Adv. Medikit -> Hover Scanner"
   STR_UPGRADE_HOVERDRONE_ADVANCED_MEDIKIT_TO_HOVER_TASER: "Hoverdrone/Adv. Medikit -> Hover Taser"
@@ -361,7 +361,7 @@ en-US:
   STR_HOVERDRONE_TASER_WEAPON: "Hoverdrone Taser"
   STR_HOVERDRONE_TASER_CORPSE: "Damaged Hoverdrone/Taser"
   STR_HOVERDRONE_TASER_REPAIR: "Repair Hoverdrone/Taser"
-  STR_HOVERDRONE_TASER_UFOPEDIA: "The 3D maneuvurable version of the taser armed drone is the most optimal in capturing aliens alive or incapacitate civilians in dangerous environments. Being refitted with our hovering chasis it was only natural to top into it Elerium-115 powered generator as power source for the taser module, granting it unlimited charges. To maintain autofire capability, we had to install a overcapicitor, reducing its armor. Extended taser wires allow for a even bigger range allowing us to even take out many of the aliens with ease."
+  STR_HOVERDRONE_TASER_UFOPEDIA: "The 3D maneuverable version of the taser armed drone is the most optimal in capturing aliens alive or incapacitate civilians in dangerous environments. Being refitted with our hovering chassis it was only natural to tap into its Elerium-115 powered generator as power source for the taser module, granting it unlimited charges. To maintain autofire capability, we had to install a overcapacitor, reducing its armor. Extended taser wires allow for a even bigger range allowing us to even take out many of the aliens with ease."
   STR_UPGRADE_HOVERDRONE_TASER_TO_HOVER_SCOUT: "Hoverdrone/Taser -> Hover Scout"
   STR_UPGRADE_HOVERDRONE_TASER_TO_HOVER_SCANNER: "Hoverdrone/Taser -> Hover Scanner"
   STR_UPGRADE_HOVERDRONE_TASER_TO_HOVER_ADVANCED_MEDIKIT: "Hoverdrone/Taser -> Hover Adv. Medikit"
@@ -369,7 +369,7 @@ en-US:
 
 #BEGIN TANKS
   STR_TANK_SMOKE_WEAPON: "Tank Smoke Launcher"
-  STR_TANK_SMOKE_WEAPON_UFOPEDIA: "This small device enables our Tanks to launch a small smoke screen around themselves or other nearby units for line of sight protection. Ammo restocking takes place at base after returning from a mission. We got a special contract with our supplier, so there is plenty of ammo around. Beadvised smoke can work to your advantage or disadvantage. Tanks in smoke cover might attract enemy grenades."
+  STR_TANK_SMOKE_WEAPON_UFOPEDIA: "This small device enables our Tanks to launch a small smoke screen around themselves or other nearby units for line of sight protection. Ammo restocking takes place at base after returning from a mission. We got a special contract with our supplier, so there is plenty of ammo around. Be advised smoke can work to your advantage or disadvantage. Tanks in smoke cover might attract enemy grenades."
 
   TANK_CANNON_ARMOR: "Combat Analysis: Tank/Cannon"
   STR_TANK_CANNON_CORPSE: "Damaged Tank/Cannon"
@@ -397,13 +397,13 @@ en-US:
   STR_UPGRADE_TANK_LASER_CANNON_TO_ALLOY_LASER: "Tank/Laser -> Alloy Laser"
 
   STR_ALLOY_TANK_SMOKE_WEAPON: "Alloy Tank Smoke Launcher"
-  STR_ALLOY_TANK_SMOKE_WEAPON_UFOPEDIA: "The technological advancements with Alien Alloys allowed for a stronger chase for the Smoke Launcher, giving it slightly higher range then our base design version. Ammo restocking takes place at base after returning from a mission. We got a special contract with our supplier, so there is plenty of ammo around. Beadvised smoke can work to your advantage or disadvantage. Alloy Tanks in smoke cover might attract enemy grenades."
+  STR_ALLOY_TANK_SMOKE_WEAPON_UFOPEDIA: "The technological advancements with Alien Alloys allowed for a stronger chassis for the Smoke Launcher, giving it slightly higher range than our base design version. Ammo restocking takes place at base after returning from a mission. We got a special contract with our supplier, so there is plenty of ammo around. Be advised smoke can work to your advantage or disadvantage. Alloy Tanks in smoke cover might attract enemy grenades."
 
   STR_ALLOY_TANK_CANNON: "Alloy Tank/Cannon"
   ALLOY_TANK_CANNON_ARMOR: "Combat Analysis: Alloy Tank/Cannon"
   STR_ALLOY_TANK_CANNON_CORPSE: "Damaged Alloy Tank/Cannon"
   STR_ALLOY_TANK_CANNON_REPAIR: "Repair Alloy Tank/Cannon"
-  STR_ALLOY_TANK_CANNON_UFOPEDIA: "This is a standard Cannon HWP that has been refitted with light, strong Alien Alloy armor. Its performance is similar to the original, the main gun is now capabale of autofire and it is slightly faster and can take much more abuse."
+  STR_ALLOY_TANK_CANNON_UFOPEDIA: "This is a standard Cannon HWP that has been refitted with light, strong Alien Alloy armor. Its performance is similar to the original, the main gun is now capable of autofire and it is slightly faster and can take much more abuse."
   STR_UPGRADE_ALLOY_TANK_CANNON_TO_ALLOY_ROCKET: "Alloy Tank/Cannon -> Alloy Rocket"
   STR_UPGRADE_ALLOY_TANK_CANNON_TO_ALLOY_LASER: "Alloy Tank/Cannon -> Alloy Laser"
   STR_UPGRADE_ALLOY_TANK_CANNON_TO_HOVER_LASER: "Alloy Tank/Cannon -> Hover Laser"
@@ -412,7 +412,7 @@ en-US:
   ALLOY_TANK_ROCKET_LAUNCHER_ARMOR: "Combat Analysis: Alloy Tank/Rocket"
   STR_ALLOY_TANK_ROCKET_LAUNCHER_CORPSE: "Damaged Alloy Tank/Rocket"
   STR_ALLOY_TANK_ROCKET_LAUNCHER_REPAIR: "Repair Alloy Tank/Rocket"
-  STR_ALLOY_TANK_ROCKET_LAUNCHER_UFOPEDIA: "This is a standard Rocket Launcher HWP that has been refitted with light, strong Alien Alloy Armor. Its performance is similar to the original, but its longevity under fire has been greatly increased, and it is somewhat quicker. Its main gun can i now also operate in autoshot mode launching 2 misseles in one salvo."
+  STR_ALLOY_TANK_ROCKET_LAUNCHER_UFOPEDIA: "This is a standard Rocket Launcher HWP that has been refitted with light, strong Alien Alloy Armor. Its performance is similar to the original, but its longevity under fire has been greatly increased, and it is somewhat quicker. Its main gun can now also operate in autoshot mode launching 2 missiles in one salvo."
   STR_UPGRADE_ALLOY_TANK_ROCKET_LAUNCHER_TO_ALLOY_CANNON: "Alloy Tank/Rocket -> Alloy Cannon"
   STR_UPGRADE_ALLOY_TANK_ROCKET_LAUNCHER_TO_ALLOY_LASER: "Alloy Tank/Rocket -> Alloy Laser"
   STR_UPGRADE_ALLOY_TANK_ROCKET_LAUNCHER_TO_HOVER_LASER: "Alloy Tank/Rocket -> Hover Laser"
@@ -425,13 +425,13 @@ en-US:
   STR_UPGRADE_ALLOY_TANK_LASER_CANNON_TO_HOVER_LASER: "Alloy Tank/Laser -> Hover Laser"
 
   STR_HOVERTANK_SMOKE_WEAPON: "Hovertank Smoke Launcher"
-  STR_HOVERTANK_SMOKE_WEAPON_UFOPEDIA: "Replicating the UFO base designs allowed some further advancements with the smoke launching chasey, extending its range further then before. Ammo restocking takes place at base after returning from a mission. We got a special contract with our supplier, so there is plenty of ammo around. Beadvised smoke can work to your advantage or disadvantage. Hovertanks are able to smoke each other in midair, be advised that floating Hovertanks might not be able to gain smoke cover be themselves. They might attract grenades."
+  STR_HOVERTANK_SMOKE_WEAPON_UFOPEDIA: "Replicating the UFO base designs allowed some further advancements with the smoke launching chassis, extending its range further than before. Ammo restocking takes place at base after returning from a mission. We got a special contract with our supplier, so there is plenty of ammo around. Be advised smoke can work to your advantage or disadvantage. Hovertanks are able to smoke each other in midair, be advised that floating Hovertanks might not be able to gain smoke cover by themselves. They might attract grenades."
 
   STR_HOVERTANK_LASER: "Hovertank/Laser"
   HOVERTANK_LASER_ARMOR: "Combat Analysis: Hovertank/Laser"
   STR_HOVERTANK_LASER_CORPSE: "Damaged Hovertank/Laser"
   STR_HOVERTANK_LASER_REPAIR: "Repair Hovertank/Laser"
-  STR_HOVERTANK_LASER_UFOPEDIA: "This complete new tank design is based upon UFO technology and our own laser technology. It combines 3 dimensional mobility and the firepower of the Laser Cannon into a very deadly combination. Autofire capabilites and the target selection unit have been further improved, allowing for strong burst and single fire mode over a bigger distance."
+  STR_HOVERTANK_LASER_UFOPEDIA: "This complete new tank design is based upon UFO technology and our own laser technology. It combines 3 dimensional mobility and the firepower of the Laser Cannon into a very deadly combination. Autofire capabilities and the target selection unit have been further improved, allowing for strong burst and single fire mode over a bigger distance."
   STR_UPGRADE_HOVERTANK_LASER_TO_EBOMB: "Hovertank/Laser -> Hover EBomb"
   STR_UPGRADE_HOVERTANK_LASER_TO_PLASMA: "Hovertank/Laser -> Hover Plasma"
   STR_UPGRADE_HOVERTANK_LASER_TO_LAUNCHER: "Hovertank/Laser -> Hover Launcher"
@@ -442,7 +442,7 @@ en-US:
   HOVERTANK_EBOMB_ARMOR: "Combat Analysis: Hovertank/Elerium Bomb"
   STR_HOVERTANK_EBOMB_CORPSE: "Damaged Hovertank/Elerium Bomb"
   STR_HOVERTANK_EBOMB_REPAIR: "Repair Hovertank/Elerium Bomb"
-  STR_HOVERTANK_EBOMB_UFOPEDIA: "This tank design combines UFO technology and small launcher weaponry. The ability to fire Elerium Bombs from within midair should be deadly to most foes. It's main purpose is similar to our tracked Rocket Launcher tanks, but with an increased clip size."
+  STR_HOVERTANK_EBOMB_UFOPEDIA: "This tank design combines UFO technology and small launcher weaponry. The ability to fire Elerium Bombs from within midair should be deadly to most foes. Its main purpose is similar to our tracked Rocket Launcher tanks, but with an increased clip size."
   STR_UPGRADE_HOVERTANK_EBOMB_TO_PLASMA: "Hovertank/EBomb -> Hover Plasma"
   STR_UPGRADE_HOVERTANK_EBOMB_TO_LAUNCHER: "Hovertank/EBomb -> Hover Launcher"
 
@@ -450,7 +450,7 @@ en-US:
   HOVERTANK_PLASMA_ARMOR: "Combat Analysis: Hovertank/Plasma"
   STR_HOVERTANK_PLASMA_CORPSE: "Damaged Hovertank/Plasma"
   STR_HOVERTANK_PLASMA_REPAIR: "Repair Hovertank/Plasma"
-  STR_HOVERTANK_PLASMA_UFOPEDIA: "Alien technology has given the HWP a new lease of life. The added maneuverability of air travel and the power of plasma beams is a lethal combination. Capable of sustaining prolonged burst autofire at medium range and shooting precisely at targets shortly behind visual range, this tank can hold his own on the field easily."
+  STR_HOVERTANK_PLASMA_UFOPEDIA: "Alien technology has given the HWP a new lease on life. Combining the maneuverability of flight with the raw power of plasma beams creates a lethal weapons platform. Capable of sustaining prolonged autofire bursts at medium range and engaging targets precisely just beyond visual range, this tank can easily hold its own on the battlefield."
   STR_UPGRADE_HOVERTANK_PLASMA_TO_LAUNCHER: "Hovertank/Plasma -> Hover Launcher"
 
   HOVERTANK_LAUNCHER_ARMOR: "Combat Analysis: Hovertank/Launcher"
@@ -465,14 +465,14 @@ en-US:
   WALKERTANK_LASER_ARMOR: "Combat Analysis: Walkertank/Laser"
   STR_WALKERTANK_LASER_CORPSE: "Damaged Walkertank/Laser"
   STR_WALKERTANK_LASER_REPAIR: "Repair Walkertank/Laser"
-  STR_WALKERTANK_LASER_UFOPEDIA: "Destroying the psionic link between a Sectopod and his mindpowered masters, allows us to hack our way into its operating system. Unfortunatly some of systems were damaged in the hacking process and had to be removed, resulting in a slower processing speed, but lowered the vulnerability for laser weapons. We need a undamaged Sectopod to attempt a hack."
+  STR_WALKERTANK_LASER_UFOPEDIA: "Destroying the psionic link between a Sectopod and his mindpowered masters, allows us to hack our way into its operating system. Unfortunately some of systems were damaged in the hacking process and had to be removed, resulting in a slower processing speed, but lowered the vulnerability for laser weapons. We need a undamaged Sectopod to attempt a hack."
   STR_UPGRADE_WALKERTANK_LASER_TO_PLASMA: "Walkertank/Laser -> Walker Plasma"
 
   STR_WALKERTANK_PLASMA: "Walkertank/Plasma"
   WALKERTANK_PLASMA_ARMOR: "Combat Analysis: Walkertank/Plasma"
   STR_WALKERTANK_PLASMA_CORPSE: "Damaged Walkertank/Plasma"
   STR_WALKERTANK_PLASMA_REPAIR: "Repair Walkertank/Plasma"
-  STR_WALKERTANK_PLASMA_UFOPEDIA: "After cutting the psionic link, so this unit is no longer controlleable by Ethereals, we managed to hack our way into its operating system. Unfortunatly some of systems were damaged in the hacking process, resulting in a slower processing speed. We need a undamaged Armored Sectopod to attempt a hack."
+  STR_WALKERTANK_PLASMA_UFOPEDIA: "After cutting the psionic link, so this unit is no longer controllable by Ethereals, we managed to hack our way into its operating system. Unfortunately some of systems were damaged in the hacking process, resulting in a slower processing speed. We need a undamaged Armored Sectopod to attempt a hack."
 #END TANKS
 
 #BEGIN ARMORS
@@ -496,7 +496,7 @@ en-US:
   STR_PERSONAL_ARMOR_UC: "PERSONAL ARMOR"
   STR_PERSONAL_ARMOR_CORPSE: "Damaged Personal Armor"
   STR_PERSONAL_ARMOR_REPAIR: "Repair Personal Armor"
-  STR_PERSONAL_ARMOR_UFOPEDIA: "Using the newly discovered alien alloys, this completly new armor gives our men a fighting chance against the alien threat. We managed to give it a good resistance to the alien plasma weaponry, but only field testing will show us its real value."
+  STR_PERSONAL_ARMOR_UFOPEDIA: "Using the newly discovered alien alloys, this completely new armor gives our men a fighting chance against the alien threat. We managed to give it a good resistance to the alien plasma weaponry, but only field testing will show us its real value."
   STR_UPGRADE_PERSONAL_ARMOR_TO_POWER_SUIT: "Personal Armor -> Power Suit"
   STR_UPGRADE_PERSONAL_ARMOR_TO_FLYING_SUIT: "Personal Armor -> Flying Suit"
 
@@ -516,14 +516,14 @@ en-US:
   STR_REINFORCED_POWER_SUIT_UC: "REINFORCED POWER SUIT"
   STR_REINFORCED_POWER_SUIT_CORPSE: "Damaged Reinforced Power Suit"
   STR_REINFORCED_POWER_SUIT_REPAIR: "Repair Reinforced Power Suit"
-  STR_REINFORCED_POWER_SUIT_UFOPEDIA: "A upgraded version of our initial Power Suit design, it features a bigger protective ability, even better plasma weapon resistance, new enhanced servo motors, increasing the movement speed of the wearer and a targetting help system to increase reaction shot capabilities."
+  STR_REINFORCED_POWER_SUIT_UFOPEDIA: "A upgraded version of our initial Power Suit design, it features a bigger protective ability, even better plasma weapon resistance, new enhanced servo motors, increasing the movement speed of the wearer and a targeting help system to increase reaction shot capabilities."
   STR_UPGRADE_REINFORCED_POWER_SUIT_TO_REINFORCED_FLYING_SUIT: "Reinf. Power Suit -> Reinf. Flying Suit"
 
   STR_REINFORCED_FLYING_SUIT: "Reinforced Flying Suit"
   STR_REINFORCED_FLYING_SUIT_UC: "REINFORCED FLYING SUIT"
   STR_REINFORCED_FLYING_SUIT_CORPSE: "Damaged Reinforced Flying Suit"
   STR_REINFORCED_FLYING_SUIT_REPAIR: "Repair Reinforced Flying Suit"
-  STR_REINFORCED_FLYING_SUIT_UFOPEDIA: "This is a upgraded version of our former Flying Suit design, its protective abilities have been greatly improved, the enhanced servo motors from the enhanced power suit design also allows a increased movement speed of the wearer, the enhanced tagretting system for reactionshot also found its way into this design and further enhanced plasma weapon resistance. The best armor our troops can acquire."
+  STR_REINFORCED_FLYING_SUIT_UFOPEDIA: "This is a upgraded version of our former Flying Suit design, its protective abilities have been greatly improved, the enhanced servo motors from the enhanced power suit design also allows a increased movement speed of the wearer, the enhanced targeting system for reactionshot also found its way into this design and further enhanced plasma weapon resistance. The best armor our troops can acquire."
 #END ARMORS
 
 #BEGIN WEAPONS
@@ -576,15 +576,15 @@ en-US:
   STR_GRENADE_LAUNCHER_UFOPEDIA: "The M-79 Grenade launcher has a variety of different munition types at its disposal, contributing to its effectiveness in a wide range of situations."
 
   STR_ELERIUM_ROCKET: "Elerium Rocket"
-  STR_ELERIUM_ROCKET_UFOPEDIA: "We managed to put together an Elerium-115 warhead and supply it with a modified large rocket frame, so it is compatible with our standard rocket launcher. The increased explosive power this weapon brings on the field should be devasting."
+  STR_ELERIUM_ROCKET_UFOPEDIA: "We managed to put together an Elerium-115 warhead and supply it with a modified large rocket frame, so it is compatible with our standard rocket launcher. The increased explosive power this weapon brings on the field should be devastating."
 
   STR_SCATTER_LASER: "Scatter Laser"
-  STR_SCATTER_LASER_UFOPEDIA: "Utilizing the properties of Alien Alloys, this scatter laser features a laser beam spread similar to a conventional shotgun. This allows for effective close quarter fighting and providing greater stopping power. This weapon also featues a close quarter double shot mode, only few enemies should be able to survives this."
+  STR_SCATTER_LASER_UFOPEDIA: "Utilizing the properties of Alien Alloys, this scatter laser features a laser beam spread similar to a conventional shotgun. This allows for effective close quarter fighting and providing greater stopping power. This weapon also features a close quarter double shot mode, only few enemies should be able to survive this."
 
   STR_HEAVY_LASER: "Heavy Laser/Sniper"
   STR_HEAVY_LASER_UFOPEDIA: "The Heavy Laser/Sniper is cumbersome, but extremely effective. It has been refitted with a sniper scope and is excellent for taking out aliens from a distance. The increased firepower comes at the cost of not having burst fire mode."
   STR_HEAVY_LASER_AUTO: "Heavy Laser/Auto"
-  STR_HEAVY_LASER_AUTO_UFOPEDIA: "The Heavy Laser/Auto is extremly effective in mid range combat situations, when high dropping power is needed. The inability to aim this thing properly has been cursed by our soldiers, since it lacks a aimed shot. It makes up for this with auto burst rapidly releasing four high power laser beams cutting through nearly everything."
+  STR_HEAVY_LASER_AUTO_UFOPEDIA: "The Heavy Laser/Auto is extremely effective in mid range combat situations, when high dropping power is needed. The inability to aim this thing properly has been cursed by our soldiers, since it lacks a aimed shot. It makes up for this with auto burst rapidly releasing four high power laser beams cutting through nearly everything."
 
   STR_FIELD_MEDI_PACK: "Field Medic Pack"
   STR_FIELD_MEDI_PACK_UFOPEDIA: "The Field Medic Pack combines a healing facility with pain killers and stimulants. In order to use the Field Medic Pack you must face towards the soldier requiring treatment. If the soldier is stunned you must stand over the body. Click on the Field Medi Pack icon and select 'Use Medi-kit' from the menu.{NEWLINE}HEALING> Red body parts show fatal wounds. Click on a body part that is wounded. Click on the 'Heal' button. One fatal wound will be cured and 1 health restored.{NEWLINE}STIMULANT> This will restore 5 energy and or revive unconscious (stunned) soldiers. In order to revive an unconscious soldier you must stand directly over the body.{NEWLINE}PAIN KILLER> This will restore the morale of wounded soldiers up to an amount equivalent to the soldier's lost health.{NEWLINE}MAX USES> HEAL: 3 | STIMULANT: 3 | PAIN KILLER: 3"
@@ -605,10 +605,10 @@ en-US:
   STR_INC_GRENADE_UFOPEDIA: "The Incendiary Grenades are invaluable for lighting up the night and clearing obnoxious vegetation. Be aware that fire can spread and it is usually very effective against big enemy units."
 
   STR_ALIEN_PROXY_GRENADE: "Alien Proximity Grenade"
-  STR_ALIEN_PROXY_GRENADE_UFOPEDIA: "After understanding the inner workings of Alien Grenade fuse mechanism, we were able to replace it with our standard proximity detonators. This will enable our soldiers to set up more devasting ambushes for our alien foes."
+  STR_ALIEN_PROXY_GRENADE_UFOPEDIA: "After understanding the inner workings of Alien Grenade fuse mechanism, we were able to replace it with our standard proximity detonators. This will enable our soldiers to set up more devastating ambushes for our alien foes."
 
   STR_STUN_GRENADE: "Stun Grenade"
-  STR_STUN_GRENADE_UFOPEDIA: "A refitted Stun Bomb, which can now be thrown like a grenade, holds the same stun effect then it. We need Stun Bombs to produce it."
+  STR_STUN_GRENADE_UFOPEDIA: "A refitted Stun Bomb that can be thrown like a standard hand grenade while retaining its full stunning payload. We require Stun Bombs to manufacture it."
 
   STR_FIRE_GRENADE: "Fire Grenade"
   STR_FIRE_GRENADE_UFOPEDIA: "A refitted Fire Bomb, which can now be thrown like a grenade. Incendiary of the alien kind. We need Fire Bombs to produce it."
@@ -622,7 +622,7 @@ en-US:
   STR_PLASMA_SWORD_UFOPEDIA: "This lethal implement of sword combines a large blade, a micron thick at the edge, a plasma emitter, and an electromagnet. When activated, hot plasma floods the EM field surrounding the blade, superheating it to the point where its touch would make titanium run like water.{NEWLINE}The users strength value increases the damage done by its value."
 
   STR_PLASMA_PISTOL_ELERIUM_CLIP: "Plasma Pistol Elerium Clip"
-  STR_PLASMA_PISTOL_ELERIUM_CLIP_UFOPEDIA: "A enhanced version of the power source for the small alien Plasma Pistol. It contains a unknown and not reproduceable  special spatial configuration of Elerium-115 the source of all alien power."
+  STR_PLASMA_PISTOL_ELERIUM_CLIP_UFOPEDIA: "A enhanced version of the power source for the small alien Plasma Pistol. It contains a unknown and not reproducible  special spatial configuration of Elerium-115 the source of all alien power."
   STR_PLASMA_PISTOL_MANU_UNLOCK: "Any Plasma Pistol Clip"
 
   STR_PLASMA_RIFLE_ELERIUM_CLIP: "Plasma Rifle Elerium Clip"
@@ -630,7 +630,7 @@ en-US:
   STR_PLASMA_RIFLE_MANU_UNLOCK: "Any Plasma Rifle Clip"
 
   STR_HEAVY_PLASMA_ELERIUM_CLIP: "Heavy Plasma Elerium Clip"
-  STR_HEAVY_PLASMA_ELERIUM_CLIP_UFOPEDIA: "This enhanced ammunition for the Heavy Plasma is based directly on Elerium-115 with a special spatial configuration, it has enourmus destructive power and it contains a very large quantity of Elerium-115."
+  STR_HEAVY_PLASMA_ELERIUM_CLIP_UFOPEDIA: "This enhanced ammunition for the Heavy Plasma is based directly on Elerium-115 with a special spatial configuration, it has enormous destructive power and it contains a very large quantity of Elerium-115."
   STR_HEAVY_PLASMA_MANU_UNLOCK: "Any Heavy Plasma Clip"
 
   STR_PLASMA_SHOTGUN: "Plasma Shotgun"
@@ -646,7 +646,7 @@ en-US:
   STR_PLASMA_SNIPER_RIFLE_ELERIUM_CLIP: "Plasma Sniper Rifle Elerium Clip"
   STR_PLASMA_SNIPER_RIFLE_UFOPEDIA: "This is an extremely precise and powerful weapon based on accelerating particles from within a minute anti-gravity field."
   STR_PLASMA_SNIPER_RIFLE_CLIP_UFOPEDIA: "This small object is used as a power source for a Plasma Sniper Rifle - a precision alien weapon.  Contains a small quantity of Elerium-115."
-  STR_PLASMA_SNIPER_RIFLE_ELERIUM_CLIP_UFOPEDIA: "This ammunition for the Plasma Sniper Rifle is based directly on Elerium-115 in a special spatial configuration, it has enourmous destructive power and it contains a large quantity of Elerium-115."
+  STR_PLASMA_SNIPER_RIFLE_ELERIUM_CLIP_UFOPEDIA: "This ammunition for the Plasma Sniper Rifle is based directly on Elerium-115 in a special spatial configuration, it has enormous destructive power and it contains a large quantity of Elerium-115."
   STR_PLASMA_SNIPER_RIFLE_MANU_UNLOCK: "Any Plasma Sniper Rifle Clip"
 
   STR_SMALL_LAUNCHER_UFOPEDIA: "Compact but powerful alien launcher, useful in a variety of combat scenarios. A versatile and deadly weapon. Handheld artillery of the alien kind."
@@ -660,7 +660,7 @@ en-US:
 
 #BEGIN STORY ITEMS
   STR_ALIEN_DATA_SLATE: "Alien Data Slate"
-  STR_ALIEN_DATA_SLATE_UFOPEDIA: "The examination of this slate and the translation of the data inside lead as to a further understanding of the alien technology, ground breaking results can be expected in the field of optics. We also found clues that an even bigger data source of alien knowlegde exists, a object whose name can be roughly translated as Alien Data Core. This Alien Data Core may provide us with detailed information regarding the alien weaponry, we need to acquire this item at all cost. Currently it is suspected to be found on the most dangerous ufos we encounter."
+  STR_ALIEN_DATA_SLATE_UFOPEDIA: "The examination of this slate and the translation of the data inside led us to a further understanding of the alien technology, ground breaking results can be expected in the field of optics. We also found clues that an even bigger data source of alien knowledge exists, a object whose name can be roughly translated as Alien Data Core. This Alien Data Core may provide us with detailed information regarding the alien weaponry, we need to acquire this item at all cost. Currently it is suspected to be found on the most dangerous ufos we encounter."
 
   STR_ALIEN_DATA_CORE: "Alien Data Core"
   STR_ALIEN_DATA_CORE_UFOPEDIA: "This item holds an abundance of information, especially specifications of the alien plasma weapons, their energy generation and storage. With this we are finally able to fully understand the function of these weapons. The equations for the plasma fields are rather complex and this seems to be unique for each weapon they use, to solve these equations it is essential to have more knowledge on specific technical aspects of these weapons. Aliens with technical aptitude could provide big breakthroughs here."
@@ -770,7 +770,7 @@ en-US:
   STR_SECTOID_ELITE_NAVIGATOR: "Sectoid Elite Navigator"
   STR_SECTOID_ELITE_LEADER: "Sectoid Elite Leader"
   STR_SECTOID_ELITE_COMMANDER: "Sectoid Elite Commander"
-  STR_SECTOID_ELITE_UFOPEDIA: "Basically a Sectoid, this species shares many similarities with them, but it possesses far more capable psionic powers. They are also slightly taller, with smaller compacter heads. Astonishingly their vitals are much stronger then normal Sectoids. When they operate on Earth they seem to be wearing some kind of environmental protection suit which also acts as a personal body armor."
+  STR_SECTOID_ELITE_UFOPEDIA: "Basically a Sectoid, this species shares many similarities with them, but it possesses far more capable psionic powers. They are also slightly taller, with smaller compacter heads. Astonishingly their vitals are much stronger than normal Sectoids. When they operate on Earth they seem to be wearing some kind of environmental protection suit which also acts as a personal body armor."
   STR_SECTOID_ELITE_CORPSE: "Sectoid Elite Corpse"
   STR_SECTOID_ELITE_AUTOPSY: "Sectoid Elite autopsy"
   STR_SECTOID_ELITE_AUTOPSY_UFOPEDIA: "This species are indeed Sectoids, but their DNA is in some small part largely different, which would explain the slightly different proportions, the increased vitality and the much more powerful psionic powers."
@@ -786,7 +786,7 @@ en-US:
   STR_MUTON_ELITE_ENGINEER: "Muton Elite Engineer"
   STR_MUTON_ELITE_NAVIGATOR: "Muton Elite Navigator"
   STR_MUTON_ELITE_LEADER: "Muton Elite Leader"
-  STR_MUTON_ELITE_UFOPEDIA: "Physically identical to Mutons, Mutons Elites have undergone severe cybernetic modifications and genetic manipulation. They are the fittest brightest and most dangerous enemies we faced so far. The original tribal nature of the Mutons seems to be manifesting in these elites, since they seem to go through a long selection process and only the fittest and brightest can call themselve members of the elites."
+  STR_MUTON_ELITE_UFOPEDIA: "Physically identical to Mutons, Mutons Elites have undergone severe cybernetic modifications and genetic manipulation. They are the fittest brightest and most dangerous enemies we faced so far. The original tribal nature of the Mutons seems to be manifesting in these elites, since they seem to go through a long selection process and only the fittest and brightest can call themselves members of the elites."
   STR_MUTON_ELITE_CORPSE: "Muton Elite Corpse"
   STR_MUTON_ELITE_AUTOPSY: "Muton Elite autopsy"
   STR_MUTON_ELITE_AUTOPSY_UFOPEDIA: "This specimen is identically to normal Mutons, but has undergone severe changes. Especially the armor has been significantly improved, also more implants for enemy tracking and more survival ability."
@@ -800,16 +800,16 @@ en-US:
   MUTON_ELITE_GUARD_ARMOR0: "Combat Analysis: Muton Elite Guard"
   MUTON_ELITE_GUARD_ARMOR1: "Combat Analysis: Muton Elite Guard"
   MUTON_ELITE_GUARD_ARMOR2: "Combat Analysis: Muton Elite Guard"
-  MUTON_ELITE_GUARD_ARMOR0_UFOPEDIA: "This represents the basic armor values for this species. Ranked species members may have increased stats but the same basic resistences. Ranked units of this species have a armor increase pattern of:{NEWLINE}Frontarmor: +10 Sidearmor: +10 Reararmor: +10 Underarmor: +10"
+  MUTON_ELITE_GUARD_ARMOR0_UFOPEDIA: "This represents the basic armor values for this species. Ranked species members may have increased stats but the same basic resistances. Ranked units of this species have a armor increase pattern of:{NEWLINE}Frontarmor: +10 Sidearmor: +10 Reararmor: +10 Underarmor: +10"
   STR_MUTON_ELITE_GUARD: "Muton Elite Guard"
   STR_MUTON_ELITE_GUARD_SOLDIER: "Muton Elite Guard Soldier"
   STR_MUTON_ELITE_GUARD_ENGINEER: "Muton Elite Guard Engineer"
   STR_MUTON_ELITE_GUARD_NAVIGATOR: "Muton Elite Guard Navigator"
   STR_MUTON_ELITE_GUARD_LEADER: "Muton Elite Guard Leader"
-  STR_MUTON_ELITE_GUARD_UFOPEDIA: "The elite of elite, the strongest and thoughest and brightest warriors of the Muton race seem to get granted with a special position in the Starspawn, they possess a significant resistance towards psionic influences and it is yet unknown how their Ethereal masters keep them under control. We suspect some sort of loyality indoctrination or a form of drug to keep them obedient."
+  STR_MUTON_ELITE_GUARD_UFOPEDIA: "The elite of elite, the strongest and toughest and brightest warriors of the Muton race seem to get granted with a special position in the Starspawn, they possess a significant resistance towards psionic influences and it is yet unknown how their Ethereal masters keep them under control. We suspect some sort of loyalty indoctrination or a form of drug to keep them obedient."
   STR_MUTON_ELITE_GUARD_CORPSE: "Muton Elite Guard Corpse"
   STR_MUTON_ELITE_GUARD_AUTOPSY: "Muton Elite Guard autopsy"
-  STR_MUTON_ELITE_GUARD_AUTOPSY_UFOPEDIA: "This creatures body shows a lot of battlescars and a lot of additional cybernetic implants, we also found signs of a strange form of drug in the bloodstream, it seems to instill total obedience and further testing has proven that several core body functions are starting to shut down if the druglevel in the bloodstream falls under a certain level. The outer skin is more a combat suit then a skin, highly resistant to laser, plasma and high explosive damage, it can be compared to our power suits."
+  STR_MUTON_ELITE_GUARD_AUTOPSY_UFOPEDIA: "This creatures body shows a lot of battlescars and a lot of additional cybernetic implants, we also found signs of a strange form of drug in the bloodstream, it seems to instill total obedience and further testing has proven that several core body functions are starting to shut down if the druglevel in the bloodstream falls under a certain level. The outer skin is more a combat suit than a skin, highly resistant to laser, plasma and high explosive damage, it can be compared to our power suits."
 
   REAPER_ARMOR: "Combat Analysis: Reaper"
 
@@ -828,7 +828,7 @@ en-US:
   STR_MUTON_BERSERKER_UFOPEDIA: "This hulking creature appears to be a subspecies of the Muton. It's much the same as the 'standard' variety, though overactive glands presumed similar to adrenal glands constantly flood its system with a hormone that keeps the creature in a constant state of rage, dulling its senses and giving it remarkable pain resistance. Its intelligence is sharply reduced compared to that of a standard Muton, so it seems to attack exclusively in close quarters."
   STR_MUTON_BERSERKER_CORPSE: "Muton Berserker Corpse"
   STR_MUTON_BERSERKER_AUTOPSY: "Muton Berserker autopsy"
-  STR_MUTON_BERSERKER_AUTOPSY_UFOPEDIA: "Our initial findings shed a really dreadfull light on this creature. It is in its purest form a Muton, we only could identify really small changes in its genetic structure, mainly enforcing induced hormone levels to enrage it basically permanently. The induced pain reception and slightly hardened outer skin, allow significant damage reduction from all weapons."
+  STR_MUTON_BERSERKER_AUTOPSY_UFOPEDIA: "Our initial findings shed a really dreadful light on this creature. It is in its purest form a Muton, we only could identify really small changes in its genetic structure, mainly enforcing induced hormone levels to enrage it basically permanently. The induced pain reception and slightly hardened outer skin, allow significant damage reduction from all weapons."
 
   STR_CYBERMITE: "Cybermite"
   CYBERMITE_ARMOR: "Combat Analysis: Cybermite"
@@ -843,7 +843,7 @@ en-US:
   STR_HOLODRONE: "Holodrone"
   HOLODRONE_ARMOR: "Combat Analysis: Holodrone"
   STR_HOLODRONE_TERRORIST: "Holodrone Terrorist"
-  STR_HOLODRONE_UFOPEDIA: "Holodrones are living, floating, artillery weapons. They are protected by plasma a bubble that interferes with plasma attacks and fire. It could be that they were developed specifically to fight plasma-equipped enemies. The mechanism runs too hot and radioactive to be applied to a human armor."
+  STR_HOLODRONE_UFOPEDIA: "Holodrones are living, floating, artillery weapons. They are protected by a plasma bubble that interferes with plasma attacks and fire. It could be that they were developed specifically to fight plasma-equipped enemies. The mechanism runs too hot and radioactive to be applied to a human armor."
   STR_HOLODRONE_CORPSE: "Holodrone Corpse"
   STR_HOLODRONE_AUTOPSY: "Holodrone autopsy"
   STR_HOLODRONE_AUTOPSY_UFOPEDIA: "A very complex automaton powered by a massive, for its size, elerium core. Two shafts stretch from this core and are used to spread the plasma bubble that envelops the creature. It is also evident that the core can overcharge and collect this extra energy to generate a powerful laser beam."
@@ -851,7 +851,7 @@ en-US:
   STR_ARMORED_CYBERDISC: "Armored Cyberdisc"
   ARMORED_CYBERDISC_ARMOR: "Combat Analysis: Armored Cyberdisc"
   STR_ARMORED_CYBERDISC_TERRORIST: "Armored Cyberdisc Terrorist"
-  STR_ARMORED_CYBERDISC_UFOPEDIA: "This seems to be a upgraded version of the priviously encountered Cyberdisc, which we have faced in some serious fights. It's weapon was upgraded and is now capable of autofire."
+  STR_ARMORED_CYBERDISC_UFOPEDIA: "This seems to be a upgraded version of the previously encountered Cyberdisc, which we have faced in some serious fights. Its weapon was upgraded and is now capable of autofire."
   STR_ARMORED_CYBERDISC_CORPSE: "Armored Cyberdisc Corpse"
   STR_ARMORED_CYBERDISC_AUTOPSY: "Armored Cyberdisc autopsy"
   STR_ARMORED_CYBERDISC_AUTOPSY_UFOPEDIA: "This Cyberdiscs armor has been significantly improved, making it highly resistant to High Explosive ammunition and very resistant to conventional weapons, lasers are recommended to destroy it."
@@ -881,32 +881,32 @@ en-US:
 
 #BEGIN ALIEN RESEARCH
   STR_THE_ALIEN_THREAT: "The Alien Threat"
-  STR_THE_ALIEN_THREAT_UFOPEDIA: "As stated in the initial X-Com briefing, it is imperative that we investigate all ongoing alien activities and find out what their purpose is. We do not know what they want from us, but reports have been brought in from the Civilian, the Scientific and the Military sector, which do not suggest peaceful intentions.{NEWLINE}Sighted cattle mutilations in agrarian areas as well as crop circles indicate a growing alien activity. We hope that this will not lead to any major panics if the aliens step up there activity even further.{NEWLINE}There also have been reports from all over the planet, which indicate the abduction of humans and possible experimentation on them. This is highly disturbing and may cause mass hysteria and mass panic, if not prevented."
+  STR_THE_ALIEN_THREAT_UFOPEDIA: "As stated in the initial X-Com briefing, it is imperative that we investigate all ongoing alien activities and find out what their purpose is. We do not know what they want from us, but reports have been brought in from the Civilian, the Scientific and the Military sector, which do not suggest peaceful intentions.{NEWLINE}Sighted cattle mutilations in agrarian areas as well as crop circles indicate a growing alien activity. We hope that this will not lead to any major panics if the aliens step up their activity even further.{NEWLINE}There also have been reports from all over the planet, which indicate the abduction of humans and possible experimentation on them. This is highly disturbing and may cause mass hysteria and mass panic, if not prevented."
 
   STR_ALIEN_INVASION: "Alien Invasion"
-  STR_ALIEN_INVASION_UFOPEDIA: "After examining all of the data of the recovered Alien Data Slate and in conclusion with the interrogation of our prisoners, we can now be sure what the purpose of the alien arrival on Earth is. We strongly believe that a full scale Alien Invasion is the purpose of the Starspawns arrival on Earth.{NEWLINE}To get further information on their tactics, strategies and technology, we need to know more. Our science division suggest that we capture more aliens alive and interrogate them. Preferential would be specimen which are familar with their technology, weaponry and operations. We assume, that the larger UFOs probably contain at least one Alien leader."
+  STR_ALIEN_INVASION_UFOPEDIA: "After examining all of the data of the recovered Alien Data Slate and in conclusion with the interrogation of our prisoners, we can now be sure what the purpose of the alien arrival on Earth is. We strongly believe that a full scale Alien Invasion is the purpose of the Starspawns arrival on Earth.{NEWLINE}To get further information on their tactics, strategies and technology, we need to know more. Our science division suggest that we capture more aliens alive and interrogate them. Preferential would be specimen which are familiar with their technology, weaponry and operations. We assume, that the larger UFOs probably contain at least one Alien leader."
 
-  STR_ALIEN_ORIGINS_UFOPEDIA: "It is clear that we are fighting a losing battle on Earth. The alien hordes are overwhelming in number. The best we can do is slow down their progress. The only hope for humanity is to tackle the aliens at their source. Our research seems to indicate a nearby base of operations within our solar system. Aliens indicate this place to be the center of an ancient civilization that pre-dates human history. We must locate this place as soon as possible. However, we need to capture and interrogate an alien commander to gain more detailed information. Alien Bases seem to be the only place were alien commanders can be found."
+  STR_ALIEN_ORIGINS_UFOPEDIA: "It is clear that we are fighting a losing battle on Earth. The alien hordes are overwhelming in number. The best we can do is slow down their progress. The only hope for humanity is to tackle the aliens at their source. Our research seems to indicate a nearby base of operations within our solar system. Aliens indicate this place to be the center of an ancient civilization that pre-dates human history. We must locate this place as soon as possible. However, we need to capture and interrogate an alien commander to gain more detailed information. Alien Bases seem to be the only place where alien commanders can be found."
 
   STR_THE_MARTIAN_SOLUTION_UFOPEDIA: "Our research now points to Mars as the base of alien operations. The base is well hidden, and contains all the manufacturing and cloning facilities to fuel the infiltration of Earth. It also seems to contain a controlling computer of some kind that controls the whole operation. It seems that the hive-like alien society has some kind of 'queen bee'. This is their fundamental weakness - if we can eliminate the 'brain' then the body will die. We must step up our research efforts before it is too late. In order to progress we must capture the highest ranking aliens - the Ethereal Commanders - which only reside in alien bases of the Ethereal race."
 
   STR_PLASMA_WEAPONS: "Alien Plasma Weapons"
-  STR_PLASMA_WEAPONS_UFOPEDIA: "The initial thesis of how these weapons work are now confirmed. The information provided and extracted from the Alien Data Core will enable us to examine those weapons and finally understand their basic functions. Further research is needed and also someone who is able to explain the adjustment to the weapons powersystems and Earths gravity field. Plasma Weaponry the aliens use in combat are extremly deadly."
+  STR_PLASMA_WEAPONS_UFOPEDIA: "Our initial theories on how these weapons function have now been confirmed. Data extracted from the Alien Data Core allows us to examine their inner workings and understand their basic operation. However, further research—and a prisoner familiar with adapting their power systems to Earth's gravitational field—is needed before we can safely wield them ourselves. The plasma weaponry the aliens deploy in combat is extremely deadly."
 
   STR_LAUNCHER_WEAPONS: "Alien Launcher Weapons"
-  STR_LAUNCHER_WEAPONS_UFOPEDIA: "The Aliens seem to be deploying some kind of launcher weaponry which is pretty familar to our own Rocket Launchers. We need to get more information about these effective weapon systems from interrogations and the Alien Data Core."
+  STR_LAUNCHER_WEAPONS_UFOPEDIA: "The Aliens seem to be deploying some kind of launcher weaponry which is pretty familiar to our own Rocket Launchers. We need to get more information about these effective weapon systems from interrogations and the Alien Data Core."
 
   STR_ALIEN_BIOLOGY: "Alien Biology"
-  STR_ALIEN_BIOLOGY_UFOPEDIA: "The alien DNA has some remarkable similarities on some points with our own, despite of that the level of genetic structure suggest that it is very old, definitly older than our own. Moreover, certain fragments seem to have been added artificially, probably extracted from Earth organisms. Our presumption is that this is some kind of environment adaptation on a genetic level. The immunology seems to be pretty weak, therefore it is critical that we establish  clearly how they feed themselves and how their reproductive cycle works, so we can house them properly for interrogations. A larger alien installations may provide answers."
+  STR_ALIEN_BIOLOGY_UFOPEDIA: "The alien DNA has some remarkable similarities on some points with our own, despite of that the level of genetic structure suggest that it is very old, definitely older than our own. Moreover, certain fragments seem to have been added artificially, probably extracted from Earth organisms. Our presumption is that this is some kind of environment adaptation on a genetic level. The immunology seems to be pretty weak, therefore it is critical that we establish  clearly how they feed themselves and how their reproductive cycle works, so we can house them properly for interrogations. A larger alien installations may provide answers."
 
   STR_ALIEN_LANGUAGE: "Alien Language"
-  STR_ALIEN_LANGUAGE_UFOPEDIA: "The decoding of the Alien Language was more than a challenge for a group of our best scientists and hackers. It seems to be a mixture of at least 7 original languages merged together over a long period of time. With this basic knowledge now in our hands, we should start investigating the computerlike devices we found in the UFO's. A alien prisoner familar with those devices explaining the basic functions is needed."
+  STR_ALIEN_LANGUAGE_UFOPEDIA: "The decoding of the Alien Language was more than a challenge for a group of our best scientists and hackers. It seems to be a mixture of at least 7 original languages merged together over a long period of time. With this basic knowledge now in our hands, we should start investigating the computerlike devices we found in the UFO's. A alien prisoner familiar with those devices explaining the basic functions is needed."
 
   STR_ALIEN_POWER_SYSTEMS: "Alien Power Systems"
-  STR_ALIEN_POWER_SYSTEMS_UFOPEDIA: "It is a mystery for as so far how the aliens are able to generate power out of the newly discovered element Elerium-115. We suspect that the cylindrical shaped devices we found in the UFO's are their power sources, consuming Elerium-115 as fuel. A alive alien explaining the basic functions of those devices is required to progress further."
+  STR_ALIEN_POWER_SYSTEMS_UFOPEDIA: "It is a mystery for us so far how the aliens are able to generate power out of the newly discovered element Elerium-115. We suspect that the cylindrical shaped devices we found in the UFO's are their power sources, consuming Elerium-115 as fuel. A alive alien explaining the basic functions of those devices is required to progress further."
 
   STR_PSIONICS: "Psionics"
-  STR_PSIONICS_UFOPEDIA: "Some of the aliens seem to possess some kind of psychic powers. The ability to use these psychic powers, to put another individium either in a state of constant fear, or taking over it's thought processes completly is a really terrible perspective indeed. We have witnessed these powers being used against us, but in time we may find a way to use this to our own advantage. To find a way to access the human psionic potential a facility is needed, interrogating prisoners may provide the technical and medical specifications we seek."
+  STR_PSIONICS_UFOPEDIA: "Some of the aliens seem to possess some kind of psychic powers. The ability to use these psychic powers, to put another individual either in a state of constant fear, or taking over it's thought processes completely is a really terrible perspective indeed. We have witnessed these powers being used against us, but in time we may find a way to use this to our own advantage. To find a way to access the human psionic potential a facility is needed, interrogating prisoners may provide the technical and medical specifications we seek."
 #END ALIEN RESEARCH
 
 #BEGIN UFO COMPONENTS
@@ -932,7 +932,7 @@ en-US:
 #BEGIN COMMENDATIONS
   STR_MEDAL_ALIENS_KILLED: "Merit Star"
   STR_MEDAL_ALIENS_KILLED_DESCRIPTION: "Given to a soldier who has killed many aliens."
-  STR_MEDAL_ALIENS_KILLED_UFOPEDIA: "'We may demonstrate to the enemy the unacceptable cost of his struggle by:{NEWLINE}  invading his territory;{NEWLINE}  conducting operations to increase his suffering;{NEWLINE}  or by wearing down the enemy.    {NEWLINE}  --Clauswitz'   {NEWLINE} {NEWLINE} This award is given to a soldier who has proven their lethality and killed many aliens.{NEWLINE} {NEWLINE}  Eligibility for the award starts at 10 kills. Additional awards are issued for every 10 kills after that."
+  STR_MEDAL_ALIENS_KILLED_UFOPEDIA: "'We may demonstrate to the enemy the unacceptable cost of his struggle by:{NEWLINE}  invading his territory;{NEWLINE}  conducting operations to increase his suffering;{NEWLINE}  or by wearing down the enemy.    {NEWLINE}  --Clausewitz'   {NEWLINE} {NEWLINE} This award is given to a soldier who has proven their lethality and killed many aliens.{NEWLINE} {NEWLINE}  Eligibility for the award starts at 10 kills. Additional awards are issued for every 10 kills after that."
 
   STR_MEDAL_ALIENS_KILLED_BY_INCENDIARY: "Inferno Star"
   STR_MEDAL_ALIENS_KILLED_BY_INCENDIARY_DESCRIPTION: "Given to a soldier who has used incendiary weapons to kill aliens."
@@ -980,7 +980,7 @@ en-US:
 
   STR_MEDAL_BESTOFRANK: "Fallen Star"
   STR_MEDAL_BESTOFRANK_DESCRIPTION: "Given posthumously to a soldier who was a rising star in his or her respective rank."
-  STR_MEDAL_BESTOFRANK_UFOPEDIA: "'When he shall die,{NEWLINE} Take him and cut him out in little stars... {NEWLINE}- Shakespeare --Romeo & Juliet {NEWLINE} {NEWLINE} XCOM heroes, be they Rookie, Sergeant, Captain, or Commander, deserve recognition for excellence when they die.  {NEWLINE} {NEWLINE} This order is bestowed upon fallen the soldier who is the highest of their rank at the time of their demise. This award will be presented to the deceased to recognize that they had the highest score for their rank at the time of their death. More than one soldier may receive this posthumous recognition at each level."
+  STR_MEDAL_BESTOFRANK_UFOPEDIA: "'When he shall die,{NEWLINE} Take him and cut him out in little stars... {NEWLINE}- Shakespeare --Romeo & Juliet {NEWLINE} {NEWLINE} XCOM heroes, be they Rookie, Sergeant, Captain, or Commander, deserve recognition for excellence when they die.  {NEWLINE} {NEWLINE} This order is bestowed upon the fallen soldier who is the highest of their rank at the time of their demise. This award will be presented to the deceased to recognize that they had the highest score for their rank at the time of their death. More than one soldier may receive this posthumous recognition at each level."
 
   STR_MEDAL_BESTSOLDIER: "Heroic Order"
   STR_MEDAL_BESTSOLDIER_DESCRIPTION: "Given posthumously to a soldier who was an example for all others."
@@ -992,7 +992,7 @@ en-US:
 
   STR_MEDAL_DAYS_WOUNDED: "Crimson Heart"
   STR_MEDAL_DAYS_WOUNDED_DESCRIPTION: "Given to a soldier who was wounded for an extended period of time."
-  STR_MEDAL_DAYS_WOUNDED_UFOPEDIA: "The intense sacrifice of the wounded warrior is honored by this award. Truly a 'Red Badge of Courage,' this medal honors the soldier that has been gravely wounded.{NEWLINE} {NEWLINE}  This award is based on the cummulative number of days wounded, and is awarded for every 30 days of recovery up to 300 days."
+  STR_MEDAL_DAYS_WOUNDED_UFOPEDIA: "The intense sacrifice of the wounded warrior is honored by this award. Truly a 'Red Badge of Courage,' this medal honors the soldier that has been gravely wounded.{NEWLINE} {NEWLINE}  This award is based on the cumulative number of days wounded, and is awarded for every 30 days of recovery up to 300 days."
 
   STR_MEDAL_DOUBLEKILL: "Performance Citation"
   STR_MEDAL_DOUBLEKILL_DESCRIPTION: "Given to a soldier who has performed admirably on the field, killing more than one hostile threat in short succession."
@@ -1000,7 +1000,7 @@ en-US:
 
   STR_MEDAL_FALLEN: "Order of the Fallen"
   STR_MEDAL_FALLEN_DESCRIPTION: "Given to a soldier to honor their death and their commitment to the defense of Earth."
-  STR_MEDAL_FALLEN_UFOPEDIA: "'A hero is someone who has given his or her life to something bigger than oneself.'{NEWLINE}  -- Joseph Campebell {NEWLINE} {NEWLINE}  The ultimate price was paid willingly, that mankind might survive.  This award is posthumously awarded to all XCOM troops that die in battle.  It is only fitting that we honor them in our memory and our deeds as we press on in the cause for which they died.  {NEWLINE} {NEWLINE} This award is posthumously awarded to all XCOM troops that die in battle."
+  STR_MEDAL_FALLEN_UFOPEDIA: "'A hero is someone who has given his or her life to something bigger than oneself.'{NEWLINE}  -- Joseph Campbell {NEWLINE} {NEWLINE}  The ultimate price was paid willingly, that mankind might survive.  This award is posthumously awarded to all XCOM troops that die in battle.  It is only fitting that we honor them in our memory and our deeds as we press on in the cause for which they died.  {NEWLINE} {NEWLINE} This award is posthumously awarded to all XCOM troops that die in battle."
 
   STR_MEDAL_FLANKSHOT: "Enfilade Citation"
   STR_MEDAL_FLANKSHOT_DESCRIPTION: "Given to a soldier who has demonstrated great tactics, able to flank and kill enemies."
@@ -1012,7 +1012,7 @@ en-US:
 
   STR_MEDAL_GRENADIER: "Grenadier's Medal"
   STR_MEDAL_GRENADIER_DESCRIPTION: "Given to a soldier who has used thrown explosives to kill 3 aliens at once."
-  STR_MEDAL_GRENADIER_UFOPEDIA: " 'Five second fuses always burn three seconds.{NEWLINE} -- Murphy's Laws of Combat' {NEWLINE} {NEWLINE} This commendation is presented to soldiers that have made the most of their XCOM grenades! Beyond a standard proficiency medal, it recognizes the ability to kill multiple enemy with one standard grenade. {NEWLINE} {NEWLINE} Four levels of award are issued for killing three enemy at once with the standard issue hand grenate and proximity grenade."
+  STR_MEDAL_GRENADIER_UFOPEDIA: " 'Five second fuses always burn three seconds.{NEWLINE} -- Murphy's Laws of Combat' {NEWLINE} {NEWLINE} This commendation is presented to soldiers that have made the most of their XCOM grenades! Beyond a standard proficiency medal, it recognizes the ability to kill multiple enemy with one standard grenade. {NEWLINE} {NEWLINE} Four levels of award are issued for killing three enemy at once with the standard issue hand grenade and proximity grenade."
 
   STR_MEDAL_HEADSHOT: "Order of David"
   STR_MEDAL_HEADSHOT_DESCRIPTION: "Given to a soldier with a steady hand who has landed multiple headshots."
@@ -1031,7 +1031,7 @@ en-US:
   STR_MEDAL_IRON_MAN_UFOPEDIA: "'If you're short of everything but the enemy, you're in a combat zone.{NEWLINE}   -- Murphy's Laws of Combat' {NEWLINE} {NEWLINE} This award is presented to soldiers who take on the foe single-handedly. Only the hardcore attempt this and fewer survive. The award has only one level."
 
   STR_MEDAL_LUCKYSHOT: "Good Luck Citation"
-  STR_MEDAL_LUCKYSHOT_DESCRIPTION: "Given to a soldier who as defied the odds, landing an unlikely shot on an intended target"
+  STR_MEDAL_LUCKYSHOT_DESCRIPTION: "Given to a soldier who has defied the odds, landing an unlikely shot on an intended target"
   STR_MEDAL_LUCKYSHOT_UFOPEDIA: "'The best luck of all is the luck you make for yourself. {NEWLINE}    -- Douglas MacArthur' {NEWLINE} {NEWLINE} When a soldier repeatedly defies the odds, and lands incredible shots, they become eligible for this award. {NEWLINE} {NEWLINE} Presented for every three lucky shots, this citation has four levels."
 
   STR_MEDAL_MAN_OF_STEEL: "Man of Steel"
@@ -1040,7 +1040,7 @@ en-US:
 
   STR_MEDAL_MARTYR: "Medal of Sacrifice"
   STR_MEDAL_MARTYR_DESCRIPTION: "Given posthumously to a soldier who would not go down alone."
-  STR_MEDAL_MARTYR_UFOPEDIA: " 'There is no man more free than the one who has nothing to lose.' {NEWLINE} -- Don Quixote {NEWLINE} {NEWLINE} This award is granted after the heaviest sacrifice in the line of duty, for every enemy taking to the grave, up to 10."
+  STR_MEDAL_MARTYR_UFOPEDIA: " 'There is no man more free than the one who has nothing to lose.' {NEWLINE} -- Don Quixote {NEWLINE} {NEWLINE} This award is granted after the heaviest sacrifice in the line of duty, for every enemy taken to the grave, up to 10."
 
   STR_MEDAL_MEDIKIT: "Field Surgeon"
   STR_MEDAL_MEDIKIT_DESCRIPTION: "Given to a soldier who has made regular use of the medikit on the battlefield."
@@ -1060,7 +1060,7 @@ en-US:
 
   STR_MEDAL_MINDCONTROL: "Imperio"
   STR_MEDAL_MINDCONTROL_DESCRIPTION: "Given to a soldier who has mastered the mind of the enemy."
-  STR_MEDAL_MINDCONTROL_UFOPEDIA: " 'The mind acts like an enemy for those who do not control it.' {NEWLINE} -- Bhagavad Gita {NEWLINE} {NEWLINE} This award is given to all soldier who are able to mindcontrol a enemy.  Presented for every three succesful attempts, this citation has four levels."
+  STR_MEDAL_MINDCONTROL_UFOPEDIA: " 'The mind acts like an enemy for those who do not control it.' {NEWLINE} -- Bhagavad Gita {NEWLINE} {NEWLINE} This award is given to all soldier who are able to mindcontrol a enemy.  Presented for every three successful attempts, this citation has four levels."
 
   STR_MEDAL_NIGHT_TERRORMISSION_COUNT: "Longest Night Ribbon"
   STR_MEDAL_NIGHT_TERRORMISSION_COUNT_DESCRIPTION: "Given to a soldier who has witnessed the horrors of alien terror missions at night."
@@ -1068,11 +1068,11 @@ en-US:
 
   STR_MEDAL_NIKE_CROSS: "Nike Cross"
   STR_MEDAL_NIKE_CROSS_DESCRIPTION: "Given to a soldier who single-handedly killed or killed and stunned every alien in a mission."
-  STR_MEDAL_NIKE_CROSS_UFOPEDIA: " 'You've got to believe that you are right to be a good soldier, that's why mercenaries are no good. It's emotion that makes a good fighting man - and knowing that you are fighting for a good cause.' {NEWLINE}    - Audie Murphy {NEWLINE} {NEWLINE} This decorations recognizes unparalleled battlefield prowess. Embodying Lethality, this warrior has proven their combat expertise in the most tangible means possible. {NEWLINE} {NEWLINE} This award is exclusively for soldiers who single handedly kill every alien in a singe mission. This award is presented up to three times."
+  STR_MEDAL_NIKE_CROSS_UFOPEDIA: " 'You've got to believe that you are right to be a good soldier, that's why mercenaries are no good. It's emotion that makes a good fighting man - and knowing that you are fighting for a good cause.' {NEWLINE}    - Audie Murphy {NEWLINE} {NEWLINE} This decoration recognizes unparalleled battlefield prowess. Embodying Lethality, this warrior has proven their combat expertise in the most tangible means possible. {NEWLINE} {NEWLINE} This award is exclusively for soldiers who single handedly kill every alien in a single mission. This award is presented up to three times."
 
   STR_MEDAL_ONE_MONTH_SERVICE: "XCOM Service Medal"
   STR_MEDAL_ONE_MONTH_SERVICE_DESCRIPTION: "Given to all soldiers in their first month of service as recognition for fighting the Alien threat, and for being part of the force to save humanity. This medal has no additional decorations."
-  STR_MEDAL_ONE_MONTH_SERVICE_UFOPEDIA: "'A man who has nothing for which he is willing to fight; nothing he cares about more than his own personal safety, is a miserable creature who has no chance of being free unless made and kept so by the exertions of better men than himself.'{NEWLINE}     -- (John Stewart Mill)  {NEWLINE} {NEWLINE}  This award is given to all soldiers serving in XCOM, as recognition for fighting the Alien threat, and for being part of the force to save humanity. This medal has no additional decorations."
+  STR_MEDAL_ONE_MONTH_SERVICE_UFOPEDIA: "'A man who has nothing for which he is willing to fight; nothing he cares about more than his own personal safety, is a miserable creature who has no chance of being free unless made and kept so by the exertions of better men than himself.'{NEWLINE}     -- (John Stuart Mill)  {NEWLINE} {NEWLINE}  This award is given to all soldiers serving in XCOM, as recognition for fighting the Alien threat, and for being part of the force to save humanity. This medal has no additional decorations."
 
   STR_MEDAL_ORIGINAL8_DESCRIPTION: "Given to a soldier who was first in line to combat the enemy unknown."
   STR_MEDAL_ORIGINAL8_NAME: "First to Serve"
@@ -1080,7 +1080,7 @@ en-US:
 
   STR_MEDAL_POSTMORTEM_KILL: "Order of the Reaper"
   STR_MEDAL_POSTMORTEM_KILL_DESCRIPTION: "Given posthumously to a soldier who maintained a presence on the battlefield in spite of death."
-  STR_MEDAL_POSTMORTEM_KILL_UFOPEDIA: " 'There are roads which must not be followed, armies which must not be attacked, towns which must not be besieged, positions which must not be contested, commands of the sovereign which must not be obeyed.' {NEWLINE} -- Sun Tzu  {NEWLINE} {NEWLINE}  This award is granted postmortem, for every enemy taking to the grave, up to 10."
+  STR_MEDAL_POSTMORTEM_KILL_UFOPEDIA: " 'There are roads which must not be followed, armies which must not be attacked, towns which must not be besieged, positions which must not be contested, commands of the sovereign which must not be obeyed.' {NEWLINE} -- Sun Tzu  {NEWLINE} {NEWLINE}  This award is granted postmortem, for every enemy taken to the grave, up to 10."
 
   STR_MEDAL_PSIPANIC: "Crucio"
   STR_MEDAL_PSIPANIC_DESCRIPTION: "Given to a soldier who has broken the mind of the enemy."
@@ -1107,7 +1107,7 @@ en-US:
   STR_MEDAL_SECTOPOD_KILL_UFOPEDIA: " 'A robot may not injure humanity, or, through inaction, allow humanity to come to harm.' {NEWLINE}-Isaac Asimov: 'The Zeroth Law of Robotics' {NEWLINE} {NEWLINE} The ground shaking crunch of the Sectopod sends a shudder into the bravest soldier. The difficulty of bringing down this Metal Menace is recognised by this citation. {NEWLINE} {NEWLINE} This citation is presented to every soldier that kills a sectopod, regardless of means. Ten levels of award are available for up to ten kills."
 
   STR_MEDAL_SEVEN_IN_ONE: "Order of Glory"
-  STR_MEDAL_SEVEN_IN_ONE_DESCRIPTION: "Given to a soldier who was instrumental in a missions success."
+  STR_MEDAL_SEVEN_IN_ONE_DESCRIPTION: "Given to a soldier who was instrumental in a mission's success."
   STR_MEDAL_SEVEN_IN_ONE_UFOPEDIA: "'If you take more than your fair share of objectives, you will have more than your fair share objectives to take.' {NEWLINE}     -- Murphy's Laws of Combat {NEWLINE} {NEWLINE} This citation is given to honor a soldier who has killed seven enemies in a single mission. This feat is unparalleled and demonstrates the true grit of this lethal trooper. {NEWLINE} {NEWLINE}This award may be issued three times."
 
   STR_MEDAL_SLAVEKILLS: "Master of Puppets"
@@ -1136,7 +1136,7 @@ en-US:
 
   STR_MEDAL_TOTAL_KNOCKED_OUT: "Medal of Heroism"
   STR_MEDAL_TOTAL_KNOCKED_OUT_DESCRIPTION: "Given to a soldier who has fought to the last ounce of strength."
-  STR_MEDAL_TOTAL_KNOCKED_OUT_UFOPEDIA: "'Only a man who knows what it is like to be defeated can reach down to the bottom of his soul and come up with the extra ounce of power it takes to win when the match is even.'{NEWLINE}    -- Muhammad Ali {NEWLINE} {NEWLINE}  This medal is presented to a soldier who has fought to the last ounce of strength! This medal issued when as soldier has fallen unconscious on the field, yet survived. {NEWLINE} {NEWLINE} The medal is presented every two times a soldier passes out, up to 8 times (for four levels of citation)."
+  STR_MEDAL_TOTAL_KNOCKED_OUT_UFOPEDIA: "'Only a man who knows what it is like to be defeated can reach down to the bottom of his soul and come up with the extra ounce of power it takes to win when the match is even.'{NEWLINE}    -- Muhammad Ali {NEWLINE} {NEWLINE}  This medal is presented to a soldier who has fought to the last ounce of strength! This medal issued when a soldier has fallen unconscious on the field, yet survived. {NEWLINE} {NEWLINE} The medal is presented every two times a soldier passes out, up to 8 times (for four levels of citation)."
 
   STR_MEDAL_TOTAL_LONE_SURVIVOR: "Star of Valor"
   STR_MEDAL_TOTAL_LONE_SURVIVOR_DESCRIPTION: "Given to a soldier who was the lone survivor of a mission."
@@ -1156,7 +1156,7 @@ en-US:
 
   STR_MEDAL_TOTAL_NIGHT_MISSIONS: "Night Stalker"
   STR_MEDAL_TOTAL_NIGHT_MISSIONS_DESCRIPTION: "Given to a soldier who has been part of several night missions."
-  STR_MEDAL_TOTAL_NIGHT_MISSIONS_UFOPEDIA: " 'Out of the night that covers me,{NEWLINE}    Black as the pit from pole to pole,{NEWLINE}  I thank whatever gods may be {NEWLINE}     For my unconquerable soul.'{NEWLINE}- Invictus - By William Ernest Henly  {NEWLINE} {NEWLINE} Night Operations against a foe that can see almost twice as far as your soldiers is harrowing in the extreme.  {NEWLINE} {NEWLINE} This award issued for soldiers who participate in Night Missions.  One level of award is issued for every three night operations."
+  STR_MEDAL_TOTAL_NIGHT_MISSIONS_UFOPEDIA: " 'Out of the night that covers me,{NEWLINE}    Black as the pit from pole to pole,{NEWLINE}  I thank whatever gods may be {NEWLINE}     For my unconquerable soul.'{NEWLINE}- Invictus - By William Ernest Henley  {NEWLINE} {NEWLINE} Night Operations against a foe that can see almost twice as far as your soldiers is harrowing in the extreme.  {NEWLINE} {NEWLINE} This award issued for soldiers who participate in Night Missions.  One level of award is issued for every three night operations."
 
   STR_MEDAL_TRAP: "Prowler Cross"
   STR_MEDAL_TRAP_DESCRIPTION: "Given to a soldier for exploiting guerrilla tactics."
@@ -1222,7 +1222,7 @@ en-US:
 
   STR_TERROR_MISSION_MILITARY_BASE: "TERROR MISSION MILITARY BASE"
   STR_TERROR_MISSION_MILITARY_BASE_ALERT: "ALIENS ATTACK{NEWLINE} MILITARY BASE IN"
-  STR_TERROR_MISSION_MILITARY_BASE_BRIEFING: "Aliens have launched an attack against a military base. The military base and its personal are at risk. Your squad must eliminate all aliens, provide backup to the already engaged military troops and protect any innocent bystanders from this alien incursion. To quit, place XCom operatives into the transport vehicle and click on the 'Abort Mission' icon."
+  STR_TERROR_MISSION_MILITARY_BASE_BRIEFING: "Aliens have launched an attack against a military base. The military base and its personnel are at risk. Your squad must eliminate all aliens, provide backup to the already engaged military troops and protect any innocent bystanders from this alien incursion. To quit, place XCom operatives into the transport vehicle and click on the 'Abort Mission' icon."
 
   STR_TERROR_MISSION_SHIP: "TERROR MISSION SHIP"
   STR_TERROR_MISSION_SHIP_ALERT: "ALIENS ATTACK{NEWLINE} CIVILIAN SHIP AT SEA"
@@ -1232,7 +1232,7 @@ en-US:
   STR_TERROR_MISSION_SHIP_NAVIGATION_DESTROYED: "NAVIGATION SYSTEM DESTROYED"
 
   STR_TERROR_MISSION_POLAR: "TERROR MISSION POLAR"
-  STR_TERROR_MISSION_POLAR_BRIEFING: "Aliens have launched an attack against Antartic research station. The research station and its civilian personal have been put at risk. Your squad must eliminate all Aliens and protect the innocent bystanders from this Alien incursion. To quit, place XCom operatives into the transport vehicle and click on the 'Abort Mission' icon."
+  STR_TERROR_MISSION_POLAR_BRIEFING: "Aliens have launched an attack against Antarctic research station. The research station and its civilian personnel have been put at risk. Your squad must eliminate all Aliens and protect the innocent bystanders from this Alien incursion. To quit, place XCom operatives into the transport vehicle and click on the 'Abort Mission' icon."
 #END MISSION STRINGS & ALERTS
 
 #BEGIN MAP NAMES
@@ -1365,7 +1365,7 @@ en-US:
   FEMALE_CIVILIAN12: "Civilian"
   FEMALE_CIVILIAN13: "Civilian"
   FEMALE_CIVILIAN14: "Civilian"
-#END CIVLIAN NAMES
+#END CIVILIAN NAMES
 
 #BEGIN ARMED CIVILIAN NAMES
   STR_FIREFIGHTER0: "Firefighter"
@@ -1561,7 +1561,7 @@ en-US:
   STR_ADDISABABA: "Addis Ababa"
   STR_ANTANANARIVO: "Antananarivo"
   STR_BAMAKO: "Bamako"
-  STR_BENGUI: "Bengui"
+  STR_BANGUI: "Bangui"
   STR_BISSAU: "Bissau"
   STR_DARESSALAAM: "Dar es Salaam"
   STR_DURBAN: "Durban"
@@ -1572,7 +1572,7 @@ en-US:
   STR_KANO: "Kano"
   STR_KIGALI: "Kigali"
   STR_LIBREVILLE: "Libreville"
-  STR_LILONGUE: "Lilongue"
+  STR_LILONGWE: "Lilongwe"
   STR_LUANDA: "Luanda"
   STR_LUSAKA: "Lusaka"
   STR_MAPUTO: "Maputo"
@@ -1596,7 +1596,7 @@ en-US:
   STR_CHENNAI: "Chennai"
   STR_DOHA: "Doha"
   STR_DUBAI: "Dubai"
-  STR_DUSHAMBE: "Dushambe"
+  STR_DUSHANBE: "Dushanbe"
   STR_GOA: "Goa"
   STR_ISFAHAN: "Isfahan"
   STR_ISLAMABAD: "Islamabad"
@@ -1630,12 +1630,12 @@ en-US:
   STR_HARBIN: "Harbin"
   STR_HIROSHIMA: "Hiroshima"
   STR_KUALA: "Kuala Lumpur"
-  STR_LASSA: "Lassa"
+  STR_LHASA: "Lhasa"
   STR_MEDAN: "Medan"
   STR_NAGASAKI: "Nagasaki"
   STR_OSAKA: "Osaka"
   STR_RANGOON: "Rangoon"
-  STR_SAIGON: "Ho Chi Min City"
+  STR_HO_CHI_MINH_CITY: "Ho Chi Minh City"
   STR_SAPPORO: "Sapporo"
   STR_SENDAI: "Sendai"
   STR_SHENYANG: "Shenyang"
@@ -1648,7 +1648,7 @@ en-US:
 
 # SIBERIAN CITIES
   STR_ANADYR: "Anadyr"
-  STR_CHEYLABINSK: "Cheylabinsk"
+  STR_CHELYABINSK: "Chelyabinsk"
   STR_IRKUTSK: "Irkutsk"
   STR_KHABAROVSK: "Khabarovsk"
   STR_KRASNOYARSK: "Krasnoyarsk"

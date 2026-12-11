@@ -2,35 +2,35 @@ Changelog:
 
 Version 1.0.1
  - Fix Gamecrash bug with Alien Base infiltration missions
- - Fix missing missionzone for Alien Base Base Mission 06
- - Fix remove unneeded vars on Alien Infiltration Mission definitions
- - Fix some spell errors in metadata.yml
- - Fix wrong Bravery value for Gazer Leader/Commander
- - Fix not used/asigned Maps: DESERTMOUNT18-23
- - Fix not used/asigned Map SLUMURBAN32
- - Fix wrong researchtrigger for navigatorConsequenceAlienInfiltration
- - Fix several mapScript Block freqs / maxUses
  - Fix wrong conditional in Alien Base Game Start mapscript
- - Fix Drone/alloy Drone upgrade refunds
- - Fix wrong Drone Taser upgrade return value
+ - Fix missing missionzone for Alien Base Base Mission 06
+ - Fix Racetable for Base Evolutions
+ - Fix Wrong Variable Placement in in alienRaces Cydonia Mix definitions
+ - Fix remove unneeded vars on Alien Infiltration Mission definitions
+ - Fix Old Variable names for soldierDiaries and ExtraNerdyUfopeadia stuff
+ - Fix wrong researchtrigger for navigatorConsequenceAlienInfiltration
+ - Fix wrong varRunName for HarvesterEngineerConsequence
+ - Fix several mapScript Block freqs / maxUses
  - Fix remove not needed Alien Habitat research and item
+ - Fix STUN ROD wrong Type
  - Fix not needed FloorOb for HWP_EBOMB
- - Fix wrong listOrder for Tank Cannon Corpse
+ - Fix Drone manufacture upgrades
+ - Fix Drone/Alloy Drone upgrade refunds
+ - Fix Drone Taser upgrade return values
+ - Fix wrong Gazer Medic kill/capture Value
+ - Fix wrong Bravery value for Gazer Leader/Commander
+ - Fix Muton Elite Guard Navigator research and rank issue
+ - Fix Waspite Navigator wrong Armor asignment
  - Fix LiveAlien Sellprice for Ethereal Commander
+ - Fix wrong listOrder for Tank Cannon Corpse
+ - Fix Walkertank Stun vulnerability
+ - Fix Female 7 wrong annoyed sound
+ - Fix some README spelling errors
+ - Fix some spell errors in metadata.yml
  - Fix Commendation and Ufopaedia spelling Errors
  - Fix Commendation Sectopod Kill description name
- - Fix Female 7 wrong annoyed sound
- - Fix wrong Gazer Medic Value
- - Fix Walkertank Stun vulnerability
- - Fix Waspite Navigator wrong Armor asignment
- - Fix Muton Elite Guard Navigator research and rank issue
- - Fix wrong varRunName for HarvesterEngineerConsequence
- - Fix Drone manufacture upgrades
- - Fix Racetable for Base Evolutions
- - Fix Old Variable names for soldierDiaries and ExtraNerdyUfopeadia stuff
- - Fix Wrong Variable Placement
- - Fix STUN ROD wrong Type
- - Fix some README spelling errors
+ - Fix city names for Bengu, Lilongue, Dushambe, Lhasa, Ho Chi Min City, Cheylabinsk
+ - Fix several spelling errors in all languages (with LLM help...)
  - Fix MCD LOFT issue on URBAN.MCD
  - Fix MCD LOFT issue on XBASE1.MCD
  - Fix MCD LOFT issue on AIRFIELDA.MCD
@@ -81,21 +81,24 @@ Version 1.0.1
  - Fix MCD LOFT issue on U_DISEC3.MCD
  - Fix MCD LOFT issue on U_EXT02.MCD
  - Fix MCD LOFT issue on U_WALL02.MCD
+ - Fix not used/asigned Maps: DESERTMOUNT18-23
+ - Fix not used/asigned Map SLUMURBAN32
  - Fix CARGOSHIP Map LZ crafttop Spawnnodes
  - Fix ScanG Data on Globa Terrain Maps
- - Fix MCD LOFT issues on vairous globe Terrain Maps
+ - Fix MCD LOFT issues on various globe Terrain Maps
  - Fix MCD Die behaviour for TP Globe Maps and add custom adaptions
  - Upgrade Globe Terrain Maps to new Terrain Pack Version 1.07
  - Adjust Alien Deployments to make Plasma Rifles appear longer
  - Adjust Alien Itemlevels to let Aliens transition from green to yellow Plasma Ammo
  - Adjust Civilian maxspawn for Terrosites to 24 including Armed Civilians
  - Adjust Plasma Rifle TU usage to fall better into weapon role
- - Adjust Late game Racemix to also include some Ethereals
+ - Adjust Late game Racemix to also include some Ethereals (to spice things up)
  - Add sideway exit ramps and 2nd slidedoor to Skystriker
  - Add ramp door to Skyranger, Skystriker, Thunder and Avenger
  - Add slighty redesigned Thunder map
  - Add new Reaper Hitanimation by pWWWa
  - Add Grace Period Script and Civvie Kill limiter Script for Terrorsites
+ - Add Italien (it) translation (transifex+grok)
  - Update PlasmaBlade, PlasmaSword graphics to newest Version
 
 Version 1.0
