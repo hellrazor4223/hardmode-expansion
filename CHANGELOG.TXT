@@ -1,33 +1,33 @@
 Changelog:
 
 Version 1.0.1
- - Fix Gamecrash bug with Alien Base infiltration missions
+ - Fix Gamecrash Bug with Alien Base triggered Infiltration missions
  - Fix wrong conditional in Alien Base Game Start mapscript
  - Fix missing missionzone for Alien Base Base Mission 06
  - Fix Racetable for Base Evolutions
- - Fix Wrong Variable Placement in in alienRaces Cydonia Mix definitions
+ - Fix wrong Variable Placement in in alienRaces Cydonia Mix definitions
  - Fix remove unneeded vars on Alien Infiltration Mission definitions
- - Fix Old Variable names for soldierDiaries and ExtraNerdyUfopeadia stuff
+ - Fix wrong Old Variable names for soldierDiaries and ExtraNerdyUfopeadia stuff
  - Fix wrong researchtrigger for navigatorConsequenceAlienInfiltration
  - Fix wrong varRunName for HarvesterEngineerConsequence
  - Fix remove not needed Alien Habitat research and item
- - Fix Taser Pistol Projectile Sprite
- - Fix STUN ROD wrong Type
- - Fix Plasma Pistol Clips Holster Allowance
- - Fix not needed FloorOb for HWP_EBOMB
- - Fix Drone Taser Projectile Sprite
- - Fix Drone manufacture upgrades
- - Fix Drone/Alloy Drone upgrade refunds
- - Fix Drone Taser upgrade return values
+ - Fix wrong Taser Pistol Projectile Sprite
+ - Fix wrong STUN ROD wrong Type
+ - Fix wrong Plasma Pistol Clips Holster Allowance
+ - Fix remove not needed FloorOb for HWP_EBOMB
+ - Fix wrong Drone Taser Projectile Sprite
+ - Fix wrong Drone manufacture upgrades
+ - Fix wrong Drone/Alloy Drone upgrade refunds
+ - Fix wrong Drone Taser upgrade return values
  - Fix wrong Gazer Medic kill/capture Value
  - Fix wrong Bravery value for Gazer Leader/Commander
  - Fix Muton Elite Guard Navigator research and rank issue
- - Fix Waspite Navigator wrong Armor asignment
- - Fix LiveAlien Sellprice for Ethereal Commander
+ - Fix wrong Waspite Navigator Armor asignment
+ - Fix wrong LiveAlien Sellprice for Ethereal Commander
  - Fix wrong listOrder for Tank Cannon Corpse
- - Fix Walkertank Stun vulnerability
+ - Fix wrong Stun resistences for Walkertank
  - Fix Missing Lituanien Fonts Support for SolderNames
- - Fix wrong annoyed sound for Female 07
+ - Fix wrong annoyed sound for Female 07 in Solderresponses
  - Fix wrong Armed Civilian Sprites size definitions
  - Fix some README spelling errors
  - Fix some spell errors in metadata.yml
@@ -93,6 +93,7 @@ Version 1.0.1
  - Fix not used/asigned Map: SLUMURBAN32
  - Fix not used/asigned Map: INDUSTRIALURBAN00
  - Fix PORTUFO32 missing routes
+ - Fix AREA51 mapscript conditional
  - Fix CARGOSHIP Map LZ crafttop Spawnnodes
  - Fix ScanG Data on Globa Terrain Maps
  - Fix several mapScript Block freqs / maxUses
