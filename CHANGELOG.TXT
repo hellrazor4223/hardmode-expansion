@@ -14,6 +14,7 @@ Version 1.0.1
  - Fix wrong Taser Pistol Projectile Sprite
  - Fix wrong STUN ROD wrong Type
  - Fix wrong Plasma Pistol Clips Holster Allowance
+ - Fix wrong Transparency setting for Heavy Plasma Clips
  - Fix remove not needed FloorOb for HWP_EBOMB
  - Fix wrong Drone Taser Projectile Sprite
  - Fix wrong Drone manufacture upgrades
