@@ -2,7 +2,7 @@
 #Credits for Version 1.0.1
 
 Licence Notice:
-	All content from Hobbes Terrain Pack Mod Version 4.3 is under a Creatvie Common Licence!
+	All content from Hobbes Terrain Pack Mod Version 1.0.7 is under a Creatvie Common Licence!
 
 	The XCOM Terrain Pack and its contents are being distributed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0).
 
@@ -246,7 +246,7 @@ Credits go to:
 This list is for sure not complete.
 If i forgot someone, or something is incorrect, please let me know.
 
-As required by Hobbes Terrain Pack Mod Version 4.3, i also do list the Terrain Pack Authors in Detail:
+As required by Hobbes Terrain Pack Mod Version 1.0.7, i also do list the Terrain Pack Authors in Detail:
 FROM: TERRAIN_PACK_AUTHORS.md:
 
 ------------------------------
