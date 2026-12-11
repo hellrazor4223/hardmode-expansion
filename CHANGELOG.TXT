@@ -19,6 +19,7 @@ Version 1.0.1
  - Fix wrong Drone manufacture upgrades
  - Fix wrong Drone/Alloy Drone upgrade refunds
  - Fix wrong Drone Taser upgrade return values
+ - Fix wrong Drone and Alloy Drone Deathanimation count
  - Fix wrong Gazer Medic kill/capture Value
  - Fix wrong Bravery value for Gazer Leader/Commander
  - Fix Muton Elite Guard Navigator research and rank issue
