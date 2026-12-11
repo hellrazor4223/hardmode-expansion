@@ -102,6 +102,7 @@ Version 1.0.1
  - Adjust Alien Deployments to make Plasma Rifles appear longer
  - Adjust Alien Itemlevels to let Aliens transition from green to yellow Plasma Ammo
  - Adjust Civilian maxspawn for Terrosites to 24 including Armed Civilians
+ - Adjust Plasma Pistol TU usage to fall better into weapon role
  - Adjust Plasma Rifle TU usage to fall better into weapon role
  - Adjust Late game Racemix to also include some Ethereals (to spice things up)
  - Add sideway exit ramps and 2nd slidedoor to Skystriker
@@ -111,6 +112,7 @@ Version 1.0.1
  - Add Grace Period and Civvie Kill Limiter Script for Terrorsites
  - Add Burning Flash Script
  - Add Multicolor Hit Flash Script
+ - Add Muton Berserker 3 Tile AOE Moral Damage Script
  - Add Italien (it) translation (transifex+grok)
  - Update PlasmaBlade, PlasmaSword graphics to newest Version
 

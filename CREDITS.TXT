@@ -137,6 +137,7 @@ Credits go to:
 		- For fixing the AmigaFonts correctly! ;)
 		- For the Reaper Hitanimation
 		- For the initial westside Slidedoor animation for the Skystriker
+		- For the the Muton Berserker AOE Moral Damage Script
 	chaosshade:
 		- For the PlasmaShotgun (Deadliest weapon ever after Blaster Launchers =))
 		- For the Elerium Rocket
@@ -223,7 +224,10 @@ Credits go to:
 	CrazedHarpooner:
 		- For the Optimized Version of the DOWNTOWNURBAN mapScript (Thanks Dude:))
 		- For the Self Popping zombie script
-		- For the Civilian Killdelay and Killlimiter Script
+		- For the Civilian Killdelay and Kill Limiter Script
+		- For the Burning Flash script
+		- For the Multicolor Hit Flash script
+		- For the Help with the Muton Berserker AOE Moral Damage Script
 	Kzer-Za:
 		- For the Initial Version of UFOpaedia Celatid Mod: https://openxcom.org/forum/index.php?topic=7307.0
 	The Martian:
