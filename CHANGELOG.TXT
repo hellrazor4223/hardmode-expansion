@@ -35,6 +35,7 @@ Version 1.0.1
  - Fix Commendation Sectopod Kill description name
  - Fix city names for Bengu, Lilongue, Dushambe, Lhasa, Ho Chi Min City, Cheylabinsk
  - Fix several spelling errors in all languages (with LLM help...)
+ - Fix wrong Big Wall setting on THUNDER leg
  - Fix MCD LOFT issue on URBAN.MCD
  - Fix MCD LOFT issue on XBASE1.MCD
  - Fix MCD LOFT issue on AIRFIELDA.MCD
