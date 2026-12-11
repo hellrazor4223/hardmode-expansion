@@ -271,7 +271,13 @@ Economic:
 	Drones, Tanks and Soldier Armor is upgradeable
 
 Groundcombat changes:
-	Units being hit will Flash red as a confirmation
+	Multicolor Hit Flash:
+		1. Hitting a target doing NO damage result in COLORLESS flash
+		2. Hitting a target doing INC/FIRE damage results in YELLOW flash
+		3. Hitting a target doing HEALTH damage results in a RED flash
+		4. Hitting a target doing STUN damage results in a PURPLE flash
+		5. Recieving SMOKE STUN results in a SILVER flash (to signify potenial environment STUN damage)
+		6. Burning through FIRE DAMAGE results in a YELLOW flash
 	Chronological Racemixes for all UFOs, Alien Missions and Alien Bases
 	Aliens are earlier aware of your presence
 	Panicked Alien will pick up their weapons

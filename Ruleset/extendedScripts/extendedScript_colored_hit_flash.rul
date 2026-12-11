@@ -1,0 +1,81 @@
+##BEGIN COLORED HIT FLASH
+# This script sets color on hitting a enemy depending on actual damagetype and if damage was done
+# 1. Hitting a tagret doing NO damage result in COLORLESS flash
+# 2. Hitting a tagret doing INC/FIRE damage results in YELLOW flash
+# 3. Hitting a target doing HEALTH damage results in a RED flash
+# 4. Hitting a target doing STUN damage results in a PURPLE flash
+# 5. Standing in SMOKE results in a SILVER flash (to signify potenial environment STUN damage)
+
+extended:
+  tags:
+    BattleUnit:
+      LAST_HIT_FRAME: int
+      LAST_HIT_COLOR: int
+
+  scripts:
+    hitUnit:
+      - offset: 2
+        code: |
+          var int temp;
+          battle_game.getAnimFrame temp;
+          unit.setTag Tag.LAST_HIT_FRAME temp; # we setup the frame regarless of what damage is dealt or ammount
+          unit.setTag Tag.LAST_HIT_COLOR COLOR_X1_NULL; # we setup a default flash color, this value may be overriden in damageUnit hook.
+          return power part side;
+
+    damageUnit:
+      - offset: 3
+        code: |
+          debug_log "Damage Unit hook called";
+
+          # This block of code determines which color will be used for the flash.
+          # Highest priority flash
+          if gt to_health 0;
+            # If there's no damaging item and the damage is fire, then it is burning from fire
+            if and eq damaging_item null eq damaging_type 2;
+              unit.setTag Tag.LAST_HIT_COLOR COLOR_X1_YELLOW; # color chosen for test sample, try others and test which one feels better.
+              debug_log "Damage flash from fire set";
+            else;
+              unit.setTag Tag.LAST_HIT_COLOR COLOR_X1_RED; # Original script color, now used for to_health damage only.
+              debug_log "Damage flash to health set";
+            end;
+          else;
+
+            # Color selection for stun
+            if gt to_stun 0;
+              # check if there's a damaging_item (hook variable) that caused the stun damage. If there's no such item, then stun is from environment (IE:smoke)
+              if neq damaging_item null;
+                unit.setTag Tag.LAST_HIT_COLOR COLOR_X1_PURPLE1; # color chosen for test sample, try others and test which one feels better.
+                debug_log "Damage flash from stun set";
+              else;
+                unit.setTag Tag.LAST_HIT_COLOR COLOR_X1_SILVER; # color chosen for test sample, try others and test which one feels better.
+                debug_log "Damage flash from smoke set";
+              end;
+            end;
+
+            # We explicitly check again for Zombification damage and for healthdamage again.
+            if gt to_transform 0;
+              if eq to_health 0;
+                set to_transform 0;
+                debug_log "Zombification denied, no Health damage";
+              end;
+            end;
+          end;
+          return;
+
+    recolorUnitSprite:
+      - offset: 4
+        code: |
+          var int temp_frame;
+          var int temp_color;
+
+          unit.getTag temp_frame Tag.LAST_HIT_FRAME;
+          if neq temp_frame 0;
+            sub temp_frame anim_frame;
+            if gt temp_frame -3; #only 3 frames after hit have changed color
+              unit.getTag temp_color Tag.LAST_HIT_COLOR;
+              set_color new_pixel temp_color; # color set in damageUnit hook
+            end;
+          end;
+
+          return new_pixel;
+##END COLORED HIT FLASH
