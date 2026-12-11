@@ -25,7 +25,7 @@ extended:
     damageUnit:
       - offset: 3
         code: |
-          debug_log "Damage Unit hook called";
+          #debug_log "Damage Unit hook called";
 
           # This block of code determines which color will be used for the flash.
           # Highest priority flash
@@ -33,10 +33,10 @@ extended:
             # If there's no damaging item and the damage is fire, then it is burning from fire
             if and eq damaging_item null eq damaging_type 2;
               unit.setTag Tag.LAST_HIT_COLOR COLOR_X1_YELLOW; # color chosen for test sample, try others and test which one feels better.
-              debug_log "Damage flash from fire set";
+              #debug_log "Damage flash from fire set";
             else;
               unit.setTag Tag.LAST_HIT_COLOR COLOR_X1_RED; # Original script color, now used for to_health damage only.
-              debug_log "Damage flash to health set";
+              #debug_log "Damage flash to health set";
             end;
           else;
 
@@ -45,10 +45,10 @@ extended:
               # check if there's a damaging_item (hook variable) that caused the stun damage. If there's no such item, then stun is from environment (IE:smoke)
               if neq damaging_item null;
                 unit.setTag Tag.LAST_HIT_COLOR COLOR_X1_PURPLE1; # color chosen for test sample, try others and test which one feels better.
-                debug_log "Damage flash from stun set";
+                #debug_log "Damage flash from stun set";
               else;
                 unit.setTag Tag.LAST_HIT_COLOR COLOR_X1_SILVER; # color chosen for test sample, try others and test which one feels better.
-                debug_log "Damage flash from smoke set";
+                #debug_log "Damage flash from smoke set";
               end;
             end;
 
@@ -56,7 +56,7 @@ extended:
             if gt to_transform 0;
               if eq to_health 0;
                 set to_transform 0;
-                debug_log "Zombification denied, no Health damage";
+                #debug_log "Zombification denied, no Health damage";
               end;
             end;
           end;
