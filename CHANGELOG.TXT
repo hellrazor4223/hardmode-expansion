@@ -113,6 +113,7 @@ Version 1.0.1
  - Add Grace Period and Civvie Kill Limiter Script for Terrorsites
  - Add Burning Flash Script
  - Add Multicolor Hit Flash Script
+ - Add Hoverdrone Floating Animation and Script
  - Add Muton Berserker 3 Tile AOE Moral Damage Script
  - Add Italien (it) translation (transifex+grok)
  - Update PlasmaBlade, PlasmaSword graphics to newest Version

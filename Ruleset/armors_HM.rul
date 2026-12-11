@@ -230,7 +230,7 @@ armors:
     sideArmor: 130
     rearArmor: 130
     underArmor: 100
-    drawingRoutine: 4
+    drawingRoutine: 3
     constantAnimation: true
     movementType: 1
     size: 1
@@ -250,6 +250,13 @@ armors:
     bleedImmune: true
     painImmune: true
     zombiImmune: true
+    scripts:
+      selectUnitSprite: |
+        if eq sprite_index -256;
+          set sprite_index 8;
+        end;
+        add sprite_index sprite_offset;
+        return sprite_index;
 #END HOVERDRONE SCOUT ARMOR
 
 #BEGIN HOVERDRONE SCANNER ARMOR
@@ -263,7 +270,7 @@ armors:
     sideArmor: 110
     rearArmor: 110
     underArmor: 80
-    drawingRoutine: 4
+    drawingRoutine: 3
     constantAnimation: true
     movementType: 1
     size: 1
@@ -273,6 +280,13 @@ armors:
     bleedImmune: true
     painImmune: true
     zombiImmune: true
+    scripts:
+      selectUnitSprite: |
+        if eq sprite_index -256;
+          set sprite_index 8;
+        end;
+        add sprite_index sprite_offset;
+        return sprite_index;
 #END HOVERDRONE SCANNER ARMOR
 
 #BEGIN HOVERDRONE ADVANCED MEDIKIT ARMOR
@@ -286,7 +300,7 @@ armors:
     sideArmor: 110
     rearArmor: 110
     underArmor: 80
-    drawingRoutine: 4
+    drawingRoutine: 3
     constantAnimation: true
     movementType: 1
     size: 1
@@ -296,6 +310,13 @@ armors:
     bleedImmune: true
     painImmune: true
     zombiImmune: true
+    scripts:
+      selectUnitSprite: |
+        if eq sprite_index -256;
+          set sprite_index 8;
+        end;
+        add sprite_index sprite_offset;
+        return sprite_index;
 #END HOVERDRONE ADVANCED MEDIKIT ARMOR
 
 #BEGIN HOVERDRONE TASER ARMOR
@@ -309,7 +330,7 @@ armors:
     sideArmor: 110
     rearArmor: 110
     underArmor: 80
-    drawingRoutine: 4
+    drawingRoutine: 3
     constantAnimation: true
     movementType: 1
     size: 1
@@ -319,6 +340,13 @@ armors:
     bleedImmune: true
     painImmune: true
     zombiImmune: true
+    scripts:
+      selectUnitSprite: |
+        if eq sprite_index -256;
+          set sprite_index 8;
+        end;
+        add sprite_index sprite_offset;
+        return sprite_index;
 #END HOVERDRONE TASER ARMOR
 ##END XCOM DRONE ARMORS
 
