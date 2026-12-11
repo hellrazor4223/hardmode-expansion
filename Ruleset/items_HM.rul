@@ -3082,6 +3082,7 @@ items:
     compatibleAmmo:
       - STR_PLASMA_PISTOL_CLIP
       - STR_PLASMA_PISTOL_ELERIUM_CLIP
+    tuAimed: 45
     hitAnimation: 150
     hitAnimFrames: 10
     armor: 50
@@ -4637,6 +4638,15 @@ items:
     costSell: 20000
     listOrder: 13000
 #END CELATID ITEM
+
+#BEGIN CELATID CYDONIA ITEM
+  - type: STR_CELATID_CYDONIA_TERRORIST
+    size: 0.0
+    recover: true
+    liveAlien: true
+    costSell: 20000
+    listOrder: 13000
+#END CELATID CYDONIA ITEM
 
 #BEGIN SECTOPOD ITEM
   - type: STR_SECTOPOD_TERRORIST
