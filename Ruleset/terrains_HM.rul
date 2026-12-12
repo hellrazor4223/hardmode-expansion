@@ -4343,7 +4343,6 @@ terrains:
       - name: FORESTMOUNT00
         width: 10
         length: 10
-        groups: [0, 1]
       - name: FORESTMOUNT01
         width: 10
         length: 10
@@ -4351,7 +4350,6 @@ terrains:
       - name: FORESTMOUNT02
         width: 10
         length: 10
-        groups: [0, 1]
       - name: FORESTMOUNT03
         width: 10
         length: 10
