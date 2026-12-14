@@ -1410,25 +1410,25 @@ alienDeployments:
         lowQty: 6
         highQty: 12
         dQty: 0
-        percentageOutsideUfo: 50
+        percentageOutsideUfo: 66
         itemSets: *RANK_5_MILITARY
       - alienRank: 4
         lowQty: 2
         highQty: 2
         dQty: 0
-        percentageOutsideUfo: 40
+        percentageOutsideUfo: 30
         itemSets: *RANK_4_MILITARY
       - alienRank: 3
         lowQty: 2
         highQty: 2
         dQty: 0
-        percentageOutsideUfo: 40
+        percentageOutsideUfo: 30
         itemSets: *RANK_3_LARGE_NO_HE
       - alienRank: 2
         lowQty: 2
         highQty: 2
         dQty: 0
-        percentageOutsideUfo: 40
+        percentageOutsideUfo: 30
         itemSets:
           -
             - STR_PLASMA_SNIPER_RIFLE
@@ -1512,8 +1512,8 @@ alienDeployments:
             - STR_PLASMA_SHOTGUN_ELERIUM_CLIP
             - STR_PLASMA_SHOTGUN_ELERIUM_CLIP
             - STR_ALIEN_GRENADE
-    width: 50
-    length: 50
+    width: 60
+    length: 60
     height: 8
     cheatTurn: 14
     winCutscene: winMiss
