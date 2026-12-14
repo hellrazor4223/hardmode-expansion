@@ -2606,38 +2606,38 @@ mapScripts:
 #BEGIN DEFAULT
   - type: DEFAULT # forest, mountain, expanded farm
     commands:
- #check for 80x80 map
-    - type: addBlock
-      label: 1
-      size: 1
-      rects:
-        - [7, 7, 1, 1]
- #remove testblock on 80x80 map
-    - type: removeBlock
-      conditionals: [1]
-      rects:
-        - [7, 7, 1, 1]
  #check for 60x60 map
     - type: addBlock
-      label: 2
-      conditionals: [-1]
+      label: 1
       size: 1
       rects:
         - [5, 5, 1, 1]
  #remove testblock on 60x60 map
     - type: removeBlock
-      conditionals: [2]
+      conditionals: [1]
       rects:
         - [5, 5, 1, 1]
+ #check for 50x50 map
+    - type: addBlock
+      label: 2
+      conditionals: [-1]
+      size: 1
+      rects:
+        - [4, 4, 1, 1]
+ #remove testblock on 50x50 map
+    - type: removeBlock
+      conditionals: [2]
+      rects:
+        - [4, 4, 1, 1]
  #add UFO & CRAFT
     - type: addUFO
     - type: addCraft
- #add 20x20 mapsblocks for 80x80 mapsize
+ #add 20x20 mapsblocks for 60x60 mapsize
     - type: addBlock
       conditionals: [1]
       size: 2
       executions: 6
- #add 20x20 mapsblocks for 60x60 mapsize
+ #add 20x20 mapsblocks for 50x50 mapsize
     - type: addBlock
       conditionals: [-1, 2]
       size: 2
@@ -2646,7 +2646,7 @@ mapScripts:
     - type: addBlock
       conditionals: [-1, -2]
       size: 2
-      executions: 2
+      executions: 3
     - type: fillArea
       size: 1
 #END DEFAULT
@@ -2654,43 +2654,43 @@ mapScripts:
 #BEGIN DESERT
   - type: DESERT
     commands:
- #check for 80x80 map
+ #check for 60x60 map
     - type: addBlock
       label: 1
       size: 1
       rects:
-        - [7, 7, 1, 1]
+        - [5, 5, 1, 1]
  #remove testblock on 80x80 map
     - type: removeBlock
       conditionals: [1]
       rects:
-        - [7, 7, 1, 1]
- #check for 60x60 map
+        - [5, 5, 1, 1]
+ #check for 50x50 map
     - type: addBlock
       label: 2
       conditionals: [-1]
       size: 1
       rects:
-        - [5, 5, 1, 1]
- #remove testblock on 60x60 map
+        - [4, 4, 1, 1]
+ #remove testblock on 50x50 map
     - type: removeBlock
       conditionals: [2]
       rects:
-        - [5, 5, 1, 1]
+        - [4, 4, 1, 1]
  #add UFO & CRAFT
     - type: addUFO
     - type: addCraft
- #add 20x20 mapsblocks for 80x80 mapsize
+ #add 20x20 mapsblocks for 60x60 mapsize
     - type: addBlock
       conditionals: [1]
       size: 2
-      executions: 9
- #add 20x20 mapsblocks for 60x60 mapsize
+      executions: 6
+ #add 20x20 mapsblocks for 50x50 mapsize
     - type: addBlock
       conditionals: [-1, 2]
       size: 2
-      executions: 6
- #add 20x20 mapsblocks for 60x60 rest (vanilla spawn)
+      executions: 4
+ #add 20x20 mapsblocks for 40x40 (vanilla spawn)
     - type: addBlock
       conditionals: [-1, -2]
       size: 2
@@ -2702,155 +2702,116 @@ mapScripts:
 #BEGIN POLAR
   - type: POLAR
     commands:
- #check for 80x80 map
-    - type: addBlock
-      label: 1
-      size: 1
-      rects:
-        - [7, 7, 1, 1]
- #remove testblock on 80x80 map
-    - type: removeBlock
-      conditionals: [1]
-      rects:
-        - [7, 7, 1, 1]
  #check for 60x60 map
     - type: addBlock
-      label: 2
-      conditionals: [-1]
+      label: 1
       size: 1
       rects:
         - [5, 5, 1, 1]
  #remove testblock on 60x60 map
     - type: removeBlock
-      conditionals: [2]
+      conditionals: [1]
       rects:
         - [5, 5, 1, 1]
  #check for 50x50 map
     - type: addBlock
-      label: 3
-      conditionals: [-2]
+      label: 2
+      conditionals: [-1]
       size: 1
       rects:
         - [4, 4, 1, 1]
  #remove testblock on 50x50 map
     - type: removeBlock
-      conditionals: [3]
+      conditionals: [2]
       rects:
         - [4, 4, 1, 1]
  #add UFO & CRAFT
     - type: addUFO
     - type: addCraft
- #add 20x20 mapsblocks for 80x80 mapsize
-    - type: addBlock
-      conditionals: [1]
-      size: 2
-      executions: 5
- #add 10x10 water mapsblocks for 80x80 mapsize
-    - type: addBlock
-      conditionals: [1]
-      size: 1
-      blocks: [9, 10, 11]
-      maxUses: [6, 6, 3]
-      executions: 10
-    - type: addBlock
-      conditionals: [1]
-      size: 1
-      blocks: [9, 10, 11]
-      executionChances: 60
-    - type: addBlock
-      conditionals: [1]
-      size: 1
-      blocks: [9, 10, 11]
-      executionChances: 40
-    - type: addBlock
-      conditionals: [1]
-      size: 1
-      blocks: [9, 10, 11]
-      executionChances: 20
  #add 20x20 mapsblocks for 60x60 mapsize
     - type: addBlock
-      conditionals: [-1, 2]
+      conditionals: [1]
       size: 2
       blocks: [12, 13]
       executions: 2
     - type: addBlock
-      conditionals: [-1, 2]
+      conditionals: [1]
       size: 2
       blocks: [12, 13]
       executionChances: 33
  #add 10x10 water mapsblocks for 60x60 mapsize
     - type: addBlock
-      conditionals: [-1, 2]
+      conditionals: [1]
       size: 1
       blocks: [9, 10, 11]
       executions: 8
     - type: addBlock
-      conditionals: [-1, 2]
+      conditionals: [1]
       size: 1
       blocks: [9, 10, 11]
       executionChances: 60
     - type: addBlock
-      conditionals: [-1, 2]
+      conditionals: [1]
       size: 1
       blocks: [9, 10, 11]
       executionChances: 40
     - type: addBlock
-      conditionals: [-1, 2]
+      conditionals: [1]
       size: 1
       blocks: [9, 10, 11]
       executionChances: 20
  #add 20x20 mapsblocks for 50x50 mapsize
     - type: addBlock
-      conditionals: [-1, -2, 3]
+      conditionals: [-1, 2]
       size: 2
  #add 10x10 water mapsblocks for 50x50 mapsize
     - type: addBlock
-      conditionals: [-1, -2, 3]
+      conditionals: [-1, 2]
       size: 1
       blocks: [9, 10, 11]
       executions: 4
     - type: addBlock
-      conditionals: [-1, -2, 3]
+      conditionals: [-1, 2]
       size: 1
       blocks: [9, 10, 11]
       executionChances: 60
     - type: addBlock
-      conditionals: [-1, -2, 3]
+      conditionals: [-1, 2]
       size: 1
       blocks: [9, 10, 11]
       executionChances: 40
     - type: addBlock
-      conditionals: [-1, -2, 3]
+      conditionals: [-1, 2]
       size: 1
       blocks: [9, 10, 11]
       executionChances: 20
  #add 20x20 mapsblocks for 40x40 mapsize
     - type: addBlock
-      conditionals: [-1, -2, -3]
+      conditionals: [-1, -2]
       size: 2
       executionChances: 50
     - type: addBlock
-      conditionals: [-1, -2, -3]
+      conditionals: [-1, -2]
       size: 2
       executionChances: 25
  #add 10x10 water mapsblocks for 40x40 mapsize
     - type: addBlock
-      conditionals: [-1, -2, -3]
+      conditionals: [-1, -2]
       size: 1
       blocks: [9, 10, 11]
       executions: 3
     - type: addBlock
-      conditionals: [-1, -2, -3]
+      conditionals: [-1, -2]
       size: 1
       blocks: [9, 10, 11]
       executionChances: 60
     - type: addBlock
-      conditionals: [-1, -2, -3]
+      conditionals: [-1, -2]
       size: 1
       blocks: [9, 10, 11]
       executionChances: 40
     - type: addBlock
-      conditionals: [-1, -2, -3]
+      conditionals: [-1, -2]
       size: 1
       blocks: [9, 10, 11]
       executionChances: 20

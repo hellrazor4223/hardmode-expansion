@@ -1488,78 +1488,78 @@ terrains:
     civilianTypes: *CIVILIANS_SUBURB
     script: DOWNTOWNURBAN
     mapBlocks: &DOWNTOWNURBAN_MAPS
-      - name: DOWNTOWNURBAN00
+      - name: DOWNTOWNURBAN00 #0 #
         width: 10
         length: 10
         groups: 3
-      - name: DOWNTOWNURBAN01
+      - name: DOWNTOWNURBAN01 #1 #
         width: 20
         length: 20
-      - name: DOWNTOWNURBAN02
+      - name: DOWNTOWNURBAN02 #2 #
         width: 10
         length: 10
-      - name: DOWNTOWNURBAN03
+      - name: DOWNTOWNURBAN03 #3 #
         width: 10
         length: 10
-      - name: DOWNTOWNURBAN04
+      - name: DOWNTOWNURBAN04 #4 #
         width: 10
         length: 10
         groups: 3
-      - name: DOWNTOWNURBAN05
+      - name: DOWNTOWNURBAN05 #5 #
         width: 10
         length: 10
-      - name: DOWNTOWNURBAN06
+      - name: DOWNTOWNURBAN06 #6 #
         width: 20
         length: 20
-      - name: DOWNTOWNURBAN07
+      - name: DOWNTOWNURBAN07 #7 #
         width: 10
         length: 10
-      - name: DOWNTOWNURBAN08
+      - name: DOWNTOWNURBAN08 #8 #
         width: 20
         length: 20
-      - name: DOWNTOWNURBAN09
+      - name: DOWNTOWNURBAN09 #9 #
         width: 10
         length: 10
-      - name: DOWNTOWNURBAN10
+      - name: DOWNTOWNURBAN10 #10 #
         width: 10
         length: 10
         groups: 2
-      - name: DOWNTOWNURBAN11
+      - name: DOWNTOWNURBAN11 #11 #
         width: 10
         length: 10
         groups: 4
-      - name: DOWNTOWNURBAN12
+      - name: DOWNTOWNURBAN12 #12 #
         width: 10
         length: 10
-      - name: DOWNTOWNURBAN13
+      - name: DOWNTOWNURBAN13 #13 #
         width: 10
         length: 10
         groups: 3
-      - name: DOWNTOWNURBAN14
+      - name: DOWNTOWNURBAN14 #14 #
         width: 20
         length: 20
-      - name: DOWNTOWNURBAN15
+      - name: DOWNTOWNURBAN15 #15 #
         width: 20
         length: 20
-      - name: DOWNTOWNURBAN16
+      - name: DOWNTOWNURBAN16 #16 #
         width: 10
         length: 10
-      - name: DOWNTOWNURBAN17
+      - name: DOWNTOWNURBAN17 #17 #
         width: 10
         length: 10
-      - name: DOWNTOWNURBAN18
+      - name: DOWNTOWNURBAN18 #18 #
         width: 10
         length: 10
         groups: 2
-      - name: DOWNTOWNURBAN19
+      - name: DOWNTOWNURBAN19 #19 #
         width: 10
         length: 10
         groups: 2
-      - name: DOWNTOWNURBAN20
+      - name: DOWNTOWNURBAN20 #20 #
         width: 10
         length: 10
         groups: 1
-      - name: DOWNTOWNURBAN21
+      - name: DOWNTOWNURBAN21 #21 #
         width: 10
         length: 10
 #END DOWNTOWNURBAN
