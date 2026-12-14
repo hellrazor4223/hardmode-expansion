@@ -98,6 +98,7 @@ Version 1.0.1
  - Fix not used/asigned Map: INDUSTRIALURBAN00
  - Fix PORTUFO32 missing routes
  - Fix AREA51 mapscript conditional
+ - Fix Alien Base mapscript conditionals and max spawn counts
  - Fix CARGOSHIP Map LZ crafttop Spawnnodes
  - Fix ScanG Data on Globa Terrain Maps
  - Fix several mapScript Block freqs / maxUses

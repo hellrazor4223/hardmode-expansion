@@ -31,7 +31,7 @@ mapScripts:
  #check for 50x50 map
     - type: addBlock
       label: 3
-      conditionals: [-2]
+      conditionals: [-1, -2]
       size: 1
       rects:
         - [4, 4, 1, 1]
@@ -54,7 +54,9 @@ mapScripts:
     - type: addBlock #Add 20x20 Map Blocks
       conditionals: [1]
       size: 2
-      executions: 4
+      executions: 7
+      groups: [0, 6]
+      freqs: [3, 1]
     - type: addBlock #Add Entertaiment Room
       conditionals: [1]
       groups: 7
@@ -67,7 +69,9 @@ mapScripts:
     - type: addBlock #Add 20x20 Map Blocks
       conditionals: [2]
       size: 2
-      executions: 3
+      executions: 4
+      groups: [0, 6]
+      freqs: [3, 1]
     - type: addBlock #Add Entertaiment Room
       conditionals: [2]
       groups: 7
@@ -78,7 +82,9 @@ mapScripts:
     - type: addBlock #Add 20x20 Map Blocks
       conditionals: [3]
       size: 2
-      executions: 1
+      executions: 2
+      groups: [0, 6]
+      freqs: [3, 1]
     - type: addBlock #Add Entertaiment Room
       conditionals: [3]
       groups: 7
@@ -134,7 +140,7 @@ mapScripts:
  #check for 50x50 map
     - type: addBlock
       label: 3
-      conditionals: [-2]
+      conditionals: [-1, -2]
       size: 1
       rects:
         - [4, 4, 1, 1]
