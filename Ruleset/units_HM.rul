@@ -1695,7 +1695,7 @@ units:
 
 #BEGIN SPITTER ZOMBIE UNIT
   - type: STR_SPITTER_ZOMBIE
-    race: STR_ZOMBIE
+    race: STR_SPITTER_ZOMBIE
     rank: STR_LIVE_TERRORIST
     deathSound: 58
     aggroSound: 145
