@@ -27,7 +27,7 @@ extended:
           # Initializes all civilians initial grace period
           unit.getFaction unit_faction;
           if eq unit_faction FACTION_NEUTRAL;
-            unit.setTag Tag.KILL_DELAY 3;
+            unit.setTag Tag.KILL_DELAY 2;
           end;
 
           return;
