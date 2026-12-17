@@ -103,6 +103,7 @@ Version 1.0.1
  - Fix CARGOSHIP Map LZ crafttop Spawnnodes
  - Fix ScanG Data on Globa Terrain Maps
  - Fix several mapScript Block freqs / maxUses
+ - Fix wrong Texture asignment for Antartic Terrorsites
  - Upgrade Globe Terrain Maps to new Terrain Pack Version 1.07
  - Adjust Celatid psiVision Range 13 -> 6 tiles
  - Adjust Alien Deployments to make Plasma Rifles appear longer
