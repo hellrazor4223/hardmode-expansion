@@ -65,7 +65,7 @@ extraSounds:
       80: Resources/Battlescape/Items/Alien/PlasmaSniperRifle/Sound_Shoot_PlasmaSniperRifle.wav
       72: Resources/Battlescape/Items/Alien/HeavyPlasma/Sound_Shoot_HeavyPlasma.wav
       53: Resources/Battlescape/Items/Alien/BlasterLauncher/Sound_Shoot_BlasterLauncher.wav #VANILLA OVERWRITE
-      37: Resources/Battlescape/Items/Alien/Mindprobe/Sound_Attack_Mindprobe.wav #VANILLA OVERWRITE
+      37: Resources/Battlescape/Items/Alien/MindProbe/Sound_Attack_MindProbe.wav #VANILLA OVERWRITE
       36: Resources/Battlescape/Sound_Attack_PsionicWeapon.wav #VANILLA OVERWRITE
 #END ITEM SHOOT
 
